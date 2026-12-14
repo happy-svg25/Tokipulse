@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T18:50:13Z",
- "mode": "Collected automatically",
+ "updated": "2026-12-14T18:00:00Z",
+ "mode": "Researched by hand on 14 Dec 2026",
  "items": [
   {
    "id": "s1",
@@ -23,141 +23,6 @@
    "need": "Reconnect young consumers with local shops",
    "why": "A study presented by the Basque Government's commerce department names a need (young people and local retail) that a communication strategy can address.",
    "action": "Propose a youth-focused local commerce communication plan to the department and to Basauri and Galdakao."
-  },
-  {
-   "id": "n1",
-   "date": "2026-12-14",
-   "kind": "news",
-   "title": "Galdakao opens a Christmas shop-window contest with 3,000 euros in prizes",
-   "summary": "The council and the Gu Dendari shopkeepers' association run it until 6 January, with public voting.",
-   "source": "BINKE",
-   "url": "https://binke.eus/gabonetako-erakusleihoen-lehiaketak-3-000-euro-banatuko-ditu-galdakaoko-saltoki-onenen-artean/",
-   "domain": "ECO",
-   "territory": "Bizkaia",
-   "theme": "commerce",
-   "orgs": [
-    "galdakao"
-   ],
-   "services": [
-    "SV4"
-   ],
-   "need": "Events and promotion with the shopkeepers' association",
-   "why": "Galdakao and its shopkeepers organise commerce events together, a chance to offer design and coordination.",
-   "action": "Contact Gu Dendari and the council's commerce area with an event idea for spring."
-  },
-  {
-   "id": "7216d6deb215",
-   "date": "2026-12-14",
-   "kind": "news",
-   "title": "Euskadi y Navarra renuevan su compromiso en torno a Memoria, Convivencia y Derechos humanos",
-   "summary": "La consejera de Justicia y Derechos Humanos, María Jesús San José, y la vicepresidenta y consejera de Memoria y Convivencia, Acción Exterior y Euskera del Gobierno de Navarra, Ana Ollo, han renovado un convenio de colaboración entre ambos gobiernos para los próximos cuatro años La consejera de Justicia y Derechos Humanos del Gobierno Vasco, María Jesús San José, y la vicepresidenta segunda y conse",
-   "source": "Irekia (Basque Government)",
-   "url": "https://www.irekia.euskadi.eus/es/news/115035-euskadi-navarra-renuevan-compromiso-torno-memoria-convivencia-derechos-humanos",
-   "domain": "CUL",
-   "territory": "Navarre",
-   "services": [],
-   "deadline": null,
-   "orgs": [
-    "gv"
-   ]
-  },
-  {
-   "id": "46cee32c5508",
-   "date": "2026-12-14",
-   "kind": "news",
-   "title": "Campaña \"Euskera básico para la hostelería\". - Euskadi.eus",
-   "summary": "Campaña \"Euskera básico para la hostelería\". Euskadi.eus",
-   "source": "Basque Government notices (news search)",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdFBpWXA1Q05obzFJSjE4bXJYZVJETW90R2pyQ0dibmlUMXNFUUZhcDY0UWhtMko4NG5RWnYxanVlRVUzdWU5akRsRXNPaG83Mi1QZW5mS1Z2ZUNRMEJQRDRSQzJGdHJtSzhhQlBXTTBBSGNuYmpkak82cEYyaUxQUU5KRVA0R2JvamdJS0lERERvTHR4VTdncDl3?oc=5",
-   "domain": "ECO",
-   "territory": "Euskadi",
-   "services": [
-    "SV3"
-   ],
-   "deadline": null,
-   "orgs": []
-  },
-  {
-   "id": "0754c7cb5a48",
-   "date": "2026-12-14",
-   "kind": "news",
-   "title": "La juventud vasca reivindica el comercio local aunque reconoce sus dificultades para competir - Euskadi.eus",
-   "summary": "La juventud vasca reivindica el comercio local aunque reconoce sus dificultades para competir Euskadi.eus",
-   "source": "Basque Government notices (news search)",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLW1UYzVyWkVCV3NwaUsySFl4ZWwxRkdWZGZKVUdBM2pfS2FSN1laOTAwZlc3YjRYT3VtR0pJWXpoQVNlRUNkM0VLWk1UMm55bmF3c1MtTjNrYkRKaU9zd05UNHNyVlhGRkVYOHVneUwyZTlWN2Y0MFdJLS1xVm54NmxIaE9wMjV2WGRiRk1VTFdfbHg5b3VKQ0JJNHdUV2RkZzFJYUpZMndtcFlwak9JVS1tTUJtOXAtakt2dVVaSHlpY2kzY0RyZVZmdUdlMGthV2pvaFZIUQ?oc=5",
-   "domain": "ECO",
-   "territory": "Euskadi",
-   "services": [],
-   "deadline": null,
-   "orgs": []
-  },
-  {
-   "id": "e36a68f5e035",
-   "date": "2026-12-14",
-   "kind": "news",
-   "title": "Un proceso participativo definirá el futuro del cine Zubeltzu como espacio de referencia cultural en Deba - Noticias de Gipuzkoa",
-   "summary": "Un proceso participativo definirá el futuro del cine Zubeltzu como espacio de referencia cultural en Deba Noticias de Gipuzkoa",
-   "source": "Citizen participation",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOHhFNGxjTXFadFN5V1k1YTNIUTIyTVJyR3RIZFhiQ2lSZ0xkVF9JaUQwT1dROVhTLVhhelBON2piNmplX1JtbW9ON2ZfOGtWVFU0LTE1QjlHSms2Mml4cTlBRXFHVGNuQ0dodFl1ZEpmQXlkTktMbVZTa1RNeVZfajMtdzNlV3Y0emRzcFFZOE0xblE4WmI2SmdXNU9pMWpuQXg3TkpCazFBOE1BaEdRaGktQ3B6RXdZWWgtWjg0TzA3cEtDNDdHZF9VSFdxRHNHU0VxOXU0c9IB3AFBVV95cUxNWU1xdDR5VExRcWs4T0M5eTk1Ym5yeTkzdWJyVFZfRUVJc3k1YlhzeTVIR0VZOWtQRmM1aVF1WW5iMU5fXzdUd3Q5dElFVTR5QVB0NG9qZDJxR1pOX1dpcFNjejVkLUZ3WmY3SDcyYmJBUmJadlNySzZUWFdiMTBkb25HR0FSYW9BcXpxRHZWTHFEU255a0M1c1JmVmZld1p5NDFwTzNocHl5d1diWmZ5bGY1M1BERUc4Umd1Skc1aDNpWW8wNFVtdnk2NG1xSE9FYmM2aGw5N1JDNXJt?oc=5",
-   "domain": "PAR",
-   "territory": "Gipuzkoa",
-   "services": [
-    "SV6"
-   ],
-   "deadline": null,
-   "orgs": []
-  },
-  {
-   "id": "ea6829d7838f",
-   "date": "2026-12-14",
-   "kind": "news",
-   "title": "Abadiño presentará el miércoles los resultados del proceso participativo de la nueva residencia - dotb Durangaldeko Telebista",
-   "summary": "Abadiño presentará el miércoles los resultados del proceso participativo de la nueva residencia dotb Durangaldeko Telebista",
-   "source": "Citizen participation",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX1lyM21EdjZCX3luQ3JnWFVKSVZLb1RoMzFjMm5BMGloWGxDenk0aEQ0VHhFX0JNWWE5QjZfMEZJN1V4Vm40emJzXzd2eWVVbURZdzRXaEdsc2VSLV9qVklvUDdpZjczdVhRWmNYajE4dEhhdk1PcmFmSEV0ZXRlUTRCbElxc3FORWUyWk9Hd3g0UTlTN3o4OVNNa2F2WnlFT2t4T0Y5dnRxVTdtTDNhM1l2QQ?oc=5",
-   "domain": "PAR",
-   "territory": "Bizkaia",
-   "services": [
-    "SV6"
-   ],
-   "deadline": null,
-   "orgs": [
-    "abadino"
-   ]
-  },
-  {
-   "id": "46f233711389",
-   "date": "2026-12-14",
-   "kind": "news",
-   "title": "Gabonen bueltan, askotariko azokak",
-   "summary": "Gabonetarako edo bestelako opariak egiteko aukera asko izan dira asteburuan Debagoienean. Askotariko azokak: Oñatiko Elkar Hezi ikastetxeak azoka solidarioa egin du eta Arrasaten bi izan dira: Okil egitasmoaren baitan askotariko sortzaileak batu dituena eta Txatxilipurdi Elkartearen Jostailu Truke Azoka, esaterako.",
-   "source": "Goiena",
-   "url": "https://goiena.eus/debagoiena/1797262522128-gabonen-bueltan-askotariko-azokak",
-   "domain": "TS",
-   "territory": "Gipuzkoa",
-   "services": [
-    "SV4"
-   ],
-   "deadline": null,
-   "orgs": []
-  },
-  {
-   "id": "758f252f5d9f",
-   "date": "2026-12-14",
-   "kind": "news",
-   "title": "Emakumeen genitalen mutilazioari buruzko berbaldia Durangon",
-   "summary": "Jardunaldia bihar izango da, abenduak 15, 18:00etan, Otamotzena auzogunean. Hizlaria Fatoumatou Bah izango da, Konakryko (Ginea) Boulbinet auzoko osasun zentroko emagina.",
-   "source": "Anboto",
-   "url": "https://anboto.org/durango/1797243818648-emakumeen-genitalen-mutilazioari-buruzko-berbaldia-durangon",
-   "domain": "DEV",
-   "territory": "Bizkaia",
-   "services": [
-    "SV4"
-   ],
-   "deadline": null,
-   "orgs": [
-    "durango"
-   ]
   },
   {
    "id": "s2",
@@ -203,56 +68,6 @@
    "need": "Keep residents informed after a participation process",
    "why": "The process moves from listening to follow-up, which needs communication with residents.",
    "action": "Offer follow-up communication for the next phase of the project."
-  },
-  {
-   "id": "cf8487ffd4c2",
-   "date": "2026-12-11",
-   "kind": "news",
-   "title": "El comercio de Barakaldo se alía para impulsar las ventas y festejar la Navidad - El Correo",
-   "summary": "El comercio de Barakaldo se alía para impulsar las ventas y festejar la Navidad El Correo",
-   "source": "Local commerce campaigns",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeXdKeTJqRUFROGt6cElCUkRhSjlJa0V3TlN1MUs1TVRXUkRnNHVoaWZzSXp0QzVtZWxvdmtFdGZvaHJFaFJOZlpBbVB0aEk1amNHOTc3aENsWksyN1VxU1FTZEd1UFZWWVBLaTNHRXF2WHdHT0o3WDZ4MjQtSUV3TG5vOXM3cjEyb3oxa3g1czNfV1Q1VjNOZG41RnZvaDBvZkxhbm11RVREbk1zX1pyNTM4azlFckZ1ZS10ME5HLWU5ZThDRTBrctIBzgFBVV95cUxNbkZUaUZjcV83LV8tOTFxSGNWbHdjWTlRTS1pekRhYWoyV1lLb1pFcVZyV0tmNTllUXZFQktzUm5YMVkxdlBlekZaZ20tNklBckNUQ1hTUXpOQ2VfTjF6cGYyVks1VmtWSENLVG1xaXBmQzljT1VQdWtVTUlJbFkxRkZlUHFKdmU3SlFCM0JWSWVtcTN4WFJjVVE5UWJFdWZfcUUteTN6M21pcC1YYWF3eEFtclpKMnpyeGRjR014blpwS2JLN09ZalVmSTdtUQ?oc=5",
-   "domain": "ECO",
-   "territory": "Bizkaia",
-   "services": [],
-   "deadline": null,
-   "orgs": [
-    "barakaldo"
-   ]
-  },
-  {
-   "id": "f9eb744a8963",
-   "date": "2026-12-11",
-   "kind": "news",
-   "title": "Abadiño y la Diputación presentarán el 16 de diciembre el proceso participativo del centro de mayores - El Correo",
-   "summary": "Abadiño y la Diputación presentarán el 16 de diciembre el proceso participativo del centro de mayores El Correo",
-   "source": "Citizen participation",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOVpSUnkzU2F1RWg1Um81U2pkT3JKdlVrRWpHQmUtaWxFWGp6ZlhxTkdQSHlKTC1aNUp3Vkp3QmJDcTBNR3FEZGVGTHBDOUFXZGZDMVJUUTlHQ0ZzazBRVFNkb1NZZUF5UkhtWjVyVUZaMzFxMGhxcG03eGNWZVlHQkwxN2s4Yi05TjVoY1NzLVVaTmFLX1JmU0dBMF9UWlctMlN0SkVTeElSNmxIVTc2aE1YTXAyamhJSjhqX0ozM0g1bDlCbXpzUHYzSE8zX2hYRld5RtIB2gFBVV95cUxQVHFEZm9veVFEYjBTNko5ZW5odzBIUW1RUGZlaDZoT1dMeHdzTWExbElHbVVrc21WZnRZN21WbGhLYWhNQTZ2SHZOTUhCSGRUVkQ1OVJzWjkzLW8zU0lMcENpRzBxX29MR1A3NXZ6dURKcloyZVZnamlEVndHaGUyOXQ3ZlJfOGxQOTZQdTA2VkJ4b09mRjVvZ2RWc3hOZ1FzY2ZZSlRpenFlX3RJdWxrdzRzeURpWXJteFRUT0k3OW9qcVZHMG16bGY2VnBLOWlkc0c2bURuOEZrdw?oc=5",
-   "domain": "PAR",
-   "territory": "Bizkaia",
-   "services": [
-    "SV6"
-   ],
-   "deadline": null,
-   "orgs": [
-    "abadino"
-   ]
-  },
-  {
-   "id": "fa51ade444e3",
-   "date": "2026-12-11",
-   "kind": "news",
-   "title": "Emakumeentzako formazio tailerra antolatu du Mairi Eskola Feministak, gaurko",
-   "summary": "Galdakaoko Mairi Emakume Feminista Batzak berdintasuna lortzeko lan egiten du eta bide horretan, Mairi Eskola Feminista... The post Emakumeentzako formazio tailerra antolatu du Mairi Eskola Feministak, gaurko appeared first on BINKE .",
-   "source": "BINKE",
-   "url": "https://binke.eus/emakumeentzako-formazio-tailerra-antolatu-du-mairi-eskola-feministak-gaurko/",
-   "domain": "TS",
-   "territory": "Bizkaia",
-   "services": [],
-   "deadline": null,
-   "orgs": [
-    "galdakao"
-   ]
   },
   {
    "id": "s4",
@@ -320,155 +135,6 @@
    "action": "Read the plan and offer communication support for its launch."
   },
   {
-   "id": "t8",
-   "date": "2026-12-10",
-   "kind": "tender",
-   "title": "System to measure the impact of Basque-language media",
-   "summary": "Open tender from Gobierno Vasco. Offers close 11/01/2027 at 08:30.",
-   "source": "Contratación Euskadi (Open Data)",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/el-objeto-del-contrato-es-contratacion-servicio-especializado-diseno-y-puesta-marcha-sistema-riguroso-repetible-y-sostenible-medicion-del-impacto-medios-comunicacion-euskera-sistema-debera-medir-impacto-estos-medios-comunicacion-sociedad-vasca-y-particul/webkpe00-kpesimpc/es/",
-   "domain": "CUL",
-   "territory": "Euskadi",
-   "deadline": "2027-01-11",
-   "orgs": [
-    "gv"
-   ],
-   "services": [
-    "SV1"
-   ],
-   "why": "A research and consulting contract on Basque-language media. Needs measurement skills.",
-   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
-  },
-  {
-   "id": "t9",
-   "date": "2026-12-10",
-   "kind": "tender",
-   "title": "Vitoria-Gasteiz: better marketing of local agroecological produce",
-   "summary": "Open tender from Ayuntamiento de Vitoria-Gasteiz. Offers close 15/01/2027 at 14:00.",
-   "source": "Contratación Euskadi (Open Data)",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-diseno-coordinacion-y-dinamizacion-acciones-mejora-comercializacion-productos-agroecologicos-basaldea-y-otras-productoras-del-territorio/expjaso770252/webkpe00-kpesimpc/es/",
-   "domain": "ECO",
-   "territory": "Araba",
-   "deadline": "2027-01-15",
-   "orgs": [
-    "vitoria"
-   ],
-   "services": [
-    "SV1",
-    "SV2"
-   ],
-   "why": "Design and coordination of actions to help local producers sell, with a year-round planning window.",
-   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
-  },
-  {
-   "id": "0087284cb5b3",
-   "date": "2026-12-10",
-   "kind": "news",
-   "title": "El objeto del contrato es la contratación de un servicio especializado para el diseño y puesta en marcha de un sistema riguroso, repetible y sostenible de medición del impacto de los medios de comunicación en euskera. El sistema deberá medir el impacto d - Euskadi.eus",
-   "summary": "El objeto del contrato es la contratación de un servicio especializado para el diseño y puesta en marcha de un sistema riguroso, repetible y sostenible de medición del impacto de los medios de comunicación en euskera. El sistema deberá medir el impacto d Euskadi.eus",
-   "source": "Basque Government notices (news search)",
-   "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxOeGh2dHBiX1V6UzNkSEpOTjlRQnB3d0xaZ3EyUUY3MGZZelVuWEY3Z0l1S2hsdG5ieWw5TGt6TDZsbUNyMDY5LWs5ZkNyd2s0RXdVdzFBYk5iUmJUdnNacmUwRDVIOXZzS05uSERMemZNcU1yX0kxWTkxdUoxaXE5d2RIWTVacURtR2p1S1hBOHFxdHRZeXVudUR3TC1KTGYzSHB0VFdkOUthNUhDaU1nbFVWelNldjJJOWxYMXlhM0Q0SnJFUFFTNVlRdHJWZmZGMUNqb2I4cmtjMWNmYVc0Wk5tNnJsMmthQ0JLRWRKXy1YWVRIb2h5MUdoMWlnQ2Q1dmNpYUtyal91RkNOVTFraHhLRGxnWC10XzJYWDJqWDBVTWluMFphU0tHWTB6SlVfekRlQXRFbHNVR1ZmanFubXlBM0J5UzNPYjhHZmZiWkJ6QlYzSXVXTGp1TEpZbTQ4a0k5blR6eklST01jdkZBck9LR0ljRk15YXlWaFAtdWZVT3FnYW1nNldlamowUm5adDV3bUxCUjJfSW0tdmVrb05qbGEzWFVfWU14Qk5weWJMR21RejJBVGQ1R29feWh5?oc=5",
-   "domain": "CUL",
-   "territory": "Euskadi",
-   "services": [
-    "SV2"
-   ],
-   "deadline": null,
-   "orgs": []
-  },
-  {
-   "id": "0bc12a373095",
-   "date": "2026-12-08",
-   "kind": "news",
-   "title": "Galdakao reivindica el comercio local en su campaña navideña - El Correo",
-   "summary": "Galdakao reivindica el comercio local en su campaña navideña El Correo",
-   "source": "Local commerce campaigns",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZG9OUHg3Zl9MTUQxSThObi1tUFctcG9UQ2NhOEVWLVdwSEVnRDVJZF9oYnBPVTNoZjRlejF4UGhXcjZpdl94dFlmbGJLRFVCU2pIR1NBM0RvVVhVQXk3QVJXVVdJRnVsTXN1dUNTbU5jUlJzUEZWTERXeEJkVjIzdXpmYjQtNmd0bjVncXZhNzJqRVdyZ0JFTzZHN0FhdktSVnlfMGg4ZWhXdldBSkZyRzhDLWNhZ9IBuwFBVV95cUxPUWFUc2N1UlpJelpfUENTR3NreHZseC1LcjdEanhvX2FTMmEtX1U4UXY5ZnB2RXMzSDdyWU04NFNfTjNVV3VhQUVmTnh6N29wUFlZcnViTmRuTFdmWmNhSE5ib1JQbUJIU1F1WkRWeVh0UDhuMXFsdHZnZ1hDSWFKcGt2emdYMURZVm9aYWZHMnptUnU5OE9qQ0dFSnBGTGY1NHF1OGxTUlBjejFvdFhzckJ2emxJcTFiaUp3?oc=5",
-   "domain": "ECO",
-   "territory": "Bizkaia",
-   "services": [
-    "SV3"
-   ],
-   "deadline": null,
-   "orgs": [
-    "galdakao"
-   ]
-  },
-  {
-   "id": "106be192e9e3",
-   "date": "2026-12-07",
-   "kind": "tender",
-   "title": "Servicio municipal para el envejecimiento, acompañamiento y participación social de las personas senior de Bilbao (BIZIALDI)",
-   "summary": "Open tender from Ayuntamiento de Bilbao. Offers close 23/12/2026 13:00.",
-   "source": "Open tenders · Basque public buyers",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-municipal-envejecimiento-acompanamiento-y-participacion-social-personas-senior-bilbao-bizialdi/webkpe00-kpesimpc/es/",
-   "domain": "DEV",
-   "territory": "Bizkaia",
-   "services": [
-    "SV2"
-   ],
-   "deadline": "2026-12-23",
-   "orgs": []
-  },
-  {
-   "id": "t7",
-   "date": "2026-12-06",
-   "kind": "tender",
-   "title": "EITB: strategic communication and promotion services",
-   "summary": "Open tender from Grupo EITB. Offers close 12/01/2027 at 13:00.",
-   "source": "Contratación Euskadi (Open Data)",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicios-integrales-comunicacion-estrategica-y-promocion/webkpe00-kpesimpc/es/",
-   "domain": "CUL",
-   "territory": "Euskadi",
-   "deadline": "2027-01-12",
-   "orgs": [
-    "eitb"
-   ],
-   "services": [
-    "SV1",
-    "SV2"
-   ],
-   "why": "Strategic communication and promotion for the public broadcaster. Likely large: consider a joint bid.",
-   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
-  },
-  {
-   "id": "1d39058a3e05",
-   "date": "2026-12-06",
-   "kind": "news",
-   "title": "Basauri repartirá premios por comprar en el comercio local esta Navidad - Radio Popular de Bilbao",
-   "summary": "Basauri repartirá premios por comprar en el comercio local esta Navidad Radio Popular de Bilbao",
-   "source": "Local commerce campaigns",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3lyYkNhRHlPN2xDWnc5S0dIVXlkbU9RTGlTS3JrTE5OTWsxVFRoYWJfNW9iMDIwMFpyNG1HaXR2eGlwa1lscjVIZVJtVTZSLUJ3TXR1UjdGLW9ublI1U0Z5cDhKR3htUk5vcDJQRm5HQ0xPc0pSdEZaZGNPUy12aVhUbjA2ZktDT0plb2R6MHRUUU9NSkpYc2VPeDdkUHZ1ay1iTy1lWQ?oc=5",
-   "domain": "ECO",
-   "territory": "Bizkaia",
-   "services": [],
-   "deadline": null,
-   "orgs": [
-    "basauri"
-   ]
-  },
-  {
-   "id": "t5",
-   "date": "2026-12-03",
-   "kind": "tender",
-   "title": "Erandio: social media for the youth area",
-   "summary": "Open tender from Ayuntamiento de Erandio. Offers close 21/12/2026 at 14:00.",
-   "source": "Contratación Euskadi (Open Data)",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-integral-soporte-gestion-dinamizacion-y-nutricion-redes-sociales-del-area-juventud-del-ayuntamiento-erandio-09cont-2026-000014/webkpe00-kpesimpc/es/",
-   "domain": "PAR",
-   "territory": "Bizkaia",
-   "deadline": "2026-12-21",
-   "orgs": [
-    "erandio"
-   ],
-   "services": [
-    "SV5",
-    "SV2"
-   ],
-   "why": "A social media contract at a Bizkaia council.",
-   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
-  },
-  {
    "id": "s7",
    "date": "2026-12-02",
    "kind": "news",
@@ -489,22 +155,6 @@
    "need": "Deliver the reinforced commerce strategy",
    "why": "More public money for local retail means more strategies and campaigns to be commissioned by councils and traders.",
    "action": "Track the grant calls that follow and prepare a joint offer with traders' associations."
-  },
-  {
-   "id": "f89e5181a454",
-   "date": "2026-12-02",
-   "kind": "news",
-   "title": "Pamplona retoma el proceso participativo sobre los usos deportivos del futuro edificio del Aquavox San Agustín - Pamplona Actual",
-   "summary": "Pamplona retoma el proceso participativo sobre los usos deportivos del futuro edificio del Aquavox San Agustín Pamplona Actual",
-   "source": "Citizen participation",
-   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPNEdoMHcxVGlCWS1ZVlIyMGcxRjl5SmxtVHNoZU91VWNKak1SZUEzSFlXaWJxTmtQVGxyZ3BfMGxCSUJBdlEyZllKbXNNcW9GeWxTVWF1QlhxTXhFSHh0VjlzQkN5UmtUdzF5cU4tWGJ2ZDlXdTJaSklDOUkyOTJSM1RlTHJOR01rRXdBeDluMERXdTQ0WWFhaC01SzY1YmxxRXlCWExET2l2bzNTUmhyeGs1a09jWGwyVHRMcFFOUHMtdkg0TVd6VXpGT1paX0hEdzZsb29EaVFTRk9QVE5yU2d2VTNTMnBCUTVXbE96Mm1NbU1VSmNKZUkxSm5fYXhObWxfQ2hxb1F2N2tlWUhMMU5iUFVySmZ1cW1KT2pSek9DQXFaOUFyOVBteTdWTWc?oc=5",
-   "domain": "PAR",
-   "territory": "Navarre",
-   "services": [
-    "SV6"
-   ],
-   "deadline": null,
-   "orgs": []
   },
   {
    "id": "g1",
@@ -528,232 +178,6 @@
    "need": "Prepare participation projects before the deadline",
    "why": "Councils can fund a participation project that Tokikoop could design and run.",
    "action": "In January, offer Basauri, Galdakao and Abadiño a draft project they can submit."
-  },
-  {
-   "id": "t3",
-   "date": "2026-12-01",
-   "kind": "tender",
-   "title": "Durango: Basque-language use plan and AROA plan, training and activities",
-   "summary": "Open tender from Ayuntamiento de Durango. Offers close 17/12/2026 at 15:00.",
-   "source": "Contratación Euskadi (Open Data)",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/desarrollo-del-plan-uso-del-euskera-y-del-plan-aroa-formacion-y-dinamizacion/webkpe00-kpesimpc/es/",
-   "domain": "CUL",
-   "territory": "Bizkaia",
-   "deadline": "2026-12-17",
-   "orgs": [
-    "durango"
-   ],
-   "services": [
-    "SV1"
-   ],
-   "why": "A Basque-language planning and activation contract near your base. Includes training, so check the scope.",
-   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
-  },
-  {
-   "id": "t2",
-   "date": "2026-11-30",
-   "kind": "tender",
-   "title": "Social media content for the Basque Government's food and agriculture department",
-   "summary": "Open tender from Gobierno Vasco. Offers close 16/12/2026 at 13:00.",
-   "source": "Contratación Euskadi (Open Data)",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/contratacion-servicios-profesionales-gestion-dinamizacion-y-creacion-contenidos-redes-sociales-del-departamento-alimentacion-desarrollo-rural-agricultura-y-pesca-del-gobierno-vasco/webkpe00-kpesimpc/es/",
-   "domain": "DEV",
-   "territory": "Euskadi",
-   "deadline": "2026-12-16",
-   "orgs": [
-    "gv"
-   ],
-   "services": [
-    "SV5",
-    "SV2"
-   ],
-   "why": "Content creation and social media management for a public department.",
-   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
-  },
-  {
-   "id": "ad4502f5bf33",
-   "date": "2026-11-27",
-   "kind": "grant",
-   "title": "Subvenciones, para el año 2027, destinadas a empresas, entidades privadas, cooperativas y entidades sin ánimo de lucro para la contratación de consultoras homologadas por Emakunde-Instituto Vasco de la Mujer, con el fin de realizar diagnósticos y planes de igualdad de mujeres y hombres, impartir formación en materia de igualdad y promover la implantación de las medidas previstas en dichos planes, todo ello en el marco del régimen de ayudas de minimis.",
-   "summary": "Subvenciones, para el año 2027, destinadas a empresas, entidades privadas, cooperativas y entidades sin ánimo de lucro para la contratación de consultoras homologadas por Emakunde-Instituto Vasco de la Mujer, con el fin de realizar diagnósticos y planes de igualdad de mujeres y hombres, impartir formación en materia de igualdad y promover la implantación de las medidas previstas en dichos planes, ",
-   "source": "Open Data Euskadi · grants, last 90 days",
-   "url": "https://www.emakunde.euskadi.eus/ayuda_subvencion/2026/enp-2027/webema01-contentemakunde/es/",
-   "domain": "ECO",
-   "territory": "Euskadi",
-   "services": [
-    "SV1"
-   ],
-   "deadline": "2027-01-13",
-   "orgs": []
-  },
-  {
-   "id": "856e0e1330c6",
-   "date": "2026-11-27",
-   "kind": "grant",
-   "title": "(PREVENCIÓN COMPORTAMIENTOS VIOLENTOS) Subvenciones a organizaciones, asociaciones y fundaciones que impulsen y promuevan acciones de sensibilización y/o de prevención de la violencia machista contra las mujeres durante el año 2027.",
-   "summary": "(PREVENCIÓN COMPORTAMIENTOS VIOLENTOS) Subvenciones a organizaciones, asociaciones y fundaciones que impulsen y promuevan acciones de sensibilización y/o de prevención de la violencia machista contra las mujeres durante el año 2027.",
-   "source": "Open Data Euskadi · grants, last 90 days",
-   "url": "https://www.emakunde.euskadi.eus/ayuda_subvencion/2026/ind-2027/webema01-contentemakunde/es/",
-   "domain": "TS",
-   "territory": "Euskadi",
-   "services": [
-    "SV2"
-   ],
-   "deadline": "2027-01-13",
-   "orgs": []
-  },
-  {
-   "id": "90af5d01e647",
-   "date": "2026-11-26",
-   "kind": "tender",
-   "title": "Servicio de gestión de las redes sociales del Servicio de Cultura del Ayuntamiento de Vitoria-Gasteiz.",
-   "summary": "Open tender from Ayuntamiento de Vitoria-Gasteiz. Offers close 14/12/2026 14:00.",
-   "source": "Open tenders · Basque public buyers",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-gestion-redes-sociales-del-servicio-cultura-del-ayuntamiento-vitoria-gasteiz/webkpe00-kpesimpc/es/",
-   "domain": "CUL",
-   "territory": "Araba",
-   "services": [
-    "SV2"
-   ],
-   "deadline": "2026-12-14",
-   "orgs": [
-    "vitoria"
-   ]
-  },
-  {
-   "id": "t6",
-   "date": "2026-11-24",
-   "kind": "tender",
-   "title": "Bizkaia Council: web and social media content for Social Cohesion",
-   "summary": "Open tender from Diputación Foral de Bizkaia. Offers close 28/12/2026 at 12:00.",
-   "source": "Contratación Euskadi (Open Data)",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/contrato-servicios-gestion-creacion-contenidos-y-dinamizacion-digital-webs-y-redes-sociales-direccion-cohesion-social/webkpe00-kpesimpc/es/",
-   "domain": "TS",
-   "territory": "Bizkaia",
-   "deadline": "2026-12-28",
-   "orgs": [
-    "dfb"
-   ],
-   "services": [
-    "SV5",
-    "SV2"
-   ],
-   "why": "Digital content on social cohesion for the Provincial Council, linked to your third-sector area.",
-   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
-  },
-  {
-   "id": "b439ea4ae80c",
-   "date": "2026-11-20",
-   "kind": "tender",
-   "title": "Servicios de logística operativa en eventos",
-   "summary": "Open tender from Grupo Euskal Irrati Telebista. Offers close 23/12/2026 13:00.",
-   "source": "Open tenders · Basque public buyers",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicios-logistica-operativa-eventos/expjaso765248/webkpe00-kpesimpc/es/",
-   "domain": "DEV",
-   "territory": "Euskadi",
-   "services": [
-    "SV4"
-   ],
-   "deadline": "2026-12-23",
-   "orgs": [
-    "eitb"
-   ]
-  },
-  {
-   "id": "33e3f2e0898b",
-   "date": "2026-11-19",
-   "kind": "tender",
-   "title": "Comercialización y planificación de espacios publicitarios, contenidos, eventos y merchandising.",
-   "summary": "Open tender from Grupo Euskal Irrati Telebista. Offers close 24/12/2026 13:00.",
-   "source": "Open tenders · Basque public buyers",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/comercializacion-y-planificacion-espacios-publicitarios-contenidos-eventos-y-merchandising/webkpe00-kpesimpc/es/",
-   "domain": "DEV",
-   "territory": "Euskadi",
-   "services": [
-    "SV4"
-   ],
-   "deadline": "2026-12-24",
-   "orgs": [
-    "eitb"
-   ]
-  },
-  {
-   "id": "t1",
-   "date": "2026-11-18",
-   "kind": "tender",
-   "title": "Campaign to promote Basque retail",
-   "summary": "Open tender from Gobierno Vasco. Offers close 18/12/2026 at 08:30.",
-   "source": "Contratación Euskadi (Open Data)",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/realizacion-campana-puesta-valor-del-comercio-vasco/webkpe00-kpesimpc/es/",
-   "domain": "ECO",
-   "territory": "Euskadi",
-   "deadline": "2026-12-18",
-   "orgs": [
-    "gv"
-   ],
-   "services": [
-    "SV3",
-    "SV2"
-   ],
-   "why": "An advertising campaign for local retail: the closest match to your services and your commerce signals.",
-   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
-  },
-  {
-   "id": "t4",
-   "date": "2026-11-18",
-   "kind": "tender",
-   "title": "External communication for Bidasoa Activa and the Bidasoa Txingudi consortium",
-   "summary": "Open tender from Bidasoa Activa. Offers close 17/12/2026 at 14:00.",
-   "source": "Contratación Euskadi (Open Data)",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/contratacion-servicios-comunicacion-externa-agencia-desarrollo-del-bidasoa-s-bidasoa-activa-y-del-consorcio-transfronterizo-bidasoa-txingudi/webkpe00-kpesimpc/es/",
-   "domain": "DEV",
-   "territory": "Gipuzkoa",
-   "deadline": "2026-12-17",
-   "orgs": [
-    "bidasoa"
-   ],
-   "services": [
-    "SV2"
-   ],
-   "why": "A full external communication service for a development agency.",
-   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
-  },
-  {
-   "id": "da1498144a97",
-   "date": "2026-11-13",
-   "kind": "tender",
-   "title": "Servicio de consultoría y asistencia técnica para el diseño, ejecución y seguimiento de la estrategia de comunicación digital del Gobierno Vasco",
-   "summary": "Open tender from Gobierno Vasco. Offers close 14/12/2026 09:30.",
-   "source": "Open tenders · Basque public buyers",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-consultoria-y-asistencia-tecnica-diseno-ejecucion-y-seguimiento-estrategia-comunicacion-digital-del-gobierno-vasco/webkpe00-kpesimpc/es/",
-   "domain": "DEV",
-   "territory": "Euskadi",
-   "services": [
-    "SV1",
-    "SV2"
-   ],
-   "deadline": "2026-12-14",
-   "orgs": [
-    "gv"
-   ]
-  },
-  {
-   "id": "4678bc9c3db9",
-   "date": "2026-11-06",
-   "kind": "tender",
-   "title": "Servicio de redacción, implantación y dirección de memorias, planes de seguridad o autoprotección o dispositivos de riesgos previsibles de actividades y espectáculos públicos incluidos en los eventos promovidos por el Ayuntamiento de Basauri.",
-   "summary": "Open tender from Ayuntamiento de Basauri. Offers close 14/12/2026 18:00.",
-   "source": "Open tenders · Basque public buyers",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-redaccion-implantacion-y-direccion-memorias-planes-seguridad-o-autoproteccion-o-dispositivos-riesgos-previsibles-actividades-y-espectaculos-publicos-incluidos-eventos-promovidos-ayuntamiento-basauri/expjaso758955/webkpe00-kpesimpc/es/",
-   "domain": "DEV",
-   "territory": "Bizkaia",
-   "services": [
-    "SV4"
-   ],
-   "deadline": "2026-12-14",
-   "orgs": [
-    "basauri"
-   ]
   },
   {
    "id": "p1",
@@ -823,113 +247,214 @@
    "services": [
     "SV3"
    ]
-  }
- ],
- "log": [
-  {
-   "source": "Irekia (Basque Government)",
-   "status": "ok",
-   "fetched": 15,
-   "new": 1
   },
   {
-   "source": "Open Data Euskadi · grants, last 90 days",
-   "status": "ok",
-   "fetched": 114,
-   "new": 2
+   "id": "t1",
+   "date": "2026-11-18",
+   "kind": "tender",
+   "title": "Campaign to promote Basque retail",
+   "summary": "Open tender from Gobierno Vasco. Offers close 18/12/2026 at 08:30.",
+   "source": "Contratación Euskadi (Open Data)",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/realizacion-campana-puesta-valor-del-comercio-vasco/webkpe00-kpesimpc/es/",
+   "domain": "ECO",
+   "territory": "Euskadi",
+   "deadline": "2026-12-18",
+   "orgs": [
+    "gv"
+   ],
+   "services": [
+    "SV3",
+    "SV2"
+   ],
+   "why": "An advertising campaign for local retail: the closest match to your services and your commerce signals.",
+   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
   },
   {
-   "source": "Open tenders · Basque public buyers",
-   "status": "ok",
-   "fetched": 399,
-   "new": 6
+   "id": "t2",
+   "date": "2026-11-30",
+   "kind": "tender",
+   "title": "Social media content for the Basque Government's food and agriculture department",
+   "summary": "Open tender from Gobierno Vasco. Offers close 16/12/2026 at 13:00.",
+   "source": "Contratación Euskadi (Open Data)",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/contratacion-servicios-profesionales-gestion-dinamizacion-y-creacion-contenidos-redes-sociales-del-departamento-alimentacion-desarrollo-rural-agricultura-y-pesca-del-gobierno-vasco/webkpe00-kpesimpc/es/",
+   "domain": "DEV",
+   "territory": "Euskadi",
+   "deadline": "2026-12-16",
+   "orgs": [
+    "gv"
+   ],
+   "services": [
+    "SV5",
+    "SV2"
+   ],
+   "why": "Content creation and social media management for a public department.",
+   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
   },
   {
-   "source": "Municipal council meetings (news search)",
-   "status": "ok",
-   "fetched": 8,
-   "new": 0
+   "id": "t3",
+   "date": "2026-12-01",
+   "kind": "tender",
+   "title": "Durango: Basque-language use plan and AROA plan, training and activities",
+   "summary": "Open tender from Ayuntamiento de Durango. Offers close 17/12/2026 at 15:00.",
+   "source": "Contratación Euskadi (Open Data)",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/desarrollo-del-plan-uso-del-euskera-y-del-plan-aroa-formacion-y-dinamizacion/webkpe00-kpesimpc/es/",
+   "domain": "CUL",
+   "territory": "Bizkaia",
+   "deadline": "2026-12-17",
+   "orgs": [
+    "durango"
+   ],
+   "services": [
+    "SV1"
+   ],
+   "why": "A Basque-language planning and activation contract near your base. Includes training, so check the scope.",
+   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
   },
   {
-   "source": "Basque Government notices (news search)",
-   "status": "ok",
-   "fetched": 100,
-   "new": 3
+   "id": "t4",
+   "date": "2026-11-18",
+   "kind": "tender",
+   "title": "External communication for Bidasoa Activa and the Bidasoa Txingudi consortium",
+   "summary": "Open tender from Bidasoa Activa. Offers close 17/12/2026 at 14:00.",
+   "source": "Contratación Euskadi (Open Data)",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/contratacion-servicios-comunicacion-externa-agencia-desarrollo-del-bidasoa-s-bidasoa-activa-y-del-consorcio-transfronterizo-bidasoa-txingudi/webkpe00-kpesimpc/es/",
+   "domain": "DEV",
+   "territory": "Gipuzkoa",
+   "deadline": "2026-12-17",
+   "orgs": [
+    "bidasoa"
+   ],
+   "services": [
+    "SV2"
+   ],
+   "why": "A full external communication service for a development agency.",
+   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
   },
   {
-   "source": "Local commerce campaigns",
-   "status": "ok",
-   "fetched": 17,
-   "new": 3
+   "id": "t5",
+   "date": "2026-12-03",
+   "kind": "tender",
+   "title": "Erandio: social media for the youth area",
+   "summary": "Open tender from Ayuntamiento de Erandio. Offers close 21/12/2026 at 14:00.",
+   "source": "Contratación Euskadi (Open Data)",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-integral-soporte-gestion-dinamizacion-y-nutricion-redes-sociales-del-area-juventud-del-ayuntamiento-erandio-09cont-2026-000014/webkpe00-kpesimpc/es/",
+   "domain": "PAR",
+   "territory": "Bizkaia",
+   "deadline": "2026-12-21",
+   "orgs": [
+    "erandio"
+   ],
+   "services": [
+    "SV5",
+    "SV2"
+   ],
+   "why": "A social media contract at a Bizkaia council.",
+   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
   },
   {
-   "source": "Citizen participation",
-   "status": "ok",
-   "fetched": 9,
-   "new": 4
+   "id": "t6",
+   "date": "2026-11-24",
+   "kind": "tender",
+   "title": "Bizkaia Council: web and social media content for Social Cohesion",
+   "summary": "Open tender from Diputación Foral de Bizkaia. Offers close 28/12/2026 at 12:00.",
+   "source": "Contratación Euskadi (Open Data)",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/contrato-servicios-gestion-creacion-contenidos-y-dinamizacion-digital-webs-y-redes-sociales-direccion-cohesion-social/webkpe00-kpesimpc/es/",
+   "domain": "TS",
+   "territory": "Bizkaia",
+   "deadline": "2026-12-28",
+   "orgs": [
+    "dfb"
+   ],
+   "services": [
+    "SV5",
+    "SV2"
+   ],
+   "why": "Digital content on social cohesion for the Provincial Council, linked to your third-sector area.",
+   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
   },
   {
-   "source": "Third sector",
-   "status": "ok",
-   "fetched": 14,
-   "new": 0
+   "id": "t7",
+   "date": "2026-12-06",
+   "kind": "tender",
+   "title": "EITB: strategic communication and promotion services",
+   "summary": "Open tender from Grupo EITB. Offers close 12/01/2027 at 13:00.",
+   "source": "Contratación Euskadi (Open Data)",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicios-integrales-comunicacion-estrategica-y-promocion/webkpe00-kpesimpc/es/",
+   "domain": "CUL",
+   "territory": "Euskadi",
+   "deadline": "2027-01-12",
+   "orgs": [
+    "eitb"
+   ],
+   "services": [
+    "SV1",
+    "SV2"
+   ],
+   "why": "Strategic communication and promotion for the public broadcaster. Likely large: consider a joint bid.",
+   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
   },
   {
-   "source": "Basque language campaigns",
-   "status": "ok",
-   "fetched": 0,
-   "new": 0
+   "id": "t8",
+   "date": "2026-12-10",
+   "kind": "tender",
+   "title": "System to measure the impact of Basque-language media",
+   "summary": "Open tender from Gobierno Vasco. Offers close 11/01/2027 at 08:30.",
+   "source": "Contratación Euskadi (Open Data)",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/el-objeto-del-contrato-es-contratacion-servicio-especializado-diseno-y-puesta-marcha-sistema-riguroso-repetible-y-sostenible-medicion-del-impacto-medios-comunicacion-euskera-sistema-debera-medir-impacto-estos-medios-comunicacion-sociedad-vasca-y-particul/webkpe00-kpesimpc/es/",
+   "domain": "CUL",
+   "territory": "Euskadi",
+   "deadline": "2027-01-11",
+   "orgs": [
+    "gv"
+   ],
+   "services": [
+    "SV1"
+   ],
+   "why": "A research and consulting contract on Basque-language media. Needs measurement skills.",
+   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
   },
   {
-   "source": "Geuria (Hego Uribe)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
-   "new": 0
+   "id": "t9",
+   "date": "2026-12-10",
+   "kind": "tender",
+   "title": "Vitoria-Gasteiz: better marketing of local agroecological produce",
+   "summary": "Open tender from Ayuntamiento de Vitoria-Gasteiz. Offers close 15/01/2027 at 14:00.",
+   "source": "Contratación Euskadi (Open Data)",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-diseno-coordinacion-y-dinamizacion-acciones-mejora-comercializacion-productos-agroecologicos-basaldea-y-otras-productoras-del-territorio/expjaso770252/webkpe00-kpesimpc/es/",
+   "domain": "ECO",
+   "territory": "Araba",
+   "deadline": "2027-01-15",
+   "orgs": [
+    "vitoria"
+   ],
+   "services": [
+    "SV1",
+    "SV2"
+   ],
+   "why": "Design and coordination of actions to help local producers sell, with a year-round planning window.",
+   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
   },
   {
+   "id": "n1",
+   "date": "2026-12-14",
+   "kind": "news",
+   "title": "Galdakao opens a Christmas shop-window contest with 3,000 euros in prizes",
+   "summary": "The council and the Gu Dendari shopkeepers' association run it until 6 January, with public voting.",
    "source": "BINKE",
-   "status": "ok",
-   "fetched": 12,
-   "new": 1
-  },
-  {
-   "source": "Berria",
-   "status": "ok",
-   "fetched": 15,
-   "new": 0
-  },
-  {
-   "source": "EITB",
-   "status": "ok",
-   "fetched": 19,
-   "new": 0
-  },
-  {
-   "source": "Goiena",
-   "status": "ok",
-   "fetched": 20,
-   "new": 1
-  },
-  {
-   "source": "Anboto",
-   "status": "ok",
-   "fetched": 20,
-   "new": 1
-  },
-  {
-   "source": "Konfekoop (cooperatives)",
-   "status": "ok",
-   "fetched": 10,
-   "new": 0
-  },
-  {
-   "source": "REAS Euskadi (social economy)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
-   "new": 0
+   "url": "https://binke.eus/gabonetako-erakusleihoen-lehiaketak-3-000-euro-banatuko-ditu-galdakaoko-saltoki-onenen-artean/",
+   "domain": "ECO",
+   "territory": "Bizkaia",
+   "theme": "commerce",
+   "orgs": [
+    "galdakao"
+   ],
+   "services": [
+    "SV4"
+   ],
+   "need": "Events and promotion with the shopkeepers' association",
+   "why": "Galdakao and its shopkeepers organise commerce events together, a chance to offer design and coordination.",
+   "action": "Contact Gu Dendari and the council's commerce area with an event idea for spring."
   }
  ],
- "rules": 2
+ "log": []
 }

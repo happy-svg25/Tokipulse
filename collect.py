@@ -117,7 +117,7 @@ def words(title):
 def main():
     cfg = json.load(open("config.json", encoding="utf-8"))
     store = json.load(open("data/items.json", encoding="utf-8"))
-    if store.get("rules") != cfg["rules"]:             # filters changed: rebuild collected items
+    if store.get("rules") != cfg["rules"]:            # filters changed: rebuild collected items
         store["items"] = [i for i in store["items"] if len(i["id"]) <= 4]
         store["rules"] = cfg["rules"]
     items = {i["id"]: i for i in store["items"]}

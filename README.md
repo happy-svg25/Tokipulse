@@ -22,3 +22,9 @@ before publishing; fix or delete the failed ones in `config.json`.
 - Matching uses keywords, not AI. Check items marked "Auto-matched".
 - Tenders come from the official Open Data Euskadi list (last 90 days, open only). Always check the notice itself.
 - GitHub pauses scheduled runs after 60 days with no repository activity.
+
+## Listening sessions and AI
+New session → upload a Word, PDF or text file (or paste notes) → Save → analyse.
+- Free: "Copy for an AI assistant", paste into any assistant, paste its answer back.
+- One click: add an Anthropic API key (paid). It is stored in your browser only, never in GitHub.
+Remove people's names before analysing: the notes are sent to the AI service. Check the client agrees.

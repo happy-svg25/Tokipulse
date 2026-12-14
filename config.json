@@ -76,7 +76,7 @@
   },
   {
    "id": "SV6",
-   "name": "Listening & participation (confirm with Tokikoop)",
+   "name": "Listening & participation",
    "keywords": [
     "participacion ciudadana",
     "participativ",
@@ -581,5 +581,6 @@
   "asociaciones",
   "elkarte",
   "tercer sector"
- ]
+ ],
+ "ai_model": "claude-sonnet-5-5"
 }
