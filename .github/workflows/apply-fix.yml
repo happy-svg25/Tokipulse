@@ -1,0 +1,61 @@
+name: Apply filter fix (temporary)
+on:
+  push:
+    paths: [".github/workflows/apply-fix.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: tokipulse
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Change config and collector
+        run: |
+          python3 - <<'PY'
+          import json
+          c=json.load(open('config.json'))
+          c['rules']=2
+          c['sources']=[s for s in c['sources'] if s['name'] not in ('Sareen Sarea','Bizitegi')]
+          for s in c['sources']:
+              if 'news.google' in s['url']: s['require_place']=True
+              if s['name'].startswith('Geuria'): s['status']='Feed checked 14 Dec 2026'
+          PART=["participacion ciudadana","participativ","parte-hartze","parte hartze","proceso de escucha","entzute","deliberativ"]
+          for sv in c['services']:
+              if sv['id']=='SV6': sv['keywords']=PART
+              if sv['id']=='SV4': sv['keywords']=["evento","jornada","ekitaldi","jardunaldi","feria","azoka"]
+          c['domains']['PAR']['keywords']=PART+["presupuestos participativos","aurrekontu parte","consulta ciudadana"]
+          c['exclude_keywords']+=["asfaltado","patrocinio","ganader","pesca","osakidetza","trafico de","estupefaciente","delincuencial","proteccion civil","horizon","erasmus","i+d","linea 5","carbono","material fiestas"]
+          c['grant_keywords']=["comercio","merkataritza","participacion ciudadana","herritarren parte","comunicacion y","campana","euskera","euskara","cooperativ","kooperatib","asociaciones","elkarte","tercer sector"]
+          json.dump(c,open('config.json','w'),ensure_ascii=False,indent=1)
+
+          p=open('collect.py').read()
+          def rep(a,b):
+              global p
+              assert a in p,a; p=p.replace(a,b)
+          rep('root = ET.fromstring(raw)','root = ET.fromstring(raw.lstrip(b"\\xef\\xbb\\xbf \\t\\r\\n"))')
+          rep('    if it.get("kind") == "grant" and not services:\n        return None','''    if it.get("kind") == "grant" and not has(norm(it["title"]), cfg["grant_keywords"]):
+                  return None
+              if not it.get("kind") and not services and not any(has(text, t["keywords"]) for t in cfg["themes"]):
+                  return None
+              if src.get("require_place") and not has(text, sum(PLACES.values(), []) + ["euskadi", "vasco", "euskal", "euskadi.eus"]):
+                  return None''')
+          rep('def main():','''def words(title):
+              return {w for w in re.findall(r"[a-z0-9]+", norm(title)) if len(w) > 4}
+
+          def main():''')
+          rep('    items = {i["id"]: i for i in store["items"]}','''    if store.get("rules") != cfg["rules"]:             # filters changed: rebuild collected items
+                  store["items"] = [i for i in store["items"] if len(i["id"]) <= 4]
+                  store["rules"] = cfg["rules"]
+              items = {i["id"]: i for i in store["items"]}''')
+          rep('urls = {i["url"] for i in items.values() if i["kind"] in ("tender", "grant")}','urls = {i["url"] for i in items.values() if len(i["url"]) > 40}')
+          rep('and norm(c["title"]) not in titles and c["url"] not in urls:','and norm(c["title"]) not in titles and c["url"] not in urls \\\n                        and not any(c["kind"] == "news" and len(words(c["title"]) & words(o["title"])) >= 4 for o in items.values()):')
+          rep('urls.add(c["url"]) if c["kind"] in ("tender", "grant") else None; new += 1','urls.add(c["url"]); new += 1')
+          open('collect.py','w').write(p)
+          PY
+          git config user.name "tokipulse-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -am "Tighter filters, remove two broken sources"
+          git push
