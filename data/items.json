@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:42:09Z",
+ "updated": "2026-12-14T18:48:43Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -1571,49 +1571,49 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 6
+   "new": 0
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
    "status": "ok",
    "fetched": 114,
-   "new": 16
+   "new": 0
   },
   {
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
    "fetched": 399,
-   "new": 6
+   "new": 0
   },
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
    "fetched": 8,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Basque Government notices (news search)",
    "status": "ok",
    "fetched": 100,
-   "new": 10
+   "new": 0
   },
   {
    "source": "Local commerce campaigns",
    "status": "ok",
    "fetched": 17,
-   "new": 10
+   "new": 0
   },
   {
    "source": "Citizen participation",
    "status": "ok",
    "fetched": 9,
-   "new": 5
+   "new": 0
   },
   {
    "source": "Third sector",
    "status": "ok",
    "fetched": 14,
-   "new": 3
+   "new": 0
   },
   {
    "source": "Basque language campaigns",
@@ -1632,7 +1632,7 @@
    "source": "BINKE",
    "status": "ok",
    "fetched": 12,
-   "new": 2
+   "new": 0
   },
   {
    "source": "Berria",
@@ -1650,13 +1650,13 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 4
+   "new": 0
   },
   {
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 2
+   "new": 0
   },
   {
    "source": "Sareen Sarea",
@@ -1682,7 +1682,7 @@
    "source": "REAS Euskadi (social economy)",
    "status": "ok",
    "fetched": 6,
-   "new": 4
+   "new": 0
   }
  ]
 }
