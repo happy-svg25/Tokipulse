@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TokiPulse · Territorial intelligence</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-row">
+    <a class="logo" href="#radar">toki<b>pulse</b><i></i></a>
+    <nav class="tabs" id="tabs">
+      <a href="#radar">Radar</a><a href="#sessions">Listening sessions</a><a href="#opportunities">Opportunities</a><a href="#clients">Clients</a><a href="#report">Weekly report</a><a href="#sources">Sources</a><a href="#admin">Admin</a>
+    </nav>
+    <div class="top-actions">
+      <span class="engine" id="engine"></span>
+      <button class="icon-btn" id="theme" title="Light / dark" aria-label="Switch light / dark mode"><i data-i="moon"></i></button>
+      <button class="btn ghost" id="refresh" title="Load the latest collected data"><i data-i="refresh"></i><span>Refresh</span></button>
+      <div class="avatar">TK</div>
+    </div>
+  </div>
+  <form class="search" id="search">
+    <label><span>Topic</span><input id="q" placeholder="Search a topic or a place…"></label>
+    <label><span>Territory</span><select id="f-terr"><option value="">All</option><option>Bizkaia</option><option>Gipuzkoa</option><option>Araba</option><option>Navarre</option><option>Euskadi</option></select></label>
+    <label><span>Signal type</span><select id="f-kind"></select></label>
+    <button class="search-go" aria-label="Search"><i data-i="search"></i></button>
+  </form>
+</header>
+<main>
+  <section id="view-radar" class="view">
+    <div class="cats" id="cats"></div><div class="kpis" id="kpis"></div>
+    <div class="radar-head"><h2 id="radar-title">Priority topics</h2><label class="toggle"><input type="checkbox" id="f-watch"> <span>Watchlist only</span></label></div>
+    <div class="grid" id="topics"></div>
+  </section>
+  <section id="view-sessions" class="view"></section>
+  <section id="view-opportunities" class="view"></section>
+  <section id="view-clients" class="view"></section>
+  <section id="view-report" class="view"></section>
+  <section id="view-sources" class="view"></section>
+  <section id="view-admin" class="view"></section>
+</main>
+<div class="drawer-back" id="drawer-back"></div>
+<aside class="drawer" id="drawer"></aside>
+<script src="app.js"></script>
+</body>
+</html>

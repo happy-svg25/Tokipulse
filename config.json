@@ -1,0 +1,561 @@
+{
+ "company": {
+  "name": "Tokikoop",
+  "base": "Basauri, Bizkaia",
+  "profile": "Strategic consulting; communication and marketing strategies; advertising campaigns; events and multimedia content (as listed by Konfekoop)."
+ },
+ "services": [
+  {
+   "id": "SV1",
+   "name": "Strategic consulting",
+   "keywords": [
+    "estrategi",
+    "plan ",
+    "diagnos",
+    "hoja de ruta",
+    "estrategia",
+    "azterketa",
+    "informe",
+    "estudio"
+   ],
+   "action": "Offer a short diagnosis and roadmap meeting."
+  },
+  {
+   "id": "SV2",
+   "name": "Communication & marketing strategy",
+   "keywords": [
+    "comunicaci",
+    "komunikazio",
+    "marketing",
+    "redes sociales",
+    "sensibiliza",
+    "kontzientzi",
+    "fidelizacion"
+   ],
+   "action": "Send a two-page communication proposal."
+  },
+  {
+   "id": "SV3",
+   "name": "Advertising campaigns",
+   "keywords": [
+    "campana",
+    "campaign",
+    "kanpaina",
+    "publicidad",
+    "publizitate",
+    "bono",
+    "bonua"
+   ],
+   "action": "Show two past campaign examples and propose the next campaign."
+  },
+  {
+   "id": "SV4",
+   "name": "Events",
+   "keywords": [
+    "evento",
+    "jornada",
+    "ekitaldi",
+    "jardunaldi",
+    "feria",
+    "azoka",
+    "foro"
+   ],
+   "action": "Propose event design and coordination."
+  },
+  {
+   "id": "SV5",
+   "name": "Multimedia content",
+   "keywords": [
+    "video",
+    "bideo",
+    "multimedia",
+    "audiovisual",
+    "contenido digital",
+    "podcast"
+   ],
+   "action": "Propose a short video or digital content package."
+  },
+  {
+   "id": "SV6",
+   "name": "Listening & participation (confirm with Tokikoop)",
+   "keywords": [
+    "participa",
+    "parte-hartze",
+    "parte hartze",
+    "proceso de escucha",
+    "entzute",
+    "deliberativ"
+   ],
+   "action": "Propose a listening process with a clear public follow-up."
+  }
+ ],
+ "domains": {
+  "ECO": {
+   "label": "Local Economy & Commerce",
+   "icon": "store",
+   "keywords": [
+    "comercio",
+    "merkataritza",
+    "saltoki",
+    "denda",
+    "hosteler",
+    "ostalari",
+    "enpresa",
+    "empresa",
+    "emprend",
+    "turismo",
+    "cooperativ",
+    "kooperatib"
+   ]
+  },
+  "PAR": {
+   "label": "Citizen Participation",
+   "icon": "users",
+   "keywords": [
+    "participa",
+    "parte-hartze",
+    "parte hartze",
+    "presupuestos participativos",
+    "aurrekontu parte",
+    "consulta ciudadana",
+    "proceso de escucha"
+   ]
+  },
+  "TS": {
+   "label": "Third Sector",
+   "icon": "heart",
+   "keywords": [
+    "tercer sector",
+    "hirugarren sektore",
+    "soledad",
+    "bakardade",
+    "exclusion",
+    "inclusion",
+    "asociacion",
+    "elkarte",
+    "igualdad",
+    "berdintasun",
+    "voluntari"
+   ]
+  },
+  "CUL": {
+   "label": "Culture & Basque Language",
+   "icon": "landmark",
+   "keywords": [
+    "cultura",
+    "kultura",
+    "euskara",
+    "euskera",
+    "ondare",
+    "patrimonio",
+    "jai",
+    "fiestas"
+   ]
+  },
+  "DEV": {
+   "label": "Territorial Development",
+   "icon": "map",
+   "keywords": [
+    "lurralde",
+    "territori",
+    "barrio",
+    "auzo",
+    "movilidad",
+    "mugikortasun",
+    "desarrollo local",
+    "espacio publico",
+    "sostenib"
+   ]
+  }
+ },
+ "exclude_keywords": [
+  "vivienda",
+  "alquiler",
+  "inquilin",
+  "hipoteca",
+  "etxebizitza",
+  "alokairu",
+  "etxebide",
+  "urbanism",
+  "hirigintza"
+ ],
+ "problem_keywords": [
+  "loneliness",
+  "soledad",
+  "bakardade",
+  "denuncia",
+  "queja",
+  "falta de",
+  "cierre",
+  "dificultad",
+  "preocupa",
+  "kezka",
+  "conflicto",
+  "protesta"
+ ],
+ "themes": [
+  {
+   "id": "commerce",
+   "label": "Support for local commerce",
+   "keywords": [
+    "comercio",
+    "merkataritza",
+    "saltoki",
+    "denda"
+   ]
+  },
+  {
+   "id": "participation",
+   "label": "Citizen participation processes",
+   "keywords": [
+    "participa",
+    "parte-hartze",
+    "parte hartze"
+   ]
+  },
+  {
+   "id": "loneliness",
+   "label": "Unwanted loneliness",
+   "keywords": [
+    "soledad",
+    "bakardade"
+   ]
+  },
+  {
+   "id": "euskera",
+   "label": "Basque language promotion",
+   "keywords": [
+    "euskara",
+    "euskera"
+   ]
+  },
+  {
+   "id": "equality",
+   "label": "Equality and violence prevention",
+   "keywords": [
+    "igualdad",
+    "berdintasun",
+    "violencia machista",
+    "indarkeria"
+   ]
+  }
+ ],
+ "clients": [
+  {
+   "id": "basauri",
+   "name": "Ayuntamiento de Basauri",
+   "type": "City council",
+   "territory": "Bizkaia",
+   "aliases": [
+    "basauri"
+   ]
+  },
+  {
+   "id": "galdakao",
+   "name": "Ayuntamiento de Galdakao",
+   "type": "City council",
+   "territory": "Bizkaia",
+   "aliases": [
+    "galdakao"
+   ]
+  },
+  {
+   "id": "abadino",
+   "name": "Ayuntamiento de Abadiño",
+   "type": "City council",
+   "territory": "Bizkaia",
+   "aliases": [
+    "abadino"
+   ]
+  },
+  {
+   "id": "plentzia",
+   "name": "Ayuntamiento de Plentzia",
+   "type": "City council",
+   "territory": "Bizkaia",
+   "aliases": [
+    "plentzia"
+   ]
+  },
+  {
+   "id": "barakaldo",
+   "name": "Ayuntamiento de Barakaldo",
+   "type": "City council",
+   "territory": "Bizkaia",
+   "aliases": [
+    "barakaldo"
+   ]
+  },
+  {
+   "id": "ortuella",
+   "name": "Ayuntamiento de Ortuella",
+   "type": "City council",
+   "territory": "Bizkaia",
+   "aliases": [
+    "ortuella"
+   ]
+  },
+  {
+   "id": "uribekosta",
+   "name": "Mancomunidad de Uribe Kosta",
+   "type": "Association of municipalities",
+   "territory": "Bizkaia",
+   "aliases": [
+    "uribe kosta"
+   ]
+  },
+  {
+   "id": "dfb",
+   "name": "Diputación Foral de Bizkaia",
+   "type": "Provincial government",
+   "territory": "Bizkaia",
+   "aliases": [
+    "diputacion foral de bizkaia",
+    "bizkaiko foru"
+   ]
+  },
+  {
+   "id": "gv",
+   "name": "Gobierno Vasco",
+   "type": "Basque Government",
+   "territory": "Euskadi",
+   "aliases": [
+    "gobierno vasco",
+    "eusko jaurlaritza"
+   ]
+  },
+  {
+   "id": "erandio",
+   "name": "Ayuntamiento de Erandio",
+   "type": "City council",
+   "territory": "Bizkaia",
+   "aliases": [
+    "erandio"
+   ]
+  },
+  {
+   "id": "durango",
+   "name": "Ayuntamiento de Durango",
+   "type": "City council",
+   "territory": "Bizkaia",
+   "aliases": [
+    "durango"
+   ]
+  },
+  {
+   "id": "vitoria",
+   "name": "Ayuntamiento de Vitoria-Gasteiz",
+   "type": "City council",
+   "territory": "Araba",
+   "aliases": [
+    "ayuntamiento de vitoria"
+   ]
+  },
+  {
+   "id": "bidasoa",
+   "name": "Bidasoa Activa",
+   "type": "Development agency",
+   "territory": "Gipuzkoa",
+   "aliases": [
+    "bidasoa"
+   ]
+  },
+  {
+   "id": "eitb",
+   "name": "Grupo EITB",
+   "type": "Public broadcaster",
+   "territory": "Euskadi",
+   "aliases": [
+    "grupo euskal irrati",
+    "grupo eitb"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Irekia (Basque Government)",
+   "family": "Institutional",
+   "type": "rss",
+   "url": "https://www.irekia.euskadi.eus/es/news.rss",
+   "territory": "Euskadi",
+   "status": "Feed used by the previous app"
+  },
+  {
+   "name": "Open Data Euskadi · grants, last 90 days",
+   "family": "Institutional",
+   "type": "euskadi_grants",
+   "url": "https://opendata.euskadi.eus/contenidos/ds_ayudas_subvenciones/ultimas_ayudas_subvencion_bec/opendata/ayudas.json",
+   "territory": "Euskadi",
+   "status": "Official dataset"
+  },
+  {
+   "name": "Open tenders · Basque public buyers",
+   "family": "Procurement",
+   "type": "euskadi_tenders",
+   "url": "https://opendata.euskadi.eus/contenidos/ds_contrataciones/ultimas_contrataciones_admin/opendata/contratos.json",
+   "territory": "Euskadi",
+   "status": "Official dataset, checked 14 Dec 2026"
+  },
+  {
+   "name": "Municipal council meetings (news search)",
+   "family": "Institutional",
+   "type": "rss",
+   "url": "https://news.google.com/rss/search?q=%22pleno%22+ayuntamiento+(Basauri+OR+Galdakao+OR+Barakaldo+OR+Durango)+when:14d&hl=es&gl=ES&ceid=ES:es",
+   "territory": "Bizkaia",
+   "status": "New · news coverage, not official minutes"
+  },
+  {
+   "name": "Basque Government notices (news search)",
+   "family": "Institutional",
+   "type": "rss",
+   "url": "https://news.google.com/rss/search?q=site:euskadi.eus+(comunicaci%C3%B3n+OR+campa%C3%B1a+OR+participaci%C3%B3n)+when:14d&hl=es&gl=ES&ceid=ES:es",
+   "territory": "Euskadi",
+   "status": "New"
+  },
+  {
+   "name": "Local commerce campaigns",
+   "family": "Media",
+   "type": "rss",
+   "url": "https://news.google.com/rss/search?q=campa%C3%B1a+comercio+local+ayuntamiento+Bizkaia+when:14d&hl=es&gl=ES&ceid=ES:es",
+   "territory": "Bizkaia",
+   "status": "New"
+  },
+  {
+   "name": "Citizen participation",
+   "family": "Media",
+   "type": "rss",
+   "url": "https://news.google.com/rss/search?q=%22proceso+participativo%22+(Bizkaia+OR+Euskadi)+when:14d&hl=es&gl=ES&ceid=ES:es",
+   "territory": null,
+   "status": "New"
+  },
+  {
+   "name": "Third sector",
+   "family": "Expert & third sector",
+   "type": "rss",
+   "url": "https://news.google.com/rss/search?q=%22tercer+sector%22+Euskadi+when:14d&hl=es&gl=ES&ceid=ES:es",
+   "territory": "Euskadi",
+   "status": "New"
+  },
+  {
+   "name": "Basque language campaigns",
+   "family": "Media",
+   "type": "rss",
+   "url": "https://news.google.com/rss/search?q=euskara+kanpaina+udala+when:14d&hl=eu&gl=ES&ceid=ES:eu",
+   "territory": null,
+   "status": "New"
+  },
+  {
+   "name": "Geuria (Hego Uribe)",
+   "family": "Media",
+   "type": "rss",
+   "url": "https://geuria.eus/feed/",
+   "territory": "Bizkaia",
+   "status": "Feed checked 14 Dec 2026"
+  },
+  {
+   "name": "BINKE",
+   "family": "Media",
+   "type": "rss",
+   "url": "https://binke.eus/feed/",
+   "territory": "Bizkaia",
+   "status": "Feed checked 14 Dec 2026"
+  },
+  {
+   "name": "Berria",
+   "family": "Media",
+   "type": "rss",
+   "url": "https://www.berria.eus/uploads/feeds/feed_berria_eu.xml",
+   "territory": null,
+   "status": "Feed used by the previous app"
+  },
+  {
+   "name": "EITB",
+   "family": "Media",
+   "type": "rss",
+   "url": "https://www.eitb.eus/es/rss/noticias/",
+   "territory": null,
+   "status": "Feed used by the previous app"
+  },
+  {
+   "name": "Goiena",
+   "family": "Media",
+   "type": "rss",
+   "url": "https://goiena.eus/aktualitatea/feed-rss",
+   "territory": "Gipuzkoa",
+   "status": "Feed used by the previous app"
+  },
+  {
+   "name": "Anboto",
+   "family": "Media",
+   "type": "rss",
+   "url": "https://anboto.org/aktualitatea/feed-rss",
+   "territory": "Bizkaia",
+   "status": "Feed used by the previous app"
+  },
+  {
+   "name": "Sareen Sarea",
+   "family": "Expert & third sector",
+   "type": "rss",
+   "url": "https://sareensarea.eus/feed/",
+   "territory": "Euskadi",
+   "status": "Feed used by the previous app"
+  },
+  {
+   "name": "Bizitegi",
+   "family": "Expert & third sector",
+   "type": "rss",
+   "url": "https://www.bizitegi.org/es/feed/",
+   "territory": "Bizkaia",
+   "status": "Feed used by the previous app"
+  },
+  {
+   "name": "Konfekoop (cooperatives)",
+   "family": "Cooperative sector",
+   "type": "rss",
+   "url": "https://konfekoop.coop/feed/",
+   "territory": "Euskadi",
+   "status": "Feed checked 14 Dec 2026"
+  },
+  {
+   "name": "REAS Euskadi (social economy)",
+   "family": "Cooperative sector",
+   "type": "rss",
+   "url": "https://reaseuskadi.eus/feed/",
+   "territory": "Euskadi",
+   "status": "Feed checked 14 Dec 2026"
+  }
+ ],
+ "tender_keywords": [
+  "comunicaci",
+  "komunikazio",
+  "campana",
+  "kanpaina",
+  "publicidad",
+  "publizitate",
+  "marketing",
+  "parte-hartze",
+  "parte hartze",
+  "participacion",
+  "participativ",
+  "evento",
+  "ekitaldi",
+  "jornadas",
+  "audiovisual",
+  "dinamizaci",
+  "comercializaci",
+  "redes sociales",
+  "plan de uso del euskera"
+ ],
+ "tender_exclude": [
+  "obras",
+  "asfaltado",
+  "suministro",
+  "seguro",
+  "comunicaciones",
+  "telecomunic",
+  "colonias",
+  "udalekuak",
+  "equipamiento",
+  "museo"
+ ]
+}
