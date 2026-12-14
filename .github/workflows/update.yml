@@ -1,0 +1,56 @@
+name: Update and publish TokiPulse
+on:
+  schedule:
+    - cron: "0 5,11,17 * * *"   # three times a day (UTC)
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: tokipulse
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unpack the uploaded zip
+        run: |
+          if [ -f tokipulse.zip ]; then
+            unzip -q tokipulse.zip -d /tmp/u
+            rm -rf /tmp/u/tokipulse/.github
+            cp -r /tmp/u/tokipulse/. .
+            git rm -q tokipulse.zip
+            git config user.name "tokipulse-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add -A
+            git commit -qm "Unpack app"
+            git push
+          fi
+      - run: python collect.py
+        continue-on-error: true
+      - name: Save new data
+        run: |
+          git config user.name "tokipulse-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/items.json
+          git diff --cached --quiet || (git commit -m "Update data" && git push)
+      - name: Prepare site
+        run: |
+          mkdir -p _site/data
+          cp index.html styles.css app.js config.json _site/
+          cp data/items.json _site/data/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
