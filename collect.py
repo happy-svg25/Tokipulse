@@ -35,7 +35,7 @@ def parse_date(s):
     return None
 
 def from_rss(raw):
-    root = ET.fromstring(raw)
+    root = ET.fromstring(raw.lstrip(b"\xef\xbb\xbf \t\r\n"))
     for e in root.iter():
         if e.tag.split("}")[-1] not in ("item", "entry"):
             continue
@@ -96,7 +96,11 @@ def classify(it, src, cfg):
         services = ["SV2"]
     if not domain:
         return None
-    if it.get("kind") == "grant" and not services:
+    if it.get("kind") == "grant" and not has(norm(it["title"]), cfg["grant_keywords"]):
+        return None
+    if not it.get("kind") and not services and not any(has(text, t["keywords"]) for t in cfg["themes"]):
+        return None
+    if src.get("require_place") and not has(text, sum(PLACES.values(), []) + ["euskadi", "vasco", "euskal", "euskadi.eus"]):
         return None
     territory = next((t for t, names in PLACES.items() if has(text, names)), src.get("territory") or "Euskadi")
     if not has(text, sum(PLACES.values(), []) + ["euskadi", "vasco", "euskal"]) and not src.get("territory"):
@@ -107,12 +111,18 @@ def classify(it, src, cfg):
                 territory=territory, services=services, deadline=it.get("deadline"),
                 orgs=[c["id"] for c in cfg["clients"] if has(text, c["aliases"])])
 
+def words(title):
+    return {w for w in re.findall(r"[a-z0-9]+", norm(title)) if len(w) > 4}
+
 def main():
     cfg = json.load(open("config.json", encoding="utf-8"))
     store = json.load(open("data/items.json", encoding="utf-8"))
+    if store.get("rules") != cfg["rules"]:             # filters changed: rebuild collected items
+        store["items"] = [i for i in store["items"] if len(i["id"]) <= 4]
+        store["rules"] = cfg["rules"]
     items = {i["id"]: i for i in store["items"]}
     titles = {norm(i["title"]) for i in items.values()}
-    urls = {i["url"] for i in items.values() if i["kind"] in ("tender", "grant")}
+    urls = {i["url"] for i in items.values() if len(i["url"]) > 40}
     today = dt.date.today()
     log, ok = [], 0
     for src in cfg["sources"]:
@@ -129,8 +139,9 @@ def main():
                 if e.get("deadline") and e["deadline"] < today.isoformat():
                     continue
                 c = classify(e, src, cfg)
-                if c and c["id"] not in items and norm(c["title"]) not in titles and c["url"] not in urls:
-                    items[c["id"]] = c; titles.add(norm(c["title"])); urls.add(c["url"]) if c["kind"] in ("tender", "grant") else None; new += 1
+                if c and c["id"] not in items and norm(c["title"]) not in titles and c["url"] not in urls \
+                        and not any(c["kind"] == "news" and len(words(c["title"]) & words(o["title"])) >= 4 for o in items.values()):
+                    items[c["id"]] = c; titles.add(norm(c["title"])); urls.add(c["url"]); new += 1
             log.append(dict(source=src["name"], status="ok", fetched=len(entries), new=new)); ok += 1
         except Exception as ex:
             log.append(dict(source=src["name"], status="failed", detail=str(ex)[:150], fetched=0, new=0))

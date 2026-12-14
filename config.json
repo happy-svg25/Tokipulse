@@ -57,8 +57,7 @@
     "ekitaldi",
     "jardunaldi",
     "feria",
-    "azoka",
-    "foro"
+    "azoka"
    ],
    "action": "Propose event design and coordination."
   },
@@ -79,7 +78,8 @@
    "id": "SV6",
    "name": "Listening & participation (confirm with Tokikoop)",
    "keywords": [
-    "participa",
+    "participacion ciudadana",
+    "participativ",
     "parte-hartze",
     "parte hartze",
     "proceso de escucha",
@@ -112,13 +112,16 @@
    "label": "Citizen Participation",
    "icon": "users",
    "keywords": [
-    "participa",
+    "participacion ciudadana",
+    "participativ",
     "parte-hartze",
     "parte hartze",
+    "proceso de escucha",
+    "entzute",
+    "deliberativ",
     "presupuestos participativos",
     "aurrekontu parte",
-    "consulta ciudadana",
-    "proceso de escucha"
+    "consulta ciudadana"
    ]
   },
   "TS": {
@@ -177,7 +180,22 @@
   "alokairu",
   "etxebide",
   "urbanism",
-  "hirigintza"
+  "hirigintza",
+  "asfaltado",
+  "patrocinio",
+  "ganader",
+  "pesca",
+  "osakidetza",
+  "trafico de",
+  "estupefaciente",
+  "delincuencial",
+  "proteccion civil",
+  "horizon",
+  "erasmus",
+  "i+d",
+  "linea 5",
+  "carbono",
+  "material fiestas"
  ],
  "problem_keywords": [
   "loneliness",
@@ -402,7 +420,8 @@
    "type": "rss",
    "url": "https://news.google.com/rss/search?q=%22pleno%22+ayuntamiento+(Basauri+OR+Galdakao+OR+Barakaldo+OR+Durango)+when:14d&hl=es&gl=ES&ceid=ES:es",
    "territory": "Bizkaia",
-   "status": "New · news coverage, not official minutes"
+   "status": "New · news coverage, not official minutes",
+   "require_place": true
   },
   {
    "name": "Basque Government notices (news search)",
@@ -410,7 +429,8 @@
    "type": "rss",
    "url": "https://news.google.com/rss/search?q=site:euskadi.eus+(comunicaci%C3%B3n+OR+campa%C3%B1a+OR+participaci%C3%B3n)+when:14d&hl=es&gl=ES&ceid=ES:es",
    "territory": "Euskadi",
-   "status": "New"
+   "status": "New",
+   "require_place": true
   },
   {
    "name": "Local commerce campaigns",
@@ -418,7 +438,8 @@
    "type": "rss",
    "url": "https://news.google.com/rss/search?q=campa%C3%B1a+comercio+local+ayuntamiento+Bizkaia+when:14d&hl=es&gl=ES&ceid=ES:es",
    "territory": "Bizkaia",
-   "status": "New"
+   "status": "New",
+   "require_place": true
   },
   {
    "name": "Citizen participation",
@@ -426,7 +447,8 @@
    "type": "rss",
    "url": "https://news.google.com/rss/search?q=%22proceso+participativo%22+(Bizkaia+OR+Euskadi)+when:14d&hl=es&gl=ES&ceid=ES:es",
    "territory": null,
-   "status": "New"
+   "status": "New",
+   "require_place": true
   },
   {
    "name": "Third sector",
@@ -434,7 +456,8 @@
    "type": "rss",
    "url": "https://news.google.com/rss/search?q=%22tercer+sector%22+Euskadi+when:14d&hl=es&gl=ES&ceid=ES:es",
    "territory": "Euskadi",
-   "status": "New"
+   "status": "New",
+   "require_place": true
   },
   {
    "name": "Basque language campaigns",
@@ -442,7 +465,8 @@
    "type": "rss",
    "url": "https://news.google.com/rss/search?q=euskara+kanpaina+udala+when:14d&hl=eu&gl=ES&ceid=ES:eu",
    "territory": null,
-   "status": "New"
+   "status": "New",
+   "require_place": true
   },
   {
    "name": "Geuria (Hego Uribe)",
@@ -489,22 +513,6 @@
    "family": "Media",
    "type": "rss",
    "url": "https://anboto.org/aktualitatea/feed-rss",
-   "territory": "Bizkaia",
-   "status": "Feed used by the previous app"
-  },
-  {
-   "name": "Sareen Sarea",
-   "family": "Expert & third sector",
-   "type": "rss",
-   "url": "https://sareensarea.eus/feed/",
-   "territory": "Euskadi",
-   "status": "Feed used by the previous app"
-  },
-  {
-   "name": "Bizitegi",
-   "family": "Expert & third sector",
-   "type": "rss",
-   "url": "https://www.bizitegi.org/es/feed/",
    "territory": "Bizkaia",
    "status": "Feed used by the previous app"
   },
@@ -557,5 +565,21 @@
   "udalekuak",
   "equipamiento",
   "museo"
+ ],
+ "rules": 2,
+ "grant_keywords": [
+  "comercio",
+  "merkataritza",
+  "participacion ciudadana",
+  "herritarren parte",
+  "comunicacion y",
+  "campana",
+  "euskera",
+  "euskara",
+  "cooperativ",
+  "kooperatib",
+  "asociaciones",
+  "elkarte",
+  "tercer sector"
  ]
 }
