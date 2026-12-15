@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:18:57Z",
+ "updated": "2026-12-15T18:12:03Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -100,6 +100,102 @@
    "orgs": [
     "durango"
    ]
+  },
+  {
+   "id": "60b0c028b53b",
+   "date": "2026-12-15",
+   "kind": "news",
+   "title": "Euskadi reivindica en Pamplona el papel estratégico de los territorios transfronterizos en la construcción europea",
+   "summary": "Euskadi ha participado este martes en Pamplona en el 44.º Consejo Plenario de la Comunidad de Trabajo de los Pirineos (CTP), donde ha reivindicado el papel estratégico de los territorios transfronterizos en el futuro de Europa. El encuentro se ha celebrado en el Archivo Real y General de Navarra bajo el lema «Por una Europa más cercana a la ciudadanía transfronteriza». El Gobierno Vasco ha defendi",
+   "source": "Irekia (Basque Government)",
+   "url": "https://www.irekia.euskadi.eus/es/news/115074-euskadi-reivindica-pamplona-papel-estrategico-los-territorios-transfronterizos-construccion-europea",
+   "domain": "DEV",
+   "territory": "Navarre",
+   "services": [
+    "SV1"
+   ],
+   "deadline": null,
+   "orgs": [
+    "gv"
+   ]
+  },
+  {
+   "id": "3c11340182d7",
+   "date": "2026-12-15",
+   "kind": "news",
+   "title": "Euskara, kulturartekotasuna eta antirrazismoa hizpide izango ditu Laura Penagos hezitzaileak Basaurin",
+   "summary": "Abenduaren 16an 'Aberri espirituala: hizkuntzaren bidez izatearen edertasuna' solasaldia antolatu du Basauriko Zurrumurruen Aurkako Estrategiak Post hau Euskara, kulturartekotasuna eta antirrazismoa hizpide izango ditu Laura Penagos hezitzaileak Basaurin lehenegoz hemen argitaratu da: Geuria .",
+   "source": "Geuria (Hego Uribe)",
+   "url": "https://geuria.eus/herriak/basauri/basauri-euskara-kulturartekotasuna-antirrazismoa-solasaldia-laura-penagos-2026-abendua/",
+   "domain": "CUL",
+   "territory": "Bizkaia",
+   "services": [
+    "SV1"
+   ],
+   "deadline": null,
+   "orgs": [
+    "basauri"
+   ]
+  },
+  {
+   "id": "cd3200cc8b0b",
+   "date": "2026-12-15",
+   "kind": "news",
+   "title": "Gasteizko Udalak ez dio hitzarmena berrituko Izaskun Arrue Kulturgunea kudeatzen duen elkarteari",
+   "summary": "Gasteizko Udalak zerbitzu kontratu bidez esleituko du aurrerantzean kulturgunearen kudeaketa. Lazarraga kultur elkarteak «atzerapausotzat» jo du erabakia, eta ohartarazi eredu horrek atea irekitzen diela euskararekiko konpromiso txikiagoa duten enpresei.",
+   "source": "Berria",
+   "url": "https://www.berria.eus/euskal-herria/gasteizko-udalak-ez-du-berrituko-hitzarmena-izaskun-arrue-kulturgunea-kudeatzen-duen-elkartearekin_2168121_102.html",
+   "domain": "TS",
+   "territory": "Araba",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "ff88020190bc",
+   "date": "2026-12-15",
+   "kind": "news",
+   "title": "Kale inkesta: Gabonek solidarioagoa izatea eragiten dute?",
+   "summary": "Gabonen etorrerarekin batera Elkartasun Bilketak areagotu egiten dira. Herritarrek ordea, zer iritzi dute? Gabonek solidarioagoa izatea eragiten dute? Elkartasun bilketetan parte hartzeko ohitura dute? Urteko beste sasoietan ere egin beharko lirateke horrelako bilketak?. Galdera horiek egiten, Oñatin izan da GOIENA.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/oinati/1797347559631-kale-inkesta-gabonek-solidarioagoa-izatea-eragiten-dute",
+   "domain": "PAR",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV6"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "4362204ad054",
+   "date": "2026-12-15",
+   "kind": "news",
+   "title": "Arizmendi Ikastolako Basabeazpi gunekoek Argitxo Sariak ospatu dituzte",
+   "summary": "Hirugarren urtez jarraian ospatu dute ekitaldia, eta aurten Aretxabaletako azken hiru auzoetan kokatu da Argitxoren postontzia, duela bi ikasturte hasitako zikloa osatuz.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/komunitatea/arizmendi/1797339520725-arizmendi-ikastolako-basabeazpi-gunekoek-argitxo-sariak-ospatu-dituzte",
+   "domain": "DEV",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "1837e48eb356",
+   "date": "2026-12-15",
+   "kind": "news",
+   "title": "Aretxabaletako erakusleiho lehiaketa abian da",
+   "summary": "Gabon giroan murgildu dira herriko dendak eta hainbat eratako zerbitzuak haien erakusleihoak apainduta. Lehiaketaren irabazlea hautatzeko prozesua abian da. Sari nagusia adituek osatutako epaimahaiak aukeratuko du baina herritarrek ere eman ahal izango dute botoa; horretarako azken eguna abenduaren 15a da, martitzena. Sariak hilaren 21ean banatuko dituzte.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/aretxabaleta/1797347116102-aretxabaletako-erakusleiho-lehiaketa-abian-da",
+   "domain": "ECO",
+   "territory": "Gipuzkoa",
+   "services": [],
+   "deadline": null,
+   "orgs": []
   },
   {
    "id": "s1",
@@ -929,13 +1025,14 @@
   {
    "source": "Open Data Euskadi · grants, last 90 days",
    "status": "ok",
-   "fetched": 114,
+   "fetched": 115,
    "new": 0
   },
   {
    "source": "Open tenders · Basque public buyers",
-   "status": "ok",
-   "fetched": 399,
+   "status": "failed",
+   "detail": "The read operation timed out",
+   "fetched": 0,
    "new": 0
   },
   {
@@ -953,8 +1050,8 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 12,
-   "new": 1
+   "fetched": 13,
+   "new": 0
   },
   {
    "source": "Citizen participation",
@@ -965,7 +1062,7 @@
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 14,
+   "fetched": 15,
    "new": 0
   },
   {
@@ -978,7 +1075,7 @@
    "source": "Geuria (Hego Uribe)",
    "status": "ok",
    "fetched": 10,
-   "new": 0
+   "new": 1
   },
   {
    "source": "BINKE",
@@ -990,7 +1087,7 @@
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 0
+   "new": 1
   },
   {
    "source": "EITB",
@@ -1002,13 +1099,13 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 2
+   "new": 3
   },
   {
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 2
+   "new": 0
   },
   {
    "source": "Konfekoop (cooperatives)",
