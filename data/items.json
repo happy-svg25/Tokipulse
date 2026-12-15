@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:10:26Z",
+ "updated": "2026-12-15T06:29:47Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -568,6 +568,22 @@
    "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
   },
   {
+   "id": "a91b8935d549",
+   "date": "2026-12-01",
+   "kind": "news",
+   "title": "El Gobierno Vasco aprueba el manifiesto del Día Internacional del Euskera, acordado con las diputaciones forales, EUDEL y UEMA (Consejo de Gobierno 01-12-2026) - Política lingüística - Euskadi.eus",
+   "summary": "El Gobierno Vasco aprueba el manifiesto del Día Internacional del Euskera, acordado con las diputaciones forales, EUDEL y UEMA (Consejo de Gobierno 01-12-2026) - Política lingüística Euskadi.eus",
+   "source": "Basque Government notices (news search)",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNcExqSHQ2OFZ0aEZxdjFsRWRHU3B3RmZuSmVuMllzTVdGMnlmclc5bGZiUjNDRy13VFNtaFJEQ2sxZ1NZTEZXdWg3ekhOa01UblVzcFE2eGxReWllM1o0RU5UOXhaenRhaktVZkZpampUX3YxZVZVTTJSUEFzQjBGVEdBSW05OFpjYjRYTHE2d3g4NnRxVjV3YTZxR1pCU1RNcjdSaUstLUFDVXpDeHdHdG82QzBRdmRfdjRjamJJbjZXdTU1aEpZOWpRQldNaEd2UWQ4WHF1SXdSUnRkZHk3dVJPQVpCTDVqeVpET0V5SFRrek16bnRRejVDTXdmeFFRRERRRnh6TTh6YS1mNzloNF96dFhmZnVuT1c3bjBHS0ZLdw?oc=5",
+   "domain": "CUL",
+   "territory": "Euskadi",
+   "services": [],
+   "deadline": null,
+   "orgs": [
+    "gv"
+   ]
+  },
+  {
    "id": "t2",
    "date": "2026-11-30",
    "kind": "tender",
@@ -619,24 +635,6 @@
    ],
    "deadline": "2027-01-13",
    "orgs": []
-  },
-  {
-   "id": "90af5d01e647",
-   "date": "2026-11-26",
-   "kind": "tender",
-   "title": "Servicio de gestión de las redes sociales del Servicio de Cultura del Ayuntamiento de Vitoria-Gasteiz.",
-   "summary": "Open tender from Ayuntamiento de Vitoria-Gasteiz. Offers close 14/12/2026 14:00.",
-   "source": "Open tenders · Basque public buyers",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-gestion-redes-sociales-del-servicio-cultura-del-ayuntamiento-vitoria-gasteiz/webkpe00-kpesimpc/es/",
-   "domain": "CUL",
-   "territory": "Araba",
-   "services": [
-    "SV2"
-   ],
-   "deadline": "2026-12-14",
-   "orgs": [
-    "vitoria"
-   ]
   },
   {
    "id": "f4998e13060d",
@@ -753,43 +751,6 @@
    "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
   },
   {
-   "id": "da1498144a97",
-   "date": "2026-11-13",
-   "kind": "tender",
-   "title": "Servicio de consultoría y asistencia técnica para el diseño, ejecución y seguimiento de la estrategia de comunicación digital del Gobierno Vasco",
-   "summary": "Open tender from Gobierno Vasco. Offers close 14/12/2026 09:30.",
-   "source": "Open tenders · Basque public buyers",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-consultoria-y-asistencia-tecnica-diseno-ejecucion-y-seguimiento-estrategia-comunicacion-digital-del-gobierno-vasco/webkpe00-kpesimpc/es/",
-   "domain": "DEV",
-   "territory": "Euskadi",
-   "services": [
-    "SV1",
-    "SV2"
-   ],
-   "deadline": "2026-12-14",
-   "orgs": [
-    "gv"
-   ]
-  },
-  {
-   "id": "4678bc9c3db9",
-   "date": "2026-11-06",
-   "kind": "tender",
-   "title": "Servicio de redacción, implantación y dirección de memorias, planes de seguridad o autoprotección o dispositivos de riesgos previsibles de actividades y espectáculos públicos incluidos en los eventos promovidos por el Ayuntamiento de Basauri.",
-   "summary": "Open tender from Ayuntamiento de Basauri. Offers close 14/12/2026 18:00.",
-   "source": "Open tenders · Basque public buyers",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-redaccion-implantacion-y-direccion-memorias-planes-seguridad-o-autoproteccion-o-dispositivos-riesgos-previsibles-actividades-y-espectaculos-publicos-incluidos-eventos-promovidos-ayuntamiento-basauri/expjaso758955/webkpe00-kpesimpc/es/",
-   "domain": "DEV",
-   "territory": "Bizkaia",
-   "services": [
-    "SV4"
-   ],
-   "deadline": "2026-12-14",
-   "orgs": [
-    "basauri"
-   ]
-  },
-  {
    "id": "p1",
    "date": "2026-01-01",
    "kind": "contract",
@@ -864,43 +825,43 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
    "status": "ok",
    "fetched": 114,
-   "new": 2
+   "new": 0
   },
   {
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
    "fetched": 399,
-   "new": 6
+   "new": 0
   },
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 8,
+   "fetched": 7,
    "new": 0
   },
   {
    "source": "Basque Government notices (news search)",
    "status": "ok",
    "fetched": 100,
-   "new": 3
+   "new": 1
   },
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 17,
-   "new": 3
+   "fetched": 13,
+   "new": 0
   },
   {
    "source": "Citizen participation",
    "status": "ok",
    "fetched": 9,
-   "new": 4
+   "new": 0
   },
   {
    "source": "Third sector",
@@ -918,13 +879,13 @@
    "source": "Geuria (Hego Uribe)",
    "status": "ok",
    "fetched": 10,
-   "new": 1
+   "new": 0
   },
   {
    "source": "BINKE",
    "status": "ok",
    "fetched": 12,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Berria",
@@ -942,13 +903,13 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Konfekoop (cooperatives)",
@@ -960,7 +921,7 @@
    "source": "REAS Euskadi (social economy)",
    "status": "ok",
    "fetched": 6,
-   "new": 1
+   "new": 0
   }
  ],
  "rules": 2
