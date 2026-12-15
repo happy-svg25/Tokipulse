@@ -1,7 +1,106 @@
 {
- "updated": "2026-12-15T06:29:47Z",
+ "updated": "2026-12-15T12:18:57Z",
  "mode": "Collected automatically",
  "items": [
+  {
+   "id": "a426685f3d24",
+   "date": "2026-12-15",
+   "kind": "news",
+   "title": "El IVAP y Euskaltzaindia refuerzan su colaboración para impulsar el uso del euskera (Consejo de Gobierno 15-12-2026)",
+   "summary": "Han suscrito un convenio para fomentar la investigación, y el uso, la normalización y la difusión del euskera El Departamento de Gobernanza, Administración Digital y Autogobierno ha dado cuenta en el Consejo de Gobierno de hoy del convenio de colaboración suscrito entre el Instituto Vasco de Administración Pública (IVAP) y Euskaltzaindia. El convenio establece un marco estable de colaboración para",
+   "source": "Irekia (Basque Government)",
+   "url": "https://www.irekia.euskadi.eus/es/news/115051-ivap-euskaltzaindia-refuerzan-colaboracion-para-impulsar-uso-del-euskera-consejo-gobierno-2026",
+   "domain": "CUL",
+   "territory": "Euskadi",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "685b51575c8a",
+   "date": "2026-12-15",
+   "kind": "news",
+   "title": "Presentado Aurrera!, el plan para que el comercio de Hernani sea más accesible - Hernani - https://euskadinoticias.es/",
+   "summary": "Presentado Aurrera!, el plan para que el comercio de Hernani sea más accesible - Hernani https://euskadinoticias.es/",
+   "source": "Local commerce campaigns",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb0RxNWljRE05dVBfT0lzeFJHX3FhVWNHcU5rQUl0elFldEpTZXNZRHlIekJfSlFsSENGNVhhVmlGNmItbnVXSE5DUjl3aHUtX2E4ZFZPdVBpdXUzYmJMODAyX2JSYllyb003UnAweUtPZUZGZHA0SE84dXlmUWg2UDBLMnRkRnkxcVJCUUxLSURwQTBGNmtLcHJaNTVpOTR5UEhOTjZhRDh0cF9yTXIzSzNkTmFQbHJGSElpQg?oc=5",
+   "domain": "ECO",
+   "territory": "Bizkaia",
+   "services": [
+    "SV1"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "a463a872c039",
+   "date": "2026-12-15",
+   "kind": "news",
+   "title": "Santamas krosak emandakoa, 'Harmailatik' saioan",
+   "summary": "Inoizko parte-hartze altuena izan duen santamas krosa izan da aurtengoa, eta Iñigo Alzola eta Eneritz Urrutia izan dira irabazleak. Protagonisten ahotsak jaso dituzte Goiena telebistako Harmailatik saioan.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/arrasate/1797323661563-santamas-krosak-emandakoa-harmailatik-saioan",
+   "domain": "PAR",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV6"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "cd512f7baf8b",
+   "date": "2026-12-15",
+   "kind": "news",
+   "title": "Argazkian kabitzen ez dena",
+   "summary": "Abendua hastearekin batera, urtero lez, euskara hauspotzeko plazak zabaldu zaizkigu, dela Euskararen Nazioarteko Egunaren bueltan, dela Durangoko Azokaren magalean. Zenbat lagun eta zenbat argazki! Batzuei poza darie; beste batzuek aspaldiko haserrea pizten digute, argazkitik kanpo geratu dena ere ondo ezagutzen baitugu.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/komunitatea/taupa/1797328720346-argazkian-kabitzen-ez-dena",
+   "domain": "CUL",
+   "territory": "Bizkaia",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": [
+    "durango"
+   ]
+  },
+  {
+   "id": "7ca7b59f24f7",
+   "date": "2026-12-15",
+   "kind": "news",
+   "title": "[ARGAZKI GALERIA]: Inoizko parte hartzerik handiena Durangaldeko Gazteen X. Arte Lehiaketan",
+   "summary": "Durangaldeko Artisten Elkarteak antolatutako lehiaketaren sari banaketa joan zen zapatuan egin zuten, Ezkurdi Aretoan. Ekitaldiari hasiera emateko, Soraya García Suárez elkarteko kideak poesia-errezitaldia eskaini zuen.",
+   "source": "Anboto",
+   "url": "https://anboto.org/durango/1797332294503-argazki-galeria-durangaldeko-gazteen-x-arte-lehiaketak-inoizko-parte-hartzerik-handienarekin-amaitu-du-aurtengo-edizioa",
+   "domain": "PAR",
+   "territory": "Bizkaia",
+   "services": [
+    "SV4",
+    "SV6"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "71562c7ba4e3",
+   "date": "2026-12-15",
+   "kind": "news",
+   "title": "Durangarrek zabalik dute Gabonetako erakusleihoen lehiaketan bozkatzeko epea",
+   "summary": "Aurtengo lehiaketan 30 erakusleiho dabiltza parte hartzen. Herritarrek abenduaren 17ra arteko epea dute botoak partehartu.durango.eus atarian emateko.",
+   "source": "Anboto",
+   "url": "https://anboto.org/durango/1797331718564-durangarrek-zabalik-dute-gabonetako-erakusleihoen-lehiaketan-bozkatzeko-epea",
+   "domain": "PAR",
+   "territory": "Bizkaia",
+   "services": [
+    "SV6"
+   ],
+   "deadline": null,
+   "orgs": [
+    "durango"
+   ]
+  },
   {
    "id": "s1",
    "date": "2026-12-14",
@@ -825,7 +924,7 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
@@ -849,13 +948,13 @@
    "source": "Basque Government notices (news search)",
    "status": "ok",
    "fetched": 100,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 13,
-   "new": 0
+   "fetched": 12,
+   "new": 1
   },
   {
    "source": "Citizen participation",
@@ -903,13 +1002,13 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 0
+   "new": 2
   },
   {
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 0
+   "new": 2
   },
   {
    "source": "Konfekoop (cooperatives)",
