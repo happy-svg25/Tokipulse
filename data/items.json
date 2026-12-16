@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:12:03Z",
+ "updated": "2026-12-16T05:31:50Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -198,6 +198,22 @@
    "orgs": []
   },
   {
+   "id": "8f858115bafc",
+   "date": "2026-12-15",
+   "kind": "news",
+   "title": "VII. SOBRE LA CONTRATACIÓN DE LOS TRABAJOS PARA LA EVALUACIÓN FINAL DEL PERIODO DE PLANIFICACIÓN: En 2027 se pretende realizar un diagnóstico final del periodo de planificación del uso del euskera basado en criterios estadísticos en l - Euskadi.eus",
+   "summary": "VII. SOBRE LA CONTRATACIÓN DE LOS TRABAJOS PARA LA EVALUACIÓN FINAL DEL PERIODO DE PLANIFICACIÓN: En 2027 se pretende realizar un diagnóstico final del periodo de planificación del uso del euskera basado en criterios estadísticos en l Euskadi.eus",
+   "source": "Basque Government notices (news search)",
+   "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxNeU1BUmpnSjBRaXI5cmREU2xaUklYRlJLLW1pWllPRlJZX0gyTVJOVHdxdFhnOUVRR0YyU3RWd2dUbmNMX2xtQ2EzQWtpQU0xT0RQSG81MUY5ZlVEdng3enZxR29wd2V4U0lNYTZrZXI2U0NROFJpVjVxV2ZLNEg0VlNyR2ZFcmJXREU1SXE2NzFFX0ZwYTBqcFJjd2hKbUlzUDVLdWNrQTRRUThEQzJzeEtQWnR2NmVNMWJQcmRycHFac0ljbmIwQ1JYZ1laWVBTUVR6ajZmaGNkOV9naVcySUtJTGNMV3ZEaFNLeXh5b2xhM21WWkFUelJ2Nm1KbDB2UVd2V3Rmdnh5TkVNYmlPa1ZmcmFhb2hMTzdjc2l5emhrZUJqNnZ2b0tUekhHSENfMEJlc1kwMndSZVBvRVIyTkV0cDJMbnlGWkI0S2dqdkR0Nm1LZ1VrQ1AyY3d6cmNLckFyY1dnRjZmeG9lNk56eURJUFEzUjFuRVlYcEIyQzgySzhuRDhDM2ZUQjE1UXgteTE0UENrMGlaRFhBQU1qOVd4U0RwYkhLM0NEWFF4TjdoREFPLXc0cUVVS3NCS0VF?oc=5",
+   "domain": "CUL",
+   "territory": "Euskadi",
+   "services": [
+    "SV1"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
    "id": "s1",
    "date": "2026-12-14",
    "kind": "news",
@@ -352,6 +368,40 @@
    "deadline": null,
    "orgs": [
     "durango"
+   ]
+  },
+  {
+   "id": "904950f9eda7",
+   "date": "2026-12-14",
+   "kind": "tender",
+   "title": "Gestión y dinamización de la ludoteca de Larrabetzu",
+   "summary": "Open tender from Ayuntamiento de Larrabetzu. Offers close 29/12/2026 23:59.",
+   "source": "Open tenders · Basque public buyers",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/gestion-y-dinamizacion-ludoteca-larrabetzu/webkpe00-kpesimpc/es/",
+   "domain": "DEV",
+   "territory": "Euskadi",
+   "services": [
+    "SV2"
+   ],
+   "deadline": "2026-12-29",
+   "orgs": []
+  },
+  {
+   "id": "d123f7e7ff2c",
+   "date": "2026-12-14",
+   "kind": "tender",
+   "title": "Servicio de gestión de redes sociales del departamento de Euskera del Ayuntamiento de Basauri.",
+   "summary": "Open tender from Ayuntamiento de Basauri. Offers close 18/01/2027 18:00.",
+   "source": "Open tenders · Basque public buyers",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-gestion-redes-sociales-del-departamento-euskera-del-ayuntamiento-basauri/webkpe00-kpesimpc/es/",
+   "domain": "CUL",
+   "territory": "Bizkaia",
+   "services": [
+    "SV2"
+   ],
+   "deadline": "2027-01-18",
+   "orgs": [
+    "basauri"
    ]
   },
   {
@@ -1020,7 +1070,7 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
@@ -1030,33 +1080,32 @@
   },
   {
    "source": "Open tenders · Basque public buyers",
-   "status": "failed",
-   "detail": "The read operation timed out",
-   "fetched": 0,
-   "new": 0
+   "status": "ok",
+   "fetched": 378,
+   "new": 2
   },
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 7,
+   "fetched": 10,
    "new": 0
   },
   {
    "source": "Basque Government notices (news search)",
    "status": "ok",
    "fetched": 100,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 13,
+   "fetched": 14,
    "new": 0
   },
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 9,
+   "fetched": 10,
    "new": 0
   },
   {
@@ -1075,7 +1124,7 @@
    "source": "Geuria (Hego Uribe)",
    "status": "ok",
    "fetched": 10,
-   "new": 1
+   "new": 0
   },
   {
    "source": "BINKE",
@@ -1087,7 +1136,7 @@
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 1
+   "new": 0
   },
   {
    "source": "EITB",
@@ -1099,7 +1148,7 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 3
+   "new": 0
   },
   {
    "source": "Anboto",
