@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:35:29Z",
+ "updated": "2026-12-16T17:26:27Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -90,6 +90,102 @@
    "territory": "Bizkaia",
    "services": [
     "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "6675aacd6270",
+   "date": "2026-12-16",
+   "kind": "news",
+   "title": "Sendotu-aldiberean impulsa la inclusión de más de 2.000 personas vulnerables en Euskadi con el apoyo de los fondos europeos",
+   "summary": "El proyecto, desarrollado por siete entidades sociales con apoyo europeo, ha facilitado 215 contrataciones mediante itinerarios personalizados El Gobierno Vasco moviliza más de 76 millones del FSE+ para impulsar el empleo, la formación y la inclusión social Un total de 2.088 personas en situación de vulnerabilidad han participado en los itinerarios de inclusión social y laboral de Sendotu-Aldibere",
+   "source": "Irekia (Basque Government)",
+   "url": "https://www.irekia.euskadi.eus/es/news/115073-sendotu-aldiberean-impulsa-inclusion-mas-000-personas-vulnerables-euskadi-con-apoyo-los-fondos-europeos",
+   "domain": "TS",
+   "territory": "Euskadi",
+   "services": [],
+   "deadline": null,
+   "orgs": [
+    "gv"
+   ]
+  },
+  {
+   "id": "53ab5ed87e52",
+   "date": "2026-12-16",
+   "kind": "news",
+   "title": "Eusguneak proiektua aurkeztu dute, euskara «zubi sendo bat» izan dadin Pirinioetako bi aldeetako biztanleen artean",
+   "summary": "Iruñean aurkeztu dute egitasmoa Euskarabideko zuzendari Jabi Arakamak, Eusko Jaurlaritzako Hizkuntza Politikako sailburuorde Aitor Aldasorok, HABEko zuzendari Jokin Azkuek eta EEPko zuzendari Titto Betbederrek.",
+   "source": "Berria",
+   "url": "https://www.berria.eus/euskal-herria/eusguneak-proiektua-aurkeztu-dute-euskara-zubi-sendo-bat-izan-dadin-pirinioetako-bi-aldeetako-biztanleen-artean_2168173_102.html",
+   "domain": "CUL",
+   "territory": "Gipuzkoa",
+   "services": [],
+   "deadline": null,
+   "orgs": [
+    "gv"
+   ]
+  },
+  {
+   "id": "7544623fb982",
+   "date": "2026-12-16",
+   "kind": "news",
+   "title": "Hilabete eta erdian hamazortzi bakardade-kasu bideratu ditu Kidetasun Gunea egitasmoak",
+   "summary": "Gaur, abenduak 16, aurkeztu dituzte Kulturaten nahi ez den bakardadea prebenitzeko egitasmoaren lehen emaitzak. Urrian eta azaroan zehar garatutako proban herriko bederatzi saltokik, zortzi farmaziak eta hamaika kultur eta kirol elkartek hartu dute parte, eta sustatzaileek nabarmendu dute esperientziak \"aurreikuspen guztiak gainditu\" dituela.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/arrasate/1797430535166-hilabete-eta-erdian-hamazortzi-bakardade-kasu-bideratu-ditu-kidetasun-gunea-egitasmoak",
+   "domain": "ECO",
+   "territory": "Gipuzkoa",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "fcc92c2e9af1",
+   "date": "2026-12-16",
+   "kind": "news",
+   "title": "Aitortza ekitaldia egingo du Arrasateko Udalak, Migrazioaren Nazioarteko Egunaren harira",
+   "summary": "Sorterria utzi eta Arrasaten etapa berri bat hasteko bidea egin duten eta egiten ari diren pertsona guztien ekarpena aitortu gura du Arrasateko Udalak, Migrazioaren Nazioarteko Egunaren baitan. Horretarako, aitortza ekitaldia antolatu du abenduaren 18rako; Kulturateko klaustroan izango da, 18:30ean.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/arrasate/1797434901053-aitortza-ekitaldia-egingo-du-arrasateko-udalak-migrazioaren-nazioarteko-egunaren-harira",
+   "domain": "CUL",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "274b5573a0dd",
+   "date": "2026-12-16",
+   "kind": "news",
+   "title": "'Bake Lurraldea' jaio da Durangon, bakearen kultura eraikitzeko jaialdia",
+   "summary": "Durangok jaialdi berri bat izango du laster: Bake Lurraldea . Kultura, bakea eta bizikidetza izango ditu oinarri, eta 2027ko apirilean egingo dira programako ekitaldirik gehienak, hain zuzen ere, Durango bonbardatu zutenetik 90 urte beteko direnean.",
+   "source": "Anboto",
+   "url": "https://anboto.org/durango/1797433717487-bake-lurraldea-jaio-da-durangon-bakearen-kultura-eraikitzeko-jaialdia",
+   "domain": "CUL",
+   "territory": "Bizkaia",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": [
+    "durango"
+   ]
+  },
+  {
+   "id": "1fbe2a7aef96",
+   "date": "2026-12-16",
+   "kind": "news",
+   "title": "Mallabiko 7 Pago mendi lasterketan deskontua izango dute emakumeek taldean izena emanez gero",
+   "summary": "Antolatzaileen helburua emakumeen parte-hartzea handitzea da.",
+   "source": "Anboto",
+   "url": "https://anboto.org/mallabia/1797423643446-mallabiko-7-Pago-mendi-lasterketan-deskontua-izango-dute-emakumeek-taldean-izena-emanez-gero-",
+   "domain": "PAR",
+   "territory": "Bizkaia",
+   "services": [
+    "SV6"
    ],
    "deadline": null,
    "orgs": []
@@ -1162,7 +1258,7 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 2
+   "new": 1
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
@@ -1190,8 +1286,9 @@
   },
   {
    "source": "Local commerce campaigns",
-   "status": "ok",
-   "fetched": 13,
+   "status": "failed",
+   "detail": "HTTP Error 429: Too Many Requests",
+   "fetched": 0,
    "new": 0
   },
   {
@@ -1203,7 +1300,7 @@
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 12,
+   "fetched": 13,
    "new": 0
   },
   {
@@ -1214,8 +1311,9 @@
   },
   {
    "source": "Geuria (Hego Uribe)",
-   "status": "ok",
-   "fetched": 10,
+   "status": "failed",
+   "detail": "mismatched tag: line 93, column 2",
+   "fetched": 0,
    "new": 0
   },
   {
@@ -1228,7 +1326,7 @@
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 0
+   "new": 1
   },
   {
    "source": "EITB",
@@ -1240,13 +1338,13 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 3
+   "new": 2
   },
   {
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 1
+   "new": 2
   },
   {
    "source": "Konfekoop (cooperatives)",
@@ -1256,8 +1354,9 @@
   },
   {
    "source": "REAS Euskadi (social economy)",
-   "status": "ok",
-   "fetched": 6,
+   "status": "failed",
+   "detail": "mismatched tag: line 93, column 2",
+   "fetched": 0,
    "new": 0
   }
  ],
