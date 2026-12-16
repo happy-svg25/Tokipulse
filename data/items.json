@@ -1,7 +1,99 @@
 {
- "updated": "2026-12-16T05:31:50Z",
+ "updated": "2026-12-16T11:35:29Z",
  "mode": "Collected automatically",
  "items": [
+  {
+   "id": "541fa7becab9",
+   "date": "2026-12-16",
+   "kind": "news",
+   "title": "La Consejera Cristina González insta a la “necesaria colaboración entre sector e instituciones” en la Mesa de Turismo",
+   "summary": "La Consejera de Turismo, Comercio y Consumo, Cristina González , ha presidido hoy la Mesa de Turismo en la que se han abordado cuestiones relacionadas con el sector turístico como la dotación extraordinaria fruto del acuerdo sobre el impuesto a las estancias turísticas o la Ley de Turismo que se está desarrollando desde el Departamento. En la Mesa han estado presentes representantes de las Diputac",
+   "source": "Irekia (Basque Government)",
+   "url": "https://www.irekia.euskadi.eus/es/news/115082-consejera-cristina-gonzalez-insta-necesaria-colaboracion-entre-sector-instituciones-mesa-turismo",
+   "domain": "ECO",
+   "territory": "Euskadi",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "9796a7c93cb0",
+   "date": "2026-12-16",
+   "kind": "news",
+   "title": "Pérez Iglesias: “La inteligencia artificial es una revolución industrial de la cognición”",
+   "summary": "El consejero ha participado en la jornada «Adimen artifiziala ere euskaraz?», organizada por Sabino Arana Fundazioa y Euskaltzaindia en Bilbao. Ha subrayado que esta nueva revolución tendrá consecuencias transformadoras en la investigación, la formación y la innovación. Ha defendido que Europa tiene oportunidades para desarrollar modelos especializados de inteligencia artificial en educación, indu",
+   "source": "Irekia (Basque Government)",
+   "url": "https://www.irekia.euskadi.eus/es/news/115076-perez-iglesias-inteligencia-artificial-una-revolucion-industrial-cognicion",
+   "domain": "CUL",
+   "territory": "Bizkaia",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "cc027c662fa1",
+   "date": "2026-12-16",
+   "kind": "news",
+   "title": "Bergarako EAJk salatu du EH Bilduk legealdiko aurrekonturik txikienak aurkeztu dituela, udal zergak legealdiko mailarik altuenean dauden arren",
+   "summary": "2027ko aurrekontuak legealdi osoko txikienak izango dira, udal zergak eta Foru Funtsaren ekarpenak handitu diren arren. EH Bilduk kirol instalazioen, tokiko merkataritzaren eta landa eremuaren kudeaketaren inguruan EAJ-PNVk egindako proposamenak baztertu ditu.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/komunitatea/eajpnvbergara/1797419788950-bergarako-eajk-salatu-du-eh-bilduk-legealdiko-aurrekonturik-txikienak-aurkeztu-dituela-udal-zergak-legealdiko-mailarik-altuenean-dauden-arren",
+   "domain": "ECO",
+   "territory": "Gipuzkoa",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "011b8a6a3eb9",
+   "date": "2026-12-16",
+   "kind": "news",
+   "title": "Frontoian eta eskolako aterpean hainbat kalte eragin dituzte berriro",
+   "summary": "Abendu hasierako jai-egunetan herriko hainbat eremu eta ekipamendu kaltetu zituzten eta asteburu honetan ere izan dira eraso berriak. Aramaixo Herri Eskolak, Elkartasuna Guraso Elkarteak eta Udalak herritarren artean kontzientzia hartzeko deia egin dute.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/aramaio/1797410378307-frontoian-eta-eskolako-aterpean-hainbat-kalte-eragin-dituzte-berriro",
+   "domain": "TS",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV2"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "f95bb47afe08",
+   "date": "2026-12-16",
+   "kind": "news",
+   "title": "Iurgi Indaren 'Arraunean' argazkiak irabazi du 'Euskal Herria zure begietatik' lehiaketa",
+   "summary": "Artgazki elkarteak antolatzen duen Euskal Herria zure begietatik lehiaketak baditu 2026ko irabazleak. Iurgi Indaren Arraunean argazkiak eskuratu du aurtengo lehen saria. Sari banaketa ekitaldia abenduaren 20an egingo dute, Kajoi tabernan (12:00).",
+   "source": "Goiena",
+   "url": "https://goiena.eus/arrasate/1797409781005-iurgi-indaren-arraunean-argazkiak-irabazi-du-euskal-herria-zure-begietatik-lehiaketa",
+   "domain": "TS",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "ec443c27eb44",
+   "date": "2026-12-16",
+   "kind": "news",
+   "title": "[EGITARAUA]: Gabon jaietarako egitarau oparoa antolatu dute Zornotzan",
+   "summary": "ZORNOTZA ABENDUAK 18 – URTARRILAK 10 BARRAKAK. Abenduaren 26tik 30era Gabonetako Jaiko sarrerarekin bidaia bat doan. Zubiondo plaza ABENDUAK 18 19:00 ‘Ze Esatona?’ Janire Atxurra. Zelaietako kontzertu gela 20:00 ‘Gabonetako Kontzertua’. Zubiaur Musika Eskola (Sarrerak agortuta). Zornotza Aretoa ABENDUAK 19 11:00 Gabonetako Azoka. Andra Mari Ikastola. Herriko Plaza 19:00 Papa Noel ongi etorria eta ",
+   "source": "Anboto",
+   "url": "https://anboto.org/zornotza/1797417835013-egitaraua-gabon-jaietarako-egitarau-oparoa-antolatu-dute-zornotzan",
+   "domain": "CUL",
+   "territory": "Bizkaia",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
   {
    "id": "a426685f3d24",
    "date": "2026-12-15",
@@ -1070,48 +1162,48 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 0
+   "new": 2
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
    "status": "ok",
-   "fetched": 115,
+   "fetched": 114,
    "new": 0
   },
   {
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
-   "fetched": 378,
-   "new": 2
+   "fetched": 366,
+   "new": 0
   },
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "new": 0
   },
   {
    "source": "Basque Government notices (news search)",
    "status": "ok",
    "fetched": 100,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 14,
+   "fetched": 13,
    "new": 0
   },
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "new": 0
   },
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 15,
+   "fetched": 12,
    "new": 0
   },
   {
@@ -1148,13 +1240,13 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 0
+   "new": 3
   },
   {
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Konfekoop (cooperatives)",
