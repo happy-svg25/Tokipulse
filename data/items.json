@@ -1,7 +1,122 @@
 {
- "updated": "2026-12-17T05:33:39Z",
+ "updated": "2026-12-17T11:26:57Z",
  "mode": "Collected automatically",
  "items": [
+  {
+   "id": "66fe300122aa",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "El Parlamento aprueba la Autopista Regulatoria para acelerar los proyectos estratégicos de Euskadi",
+   "summary": "El Parlamento Vasco aprueba la “Ley de Medidas Urgentes de Simplificación y Agilización para la Actividad Económica Sostenible”, la denominada “Autopista Regulatoria”. En un contexto internacional de mayor competencia y aceleración de grandes transformaciones, Euskadi se dota, con los Proyectos de Interés Público Superior, de una herramienta para acelerar los trámites administrativos en hasta un 7",
+   "source": "Irekia (Basque Government)",
+   "url": "https://www.irekia.euskadi.eus/es/news/115125-parlamento-aprueba-autopista-regulatoria-para-acelerar-los-proyectos-estrategicos-euskadi",
+   "domain": "DEV",
+   "territory": "Euskadi",
+   "services": [
+    "SV1"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "eddd95d1b057",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "373 nuevas empresas y comercios de Euskadi se adhieren al Sistema Arbitral de Consumo en la campaña de 2026",
+   "summary": "Kontsumobide supera el objetivo inicial de 370 adhesiones durante la campaña desarrollada entre el 13 de octubre y el 2 de diciembre, y recuerda que cualquier empresa o persona autónoma puede sumarse a este sistema gratuito y voluntario en cualquier momento del año. El tejido comercial y de servicios de Euskadi ha vuelto a respaldar la resolución extrajudicial de conflictos. La campaña impulsada p",
+   "source": "Irekia (Basque Government)",
+   "url": "https://www.irekia.euskadi.eus/es/news/115117-373-nuevas-empresas-comercios-euskadi-adhieren-sistema-arbitral-consumo-campana-2026",
+   "domain": "ECO",
+   "territory": "Euskadi",
+   "services": [
+    "SV3"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "cea085d07e7c",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "Prestación de los servicios de asistencia técnica especializada necesarios para el desarrollo, la coordinación, la comunicación, la evaluación y el despliegue territorial del proyecto ?Euskara Aisialdian?, impulsado en el periodo 2027-2028. - Departamento d - Euskadi.eus",
+   "summary": "Prestación de los servicios de asistencia técnica especializada necesarios para el desarrollo, la coordinación, la comunicación, la evaluación y el despliegue territorial del proyecto ?Euskara Aisialdian?, impulsado en el periodo 2027-2028. - Departamento d Euskadi.eus",
+   "source": "Basque Government notices (news search)",
+   "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxObDVROWFpV2stT09SM2ZvRG9xU0dadzJkdlNPUFhDOUE5Z3ZXTElQbWNfbXZQTHpVbmJrQmEzUXhNZ2RxZGNnU05LWDlCNlRQcGgxaGZUd1RURllOcThhS1UwNTRUZS1fcUx6QlZrNXM3UFBmLUFJa1MyUmpMNzFKZlB3VjRJVVJfa2ZzQjg5Rmc5RmJJYVlfOUgtejNKVV8yS0lRQnM2V01MOVFCSW5GT283eXlURnpZOFR3M0xTeDRZS0VKN1NmUXZpcGFTVUJMYkNZd0dzOEsyV2dtQ09wVVhfSkFpLVRDUk5sSGZocWRZMlNuaktXUXc1VjBTanlmbklUak0wVFI0QnNOeUI2YnJ1VEdXSHdVVmVUby1xM1ptZ2hJbmNqXzFxU3hDUWgyeUdxTXVic0FjMHBOSUpxU0Q0eGVfUDA0MHdhLUxLcUNBRFZLczNXNDZZUmJ5di14cEFrMnItRTVWZE5ldlZGVjktb1g?oc=5",
+   "domain": "CUL",
+   "territory": "Euskadi",
+   "services": [
+    "SV2"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "0c1889919a1d",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "Galdakaoko Gabonetako kirol udalekuetan izena emateko epea, zabalik",
+   "summary": "Galdakaoko haurrek gabonetako oporretan kirol udalekuetan parte hartzeko aukera izango dute aurten ere, eta izena emateko epea... The post Galdakaoko Gabonetako kirol udalekuetan izena emateko epea, zabalik appeared first on BINKE .",
+   "source": "BINKE",
+   "url": "https://binke.eus/galdakaoko-gabonetako-kirol-udalekuetan-izena-emateko-epea-zabalik/",
+   "domain": "PAR",
+   "territory": "Bizkaia",
+   "services": [
+    "SV6"
+   ],
+   "deadline": null,
+   "orgs": [
+    "galdakao"
+   ]
+  },
+  {
+   "id": "63aad434f255",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "'Lurra gu gara' bideo sorta sareratzen hasi dira, adimen artifizialarekin sortuak",
+   "summary": "Egitasmoaren bidez, euskal landa munduan emakumeek duten lekua nabarmendu nahi dute. Eusko Jaurlaritzaren Elikadura, Landa Garapen, Nekazaritza eta Arrantza Sailaren babesa eta parte hartzea du.",
+   "source": "Berria",
+   "url": "https://www.berria.eus/komunikazioa/lurra-gu-gara-bideo-sorta-sareratzen-hasi-dira-adimen-artifizialarekin-sortuak_2168182_102.html",
+   "domain": "PAR",
+   "territory": "Euskadi",
+   "services": [
+    "SV5",
+    "SV6"
+   ],
+   "deadline": null,
+   "orgs": [
+    "gv"
+   ]
+  },
+  {
+   "id": "6209b126670a",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "Beste Ahotsak 15: Dambo Diaby Damba",
+   "summary": "Hamabosgarren gonbidatu izan dugu 'Beste ahotsak' podcastean. Dambo Diaby Damba da bera. Eduki-sortzailea da, 18 urte ditu eta zumaiarra da –Oikia auzokoa–. Gauza interesgarri asko kontatu dizkigu bere haurtzaroaz, nerabezaroaz eta etorkizunera begirako ametsez.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/bergara/1797505712757-beste-ahotsak-15-dambo-diaby-damba",
+   "domain": "DEV",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV5"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "44e89cee7a33",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "Euskara futbolean gehiagotan entzun dadin lanean ari da Gipuzkoako Federazioa",
+   "summary": "Gipuzkoako Futbol Federazioa futbola euskaratu nahian dabil. 2022an Euskara Plana egikaritu ostean, eta, orain, lana zelaian islatzeko unea heldu da. Horretarako, Partidak Euskaraz ekimena egingo da asteburu honetan, eta proba gisa Aloña eta Mondraren arteko derbia erabiliko da. Federazioko presidente Manu Diazekin izan da GOIENA, lanketa horren inguruan gehiago jakiteko.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/debagoiena/1797500741103-euskara-futbolean-gehiagotan-entzun-dadin-lanean-ari-da-gipuzkoako-federazioa",
+   "domain": "CUL",
+   "territory": "Gipuzkoa",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
   {
    "id": "541fa7becab9",
    "date": "2026-12-16",
@@ -202,6 +317,39 @@
    "territory": "Navarre",
    "services": [],
    "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "a1b2ba65c4ad",
+   "date": "2026-12-16",
+   "kind": "tender",
+   "title": "Servicios adicionales de gestión audiovisual y escénico y servicios auxiliares adicionales de montaje, posterior desmontaje y los servicios auxiliares a la programación cultural.",
+   "summary": "Open tender from Ayuntamiento de Errenteria. Offers close 14/01/2027 23:59.",
+   "source": "Open tenders · Basque public buyers",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicios-adicionales-gestion-audiovisual-y-escenico-y-servicios-auxiliares-adicionales-montaje-posterior-desmontaje-y-servicios-auxiliares-programacion-cultural/webkpe00-kpesimpc/es/",
+   "domain": "CUL",
+   "territory": "Euskadi",
+   "services": [
+    "SV5"
+   ],
+   "deadline": "2027-01-14",
+   "orgs": []
+  },
+  {
+   "id": "64cb6c51dea0",
+   "date": "2026-12-16",
+   "kind": "tender",
+   "title": "Elaboración del Informe de Turismo de Reuniones 2026 a partir de la información que les facilitamos de los eventos celebrados en Bilbao durante dicho año.",
+   "summary": "Open tender from Bilbao Ekintza, E.P.E.L.. Offers close 04/01/2027 13:00.",
+   "source": "Open tenders · Basque public buyers",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/elaboracion-del-informe-turismo-reuniones-2026-partir-informacion-que-les-facilitamos-eventos-celebrados-bilbao-durante-dicho-ano/webkpe00-kpesimpc/es/",
+   "domain": "ECO",
+   "territory": "Bizkaia",
+   "services": [
+    "SV1",
+    "SV4"
+   ],
+   "deadline": "2027-01-04",
    "orgs": []
   },
   {
@@ -1267,19 +1415,19 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 1
+   "new": 2
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
    "status": "ok",
-   "fetched": 114,
+   "fetched": 115,
    "new": 0
   },
   {
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
-   "fetched": 366,
-   "new": 0
+   "fetched": 375,
+   "new": 2
   },
   {
    "source": "Municipal council meetings (news search)",
@@ -1296,19 +1444,19 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 13,
+   "fetched": 14,
    "new": 0
   },
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 11,
+   "fetched": 10,
    "new": 0
   },
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "new": 0
   },
   {
@@ -1327,13 +1475,13 @@
    "source": "BINKE",
    "status": "ok",
    "fetched": 12,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 0
+   "new": 1
   },
   {
    "source": "EITB",
@@ -1345,7 +1493,7 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 0
+   "new": 2
   },
   {
    "source": "Anboto",
