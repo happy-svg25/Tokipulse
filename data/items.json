@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:26:27Z",
+ "updated": "2026-12-17T05:33:39Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -187,6 +187,20 @@
    "services": [
     "SV6"
    ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "a2bfdfd5a417",
+   "date": "2026-12-16",
+   "kind": "news",
+   "title": "Presentado el proyecto europeo EUSGUNEAK que fomenta el aprendizaje y el uso del euskera",
+   "summary": "La iniciativa en la que participan los gobiernos navarro y vasco, así como la Oficina de Lenguas del País vasco-francés, promueve el aprendizaje digital con la plataforma INGURA Esta mañana ha tenido lugar en Pamplona, la presentación del proyecto EUSGUNEAK financiado por los fondos europeos Poctefa y en el que participan el departamento de Memoria y Convivencia, Acción exterior y Euskera del Gobi",
+   "source": "Irekia (Basque Government)",
+   "url": "https://www.irekia.euskadi.eus/es/news/115111-presentado-proyecto-europeo-eusguneak-que-fomenta-aprendizaje-uso-del-euskera",
+   "domain": "CUL",
+   "territory": "Navarre",
+   "services": [],
    "deadline": null,
    "orgs": []
   },
@@ -706,6 +720,22 @@
    ]
   },
   {
+   "id": "e1f9e7b81513",
+   "date": "2026-12-11",
+   "kind": "news",
+   "title": "campaña fiestas 2026: materiales - Euskadi.eus",
+   "summary": "campaña fiestas 2026: materiales Euskadi.eus",
+   "source": "Basque Government notices (news search)",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZXZzSnhhX1ZuemtwRFc3dmgyTFExM0VtWGhxeWVBcFJ5VDRfOGdOdFhIVUtEZVYyakhVanVwLU9ta19WenFhSnlBN05TTTJHTVNmWXQtcGZ0d0hPWEdZc0ZYZ1RjbVAyZFZZbWdCRHlReXk0d3NBNUZDSkw5LTZTV05PT2wzdm44bVAzM20xUndVOGdWaVUyTEF3?oc=5",
+   "domain": "CUL",
+   "territory": "Euskadi",
+   "services": [
+    "SV3"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
    "id": "s4",
    "date": "2026-12-10",
    "kind": "news",
@@ -1017,27 +1047,6 @@
    ]
   },
   {
-   "id": "t2",
-   "date": "2026-11-30",
-   "kind": "tender",
-   "title": "Social media content for the Basque Government's food and agriculture department",
-   "summary": "Open tender from Gobierno Vasco. Offers close 16/12/2026 at 13:00.",
-   "source": "Contratación Euskadi (Open Data)",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/contratacion-servicios-profesionales-gestion-dinamizacion-y-creacion-contenidos-redes-sociales-del-departamento-alimentacion-desarrollo-rural-agricultura-y-pesca-del-gobierno-vasco/webkpe00-kpesimpc/es/",
-   "domain": "DEV",
-   "territory": "Euskadi",
-   "deadline": "2026-12-16",
-   "orgs": [
-    "gv"
-   ],
-   "services": [
-    "SV5",
-    "SV2"
-   ],
-   "why": "Content creation and social media management for a public department.",
-   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
-  },
-  {
    "id": "ad4502f5bf33",
    "date": "2026-11-27",
    "kind": "grant",
@@ -1282,25 +1291,24 @@
    "source": "Basque Government notices (news search)",
    "status": "ok",
    "fetched": 100,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Local commerce campaigns",
-   "status": "failed",
-   "detail": "HTTP Error 429: Too Many Requests",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 13,
    "new": 0
   },
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 9,
+   "fetched": 11,
    "new": 0
   },
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 13,
+   "fetched": 10,
    "new": 0
   },
   {
@@ -1311,9 +1319,8 @@
   },
   {
    "source": "Geuria (Hego Uribe)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 10,
    "new": 0
   },
   {
@@ -1326,7 +1333,7 @@
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 1
+   "new": 0
   },
   {
    "source": "EITB",
@@ -1338,13 +1345,13 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 2
+   "new": 0
   },
   {
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 2
+   "new": 0
   },
   {
    "source": "Konfekoop (cooperatives)",
@@ -1354,9 +1361,8 @@
   },
   {
    "source": "REAS Euskadi (social economy)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 6,
    "new": 0
   }
  ],
