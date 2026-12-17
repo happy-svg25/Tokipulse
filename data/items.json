@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:26:57Z",
+ "updated": "2026-12-17T17:25:16Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -113,6 +113,182 @@
    "url": "https://goiena.eus/debagoiena/1797500741103-euskara-futbolean-gehiagotan-entzun-dadin-lanean-ari-da-gipuzkoako-federazioa",
    "domain": "CUL",
    "territory": "Gipuzkoa",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "3d1c097865e0",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "El Ayuntamiento de Bilbao junto a Gobierno Vasco pone en marcha ‘Comercios virtuales’, un proyecto piloto para promover la activación comercial de lonjas vacías en el barrio de Irala",
+   "summary": "La Avenida Reyes Católicos contará, desde hoy y hasta el 7 de enero, con 4 tótems que recrean fachadas comerciales y muestran las posibilidades y oportunidades que ofrece la zona para la actividad comercial. Impulsado por el Ayuntamiento de Bilbao, en colaboración con el Gobierno Vasco e IED Kunsthal, la iniciativa combina diseño y tecnología para visibilizar el potencial de los locales desocupado",
+   "source": "Irekia (Basque Government)",
+   "url": "https://www.irekia.euskadi.eus/es/news/115154-ayuntamiento-bilbao-junto-gobierno-vasco-pone-marcha-comercios-virtuales-proyecto-piloto-para-promover-activacion-comercial-lonjas-vacias-barrio-irala",
+   "domain": "ECO",
+   "territory": "Bizkaia",
+   "services": [],
+   "deadline": null,
+   "orgs": [
+    "gv"
+   ]
+  },
+  {
+   "id": "9ec621a0be46",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "Las instituciones de Hego Euskal Herria y Euskaltzaindia, unidas en pro del euskera presentan el convenio marco para 2026-29",
+   "summary": "Euskaltzaindia y las principales instituciones públicas del la Comunidad Autónoma Vasca y Navarra han presentado hoy el Convenio Marco firmado conjuntamente para el periodo 2026-2029. El convenio establece las bases generales de colaboración entre Euskaltzaindia y, por otro lado, el Gobierno Vasco, el Gobierno de Navarra y las Diputaciones Forales de los Territorios Históricos de Álava, Bizkaia y ",
+   "source": "Irekia (Basque Government)",
+   "url": "https://www.irekia.euskadi.eus/es/news/115136-las-instituciones-hego-euskal-herria-euskaltzaindia-unidas-pro-del-euskera-presentan-convenio-marco-para-2026",
+   "domain": "CUL",
+   "territory": "Bizkaia",
+   "services": [],
+   "deadline": null,
+   "orgs": [
+    "gv"
+   ]
+  },
+  {
+   "id": "7f26319489ee",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "El Departamento de Salud impulsa la participación ciudadana en las decisiones del sistema vasco de salud",
+   "summary": "El programa busca un mayor fortalecimiento de las asociaciones de pacientes, combinando formación y trabajo en red para aprender unas de otras y participar activamente en las decisiones del sistema vasco de salud, en línea con la futura Ley de Participación del Paciente La iniciativa responde a la Línea del Pacto Vasco de Salud Deliberación y Toma de Decisiones Compartidas , que busca incorporar l",
+   "source": "Irekia (Basque Government)",
+   "url": "https://www.irekia.euskadi.eus/es/news/115124-departamento-salud-impulsa-participacion-ciudadana-las-decisiones-del-sistema-vasco-salud",
+   "domain": "PAR",
+   "territory": "Euskadi",
+   "services": [
+    "SV6"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "fe7335b86b71",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "Jornada divulgativa sobre el proyecto de inclusión social y laboral de la entidad Sendoku-Aldiberean incluido como estratégico en el programa FSE+21-27 - Gobierno Vasco - Euskadi.eus",
+   "summary": "Jornada divulgativa sobre el proyecto de inclusión social y laboral de la entidad Sendoku-Aldiberean incluido como estratégico en el programa FSE+21-27 - Gobierno Vasco Euskadi.eus",
+   "source": "Basque Government notices (news search)",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPMVAzenpVS1lMZDg2UElUcERTSjdHRUNReHNUUFo4Nk5zaHZ0b0NSR3FsbmJzQjdlVmgyMWRZbmxzQkdJLU4wX0FmNGZxdFZtUWUwbzhIekhkVnlxendvQXBuMFJQOGk4X1dpb2VHUmh5UW92a0wwN0ZtQk9EbnFUR3dDQS1PanIxbkUxVkVsbEdmcVhhNmE0cHlSS05MVGx1NDBYZDZ4UVNZSDJnVUdJRHRDTFBjeGptZ21WYXNvQTVmR08zaWpVZlNPOEZmcnhVaXdoZDNiamoyX3BuVVh0aGNzOVpEeWgwLUh1ZE9vZVJ1SFYwOVY5NHpJWmY1dXc5WDhpYV9SdWdtNGRaakp1anNaNDR4TFJfWUtYbU13eVRyR3ZtTE8zS2dWY1NyRlU?oc=5",
+   "domain": "TS",
+   "territory": "Euskadi",
+   "services": [
+    "SV1",
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": [
+    "gv"
+   ]
+  },
+  {
+   "id": "f0143c408e7a",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "Basauriko Erakusleihoen Lehiaketak 1.000 euro banatuko ditu herriko saltoki onenen artean",
+   "summary": "Bigarren lehiaketa honetan herriko 26 saltokik eman dute izena. Lau sari banatuko dituzte: epaimahai batek hiru aukeratuko ditu, eta laugarrena herritarrek emango dute Post hau Basauriko Erakusleihoen Lehiaketak 1.000 euro banatuko ditu herriko saltoki onenen artean lehenegoz hemen argitaratu da: Geuria .",
+   "source": "Geuria (Hego Uribe)",
+   "url": "https://geuria.eus/herriak/basauri/basauri-erakusleihoen-lehiaketa-20261217/",
+   "domain": "ECO",
+   "territory": "Bizkaia",
+   "services": [],
+   "deadline": null,
+   "orgs": [
+    "basauri"
+   ]
+  },
+  {
+   "id": "a99cce8d719a",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "Lau urtez Euskaltzaindiaren finantzaketa bermatuko dute Hego Euskal Herriko administrazioek",
+   "summary": "Euskararen akademiak lankidetza hitzarmena izenpetu du Eusko Jaurlaritzarekin, Nafarroako Gobernuarekin eta Araba, Bizkai eta Gipuzkoako foru aldundiekin. Lau urteko iraupena izango du akordioak.",
+   "source": "Berria",
+   "url": "https://www.berria.eus/euskal-herria/lau-urtez-euskaltzaindiaren-finantzaketa-bermatuko-dute-hego-euskal-herriko-administrazioek_2168250_102.html",
+   "domain": "CUL",
+   "territory": "Gipuzkoa",
+   "services": [],
+   "deadline": null,
+   "orgs": [
+    "gv"
+   ]
+  },
+  {
+   "id": "6362af037f62",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "Arrasate prest dago santamasetako jai giroan murgiltzeko",
+   "summary": "Abere ugari eta bertako ekoizle eta artisauen 104 postu izango dira Santamasetan. Iaz hegaztiak ez ziren egon, baina aurten azoka bere osotasunean dator, eta Pernilssön txerria izango da protagonista nagusia.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/arrasate/1797509590359-arrasate-prest-dago-santamasetako-jai-giroan-murgiltzeko",
+   "domain": "CUL",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "4d85e85258c3",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "Sonia Morales: \"Hasieran gazteak gehiago baziren ere orain adin guztietako herritarrak datoz plater prestatuak erostera\"",
+   "summary": "Janari prestatuak gertatzen dituzten Aretxabaletako Gertu dendako ugazaba da Sonia Morales. 28 urte pasatu dira zerbitzua zabaldu zuenetik eta hasieran gazteak baziren ere bezeroak, orain adin guztietakoak doazela dio, nagusiak ere asko, bakarrik bizi direnak, esaterako. Moralesen esanetan aisialdiari gero eta garrantzi handiagoa ematen zaio egun, eta sukaldean ez da denbora asko pasatu gura.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/aretxabaleta/1797506028452-sonia-morales-hasieran-gazteak-gehiago-baziren-ere-orain-adin-guztietako-herritarrak-datoz-plater-prestatuak-erostera",
+   "domain": "ECO",
+   "territory": "Gipuzkoa",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "5c19c466add9",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "Arrasateko erakusleihoak apain, Gabonak girotzeko",
+   "summary": "Gabonetarako dotore apaindu dituzte erakusleihoak Arrasateko merkatariek. 23 saltokik hartu dute parte.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/arrasate/1797507180111-arrasateko-erakusleihoak-apain-gabonak-girotzeko",
+   "domain": "ECO",
+   "territory": "Gipuzkoa",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "c6454a6359d2",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "[BIDEOA]: Sei erakunde berri batu dira Landuera, lan mundua euskalduntzeko sarera",
+   "summary": "Panarra, Abadiñoko Azoka, 7ocho7, Ntclick, Laip eta Izei erakundeak edo enpresak lan mundua euskalduntzeko sarera batu dira gaur. Momentu honetan, 50 dira lan mundua euskalduntzeko konpromisoa hartu duten Durangaldeko enpresak.",
+   "source": "Anboto",
+   "url": "https://anboto.org/durango/1797525342105-bideoa-sei-erakunde-berri-batu-dira-landuera-lan-mundua-euskalduntzeko-sarera",
+   "domain": "ECO",
+   "territory": "Bizkaia",
+   "services": [
+    "SV4",
+    "SV5"
+   ],
+   "deadline": null,
+   "orgs": [
+    "abadino"
+   ]
+  },
+  {
+   "id": "d0385e155230",
+   "date": "2026-12-17",
+   "kind": "news",
+   "title": "Izotz pistarako sarrereren zozketa eta sarien erruleta Dendak Bairen eskutik",
+   "summary": "Abenduaren 21etik 23ra karpa bat ipiniko dute Andra Mariko elizpean, merkataritza elkarteko dendetan erosketak egiten dituztenen artean sariak zotz egiteko.",
+   "source": "Anboto",
+   "url": "https://anboto.org/durango/1797519082010-izotz-pistarako-sarrereren-zozketa-eta-sarien-erruleta-dendak-bairen-eskutik",
+   "domain": "ECO",
+   "territory": "Bizkaia",
    "services": [],
    "deadline": null,
    "orgs": []
@@ -884,6 +1060,20 @@
    "orgs": []
   },
   {
+   "id": "54e6709e46b0",
+   "date": "2026-12-11",
+   "kind": "news",
+   "title": "Diseño y ejecución del programa Emakunderen Berdintasun Eskola – EBE durante los años 2027 y 2028 - Euskadi.eus",
+   "summary": "Diseño y ejecución del programa Emakunderen Berdintasun Eskola – EBE durante los años 2027 y 2028 Euskadi.eus",
+   "source": "Basque Government notices (news search)",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYXdHMVA5YTdmcHlkVkliQUItckxIczN0VVlHSzFteWRtdEFjdjdjWHJlOGhyNG8wdm00VGpPaWFNMFdYcDYtVHNUTFdIWG85elU3NU5XVzVURjdEd2hXNWVCWVBxTVJRZGRMTjZJS3VPWkdNOVdJdWZoaUpzZTFUS1VtT1pmRWt0aTExU2ZUOUJBY0FsYnlTNjVuYlRNcXM4c3pTS3pZemF3MEVkVXAweGIwZk01bUwtN01WS3JFeGRzRm0xZk1vckQyUVZvNEpUMGxhZUVNUW1EVzNJeXBNcURmWXgwWTZUOGc?oc=5",
+   "domain": "TS",
+   "territory": "Euskadi",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
    "id": "s4",
    "date": "2026-12-10",
    "kind": "news",
@@ -1415,7 +1605,7 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 2
+   "new": 3
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
@@ -1427,30 +1617,30 @@
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
    "fetched": 375,
-   "new": 2
+   "new": 0
   },
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 9,
+   "fetched": 11,
    "new": 0
   },
   {
    "source": "Basque Government notices (news search)",
    "status": "ok",
    "fetched": 100,
-   "new": 1
+   "new": 2
   },
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 14,
+   "fetched": 16,
    "new": 0
   },
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 11,
    "new": 0
   },
   {
@@ -1469,13 +1659,13 @@
    "source": "Geuria (Hego Uribe)",
    "status": "ok",
    "fetched": 10,
-   "new": 0
+   "new": 1
   },
   {
    "source": "BINKE",
    "status": "ok",
    "fetched": 12,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Berria",
@@ -1493,13 +1683,13 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 2
+   "new": 3
   },
   {
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 0
+   "new": 2
   },
   {
    "source": "Konfekoop (cooperatives)",
