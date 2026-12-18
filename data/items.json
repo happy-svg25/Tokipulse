@@ -1,7 +1,120 @@
 {
- "updated": "2026-12-18T05:30:57Z",
+ "updated": "2026-12-18T11:28:05Z",
  "mode": "Collected automatically",
  "items": [
+  {
+   "id": "f632b58af65c",
+   "date": "2026-12-18",
+   "kind": "news",
+   "title": "Emakunde lanza la convocatoria de ayudas para fortalecer el asociacionismo y proyectos estratégicos que favorezcan la igualdad",
+   "summary": "Las entidades solicitantes dispondrán de un servicio de asistencia técnica y acompañamiento durante la tramitación de la subvención El plazo de presentación de solicitudes finaliza el 2 de febrero Emakunde ha lanzado la convocatoria de subvenciones 2027 para el fomento del asociacionismo dirigidas a asociaciones de mujeres y otras entidades sin ánimo de lucro cuyo único fin sea la igualdad de muje",
+   "source": "Irekia (Basque Government)",
+   "url": "https://www.irekia.euskadi.eus/es/news/115170-emakunde-lanza-convocatoria-ayudas-para-fortalecer-asociacionismo-proyectos-estrategicos-que-favorezcan-igualdad",
+   "domain": "TS",
+   "territory": "Euskadi",
+   "services": [
+    "SV1"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "41ef1aa05487",
+   "date": "2026-12-18",
+   "kind": "news",
+   "title": "La Consejera Cristina González valora positivamente el resultado de las ayudas al comercio que se verán reforzadas los próximos años",
+   "summary": "La Consejera de Turismo, Comercio y Consumo, Cristina González, ha respondido a una pregunta parlamentaria respecto al balance de los programas de ayudas al comercio 2026. La Consejera ha recordado que en esta legislatura el Gobierno vasco ha asumido el compromiso de duplicar el presupuesto de comercio hasta 2030. “En 2027 ya incrementamos un 15% dicho presupuesto y lo seguiremos aumentando hasta ",
+   "source": "Irekia (Basque Government)",
+   "url": "https://www.irekia.euskadi.eus/es/news/115168-consejera-cristina-gonzalez-valora-positivamente-resultado-las-ayudas-comercio-que-veran-reforzadas-los-proximos-anos",
+   "domain": "ECO",
+   "territory": "Euskadi",
+   "services": [],
+   "deadline": null,
+   "orgs": [
+    "gv"
+   ]
+  },
+  {
+   "id": "d773cd9feebe",
+   "date": "2026-12-18",
+   "kind": "grant",
+   "title": "(ASOCIACIONISMO Y PARTICIPACIÓN) Subvenciones, durante el ejercicio 2027, a asociaciones y otras entidades sin ánimo de lucro cuyo único fin sea la igualdad de mujeres y hombres y a asociaciones de mujeres, tanto para proyectos de fortalecimiento del asociacionismo, así como para proyectos estratégicos para la igualdad de mujeres y hombres.",
+   "summary": "(ASOCIACIONISMO Y PARTICIPACIÓN) Subvenciones, durante el ejercicio 2027, a asociaciones y otras entidades sin ánimo de lucro cuyo único fin sea la igualdad de mujeres y hombres y a asociaciones de mujeres, tanto para proyectos de fortalecimiento del asociacionismo, así como para proyectos estratégicos para la igualdad de mujeres y hombres.",
+   "source": "Open Data Euskadi · grants, last 90 days",
+   "url": "https://www.emakunde.euskadi.eus/ayuda_subvencion/2026/elk-2027/webema01-contentemakunde/es/",
+   "domain": "TS",
+   "territory": "Euskadi",
+   "services": [
+    "SV1"
+   ],
+   "deadline": "2027-02-02",
+   "orgs": []
+  },
+  {
+   "id": "435efb24eb6a",
+   "date": "2026-12-18",
+   "kind": "news",
+   "title": "Gabonetako Pasaporteak Galdakaoko merkataritzan erosketak egitea sarituko du",
+   "summary": "Gabonetan ere Galdakaoko merkataritza sustatzeko helburua dute Gu Dendari elkarteak eta Galdakaoko Udalak... The post Gabonetako Pasaporteak Galdakaoko merkataritzan erosketak egitea sarituko du appeared first on BINKE .",
+   "source": "BINKE",
+   "url": "https://binke.eus/gabonetako-pasaporteak-galdakaoko-merkataritzan-erosketak-egitea-sarituko-du/",
+   "domain": "ECO",
+   "territory": "Bizkaia",
+   "services": [],
+   "deadline": null,
+   "orgs": [
+    "galdakao"
+   ]
+  },
+  {
+   "id": "ac90929bfc44",
+   "date": "2026-12-18",
+   "kind": "news",
+   "title": "Donostiako Aizepe elkartearen danborradan emakumeak irten ahal izango dira 2028tik aurrera",
+   "summary": "Emakumeek parte hartzea debekatzen zuen azken danborrada zen. Izen emateak direla eta, 2027an gizonak soilik irten ahal izango dira.",
+   "source": "Berria",
+   "url": "https://www.berria.eus/euskal-herria/donostiako-aizepe-elkartearen-danborradan-emakumeak-irten-ahal-izango-dira-2028tik-aurrera_2168275_102.html",
+   "domain": "PAR",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV6"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "86cd4bd038eb",
+   "date": "2026-12-18",
+   "kind": "news",
+   "title": "Gertu daude herritik atera barik Gabonen magiaz gozatzeko hitzorduak",
+   "summary": "Olentzerok eta Mari Domingik erdigunea eta auzoak bisitatuko dituzte datozen egunetan; Napar Feria izango da bihar; Bedelkarrek Gabonetako kanpaina abiarazi du; eta haurrek jolasetan eta tailerretan hartu ahal izango dute parte.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/bergara/1797589624199-gertu-daude-herritik-atera-barik-gabonen-magiaz-gozatzeko-hitzorduak",
+   "domain": "DEV",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV3",
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "9ec48ad3f208",
+   "date": "2026-12-18",
+   "kind": "news",
+   "title": "Gabonetako azokak jai-giroan murgilduko du Aretxabaleta",
+   "summary": "Kultur emanaldiek eta kirol hitzorduek osatuko dute datozen asteetako egitaraua, eta ohiko ospakizunak ere izango dira.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/aretxabaleta/1797491745431-gabonetako-azokak-jai-giroan-murgilduko-du-aretxabaleta",
+   "domain": "CUL",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
   {
    "id": "66fe300122aa",
    "date": "2026-12-17",
@@ -292,6 +405,24 @@
    "services": [],
    "deadline": null,
    "orgs": []
+  },
+  {
+   "id": "9f2a0fd33bf0",
+   "date": "2026-12-17",
+   "kind": "tender",
+   "title": "Prestación de los servicios de asistencia técnica especializada necesarios para el desarrollo, la coordinación, la comunicación, la evaluación y el despliegue territorial del proyecto ?Euskara Aisialdian?, impulsado en el periodo 2027-2028.",
+   "summary": "Open tender from Gobierno Vasco. Offers close 18/01/2027 09:30.",
+   "source": "Open tenders · Basque public buyers",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/prestacion-servicios-asistencia-tecnica-especializada-necesarios-desarrollo-coordinacion-comunicacion-evaluacion-y-despliegue-territorial-del-proyecto-euskara-aisialdian-impulsado-periodo-2027-2028/webkpe00-kpesimpc/es/",
+   "domain": "CUL",
+   "territory": "Euskadi",
+   "services": [
+    "SV2"
+   ],
+   "deadline": "2027-01-18",
+   "orgs": [
+    "gv"
+   ]
   },
   {
    "id": "541fa7becab9",
@@ -1565,24 +1696,24 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 0
+   "new": 2
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
    "status": "ok",
-   "fetched": 115,
-   "new": 0
+   "fetched": 117,
+   "new": 1
   },
   {
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
-   "fetched": 375,
-   "new": 0
+   "fetched": 372,
+   "new": 1
   },
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 12,
+   "fetched": 10,
    "new": 0
   },
   {
@@ -1600,7 +1731,7 @@
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 11,
+   "fetched": 10,
    "new": 0
   },
   {
@@ -1625,13 +1756,13 @@
    "source": "BINKE",
    "status": "ok",
    "fetched": 12,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 0
+   "new": 1
   },
   {
    "source": "EITB",
@@ -1643,7 +1774,7 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 0
+   "new": 2
   },
   {
    "source": "Anboto",
