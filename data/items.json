@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:28:05Z",
+ "updated": "2026-12-18T17:26:37Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -110,6 +110,113 @@
    "domain": "CUL",
    "territory": "Gipuzkoa",
    "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "051b09765fdf",
+   "date": "2026-12-18",
+   "kind": "news",
+   "title": "El Ayuntamiento de Iruña de Oca lanza 20.000 euros en bonos para el comercio local - diarioeuskadi.eus",
+   "summary": "El Ayuntamiento de Iruña de Oca lanza 20.000 euros en bonos para el comercio local diarioeuskadi.eus",
+   "source": "Local commerce campaigns",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX3Bkc0ZEeWNkV2RLd20teVh0NXlmZlBvVkE1Mmc2MlV5aXExVVhZMEM2bHZWLW03dklEWW8yb0Q5dm03WkNDMkk4R041dnhJME50aVFUNlNJalQ0Nlc5M2lPOU91U0pfNjN0SGVPMXJISmZNWXdONG9yUkNkNG91LXdSQ1hSZ3BIY3cxN2Q4ZmVJZVBLcjQyeWJNOGNUbXdKOS1TMlVVQkxiZ3FRUFVoeUpHckRfSnR3SG02S2R0SC1kVjZFVFhHaVhpS3NaVjA?oc=5",
+   "domain": "ECO",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV3"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "8f6b6bcd6c66",
+   "date": "2026-12-18",
+   "kind": "news",
+   "title": "Bideoa | Algarak Arrigorriagako ‘Umorea Labur’ jaialdira itzuli dira",
+   "summary": "Lanbarri Kultur Elkarteko Itziar Olabarri eta jaialdiko zuzendaria den Aitor Arenas arrigorriagarrekin elkartu gara Post hau Bideoa | Algarak Arrigorriagako ‘Umorea Labur’ jaialdira itzuli dira lehenegoz hemen argitaratu da: Geuria .",
+   "source": "Geuria (Hego Uribe)",
+   "url": "https://geuria.eus/herriak/arrigorriaga/arrigorriaga-umorea-labur-jaialdia-bideoa-abendua-2026/",
+   "domain": "TS",
+   "territory": "Bizkaia",
+   "services": [
+    "SV5"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "a5fd2d703388",
+   "date": "2026-12-18",
+   "kind": "news",
+   "title": "«Euskal estetika» utzi, euskarazko estetikara trantsizioa egiteko",
+   "summary": "'Euskal pentsamenduaren ur-jauzia II' kongresuaren hirugarren eta azken egunak Beñat Sarasola, Olatz Ovejero eta Xabier Ortiz de Urbina elkartu ditu saioetako batean. Euskal estetikaz, Azurmendik izan zituen eraginez, eta emakume zinemagileez aritu dira.",
+   "source": "Berria",
+   "url": "https://www.berria.eus/kultura/euskal-estetika-utzi-euskarazko-estetikara-trantsizioa-egiteko_2168316_102.html",
+   "domain": "CUL",
+   "territory": "Euskadi",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "8c57bdb86a7c",
+   "date": "2026-12-18",
+   "kind": "news",
+   "title": "Gasteizen desagertutako 80 urteko gizonezkoaren bila dabiltza oraindik",
+   "summary": "Abenduaren 5ean desagertu zen, eta oraindik ez dago haren berririk. Kanpoko segurtasun kamerak dituzten merkataritza dendei eta enpresei dei egin diete, egun hartako grabazioak aztertu ditzaten.",
+   "source": "Berria",
+   "url": "https://www.berria.eus/lurraldeak/araba/gasteizen-desagertutako-80-urteko-gizonaren-bila-jarraitzen-dute_2168285_102.html",
+   "domain": "ECO",
+   "territory": "Araba",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "e6604e9a8ed6",
+   "date": "2026-12-18",
+   "kind": "news",
+   "title": "Urtero legez, kirolak eta tradizioak bat egingo dute santamasetan",
+   "summary": "Santamasetan ez da aspertzeko tarterik izango. Azokako postuez eta jai-giroaz gain, kirolak eta erakustaldiek protagonismo berezia hartuko dute egunean zehar, ohitura den moduan, goizeko lehen ordutik iluntzera arte.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/arrasate/1797585039811-urtero-legez-kirolak-eta-tradizioak-bat-egingo-dute-santamasetan",
+   "domain": "CUL",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "b2eb2cc2ce64",
+   "date": "2026-12-18",
+   "kind": "news",
+   "title": "Bakardadeari ahotsa jarriko dio Hots abesbatzak domekako kontzertuan",
+   "summary": "Isiltasunaren Arnasa izenburupean, Faktoria Sozialaren barruan urtero garatzen den proiektu sozialak bakardadearen aurpegi ezberdinak aztertuko ditu, bereziki emakumeen bizipen eta ikuspegietatik abiatuta. Ikus-entzunezko bat ere proiektatuko dute.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/oinati/1797595543017-bakardadeari-ahotsa-jarriko-dio-hots-abesbatzak-domekako-kontzertuan",
+   "domain": "TS",
+   "territory": "Gipuzkoa",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "586000888e12",
+   "date": "2026-12-18",
+   "kind": "news",
+   "title": "Hainbat eragilek osatutako egitarauak goxatuko ditu aurtengo Gabonak ere",
+   "summary": "Musika emanaldiak, kirol txapelketa herrikoiak, artisauen azoka, umeendako eta gaztetxoendako planak, elkartasunak eta txanda elkartearen gabon kanpainak toki zabala hartzen dute herritarrei egin zaien eskaintzan.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/oinati/1797594781676-hainbat-eragilek-osatutako-egitarauak-goxatuko-ditu-aurtengo-gabonak-ere",
+   "domain": "TS",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV3",
     "SV4"
    ],
    "deadline": null,
@@ -1696,24 +1803,24 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 2
+   "new": 0
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
    "status": "ok",
    "fetched": 117,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
    "fetched": 372,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 11,
    "new": 0
   },
   {
@@ -1726,12 +1833,12 @@
    "source": "Local commerce campaigns",
    "status": "ok",
    "fetched": 17,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 11,
    "new": 0
   },
   {
@@ -1750,19 +1857,19 @@
    "source": "Geuria (Hego Uribe)",
    "status": "ok",
    "fetched": 10,
-   "new": 0
+   "new": 1
   },
   {
    "source": "BINKE",
    "status": "ok",
    "fetched": 12,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 1
+   "new": 2
   },
   {
    "source": "EITB",
@@ -1774,7 +1881,7 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 2
+   "new": 3
   },
   {
    "source": "Anboto",
