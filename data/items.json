@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:25:16Z",
+ "updated": "2026-12-18T05:30:57Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -1349,26 +1349,6 @@
    "action": "In January, offer Basauri, Galdakao and Abadiño a draft project they can submit."
   },
   {
-   "id": "t3",
-   "date": "2026-12-01",
-   "kind": "tender",
-   "title": "Durango: Basque-language use plan and AROA plan, training and activities",
-   "summary": "Open tender from Ayuntamiento de Durango. Offers close 17/12/2026 at 15:00.",
-   "source": "Contratación Euskadi (Open Data)",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/desarrollo-del-plan-uso-del-euskera-y-del-plan-aroa-formacion-y-dinamizacion/webkpe00-kpesimpc/es/",
-   "domain": "CUL",
-   "territory": "Bizkaia",
-   "deadline": "2026-12-17",
-   "orgs": [
-    "durango"
-   ],
-   "services": [
-    "SV1"
-   ],
-   "why": "A Basque-language planning and activation contract near your base. Includes training, so check the scope.",
-   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
-  },
-  {
    "id": "a91b8935d549",
    "date": "2026-12-01",
    "kind": "news",
@@ -1511,26 +1491,6 @@
    "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
   },
   {
-   "id": "t4",
-   "date": "2026-11-18",
-   "kind": "tender",
-   "title": "External communication for Bidasoa Activa and the Bidasoa Txingudi consortium",
-   "summary": "Open tender from Bidasoa Activa. Offers close 17/12/2026 at 14:00.",
-   "source": "Contratación Euskadi (Open Data)",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/contratacion-servicios-comunicacion-externa-agencia-desarrollo-del-bidasoa-s-bidasoa-activa-y-del-consorcio-transfronterizo-bidasoa-txingudi/webkpe00-kpesimpc/es/",
-   "domain": "DEV",
-   "territory": "Gipuzkoa",
-   "deadline": "2026-12-17",
-   "orgs": [
-    "bidasoa"
-   ],
-   "services": [
-    "SV2"
-   ],
-   "why": "A full external communication service for a development agency.",
-   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
-  },
-  {
    "id": "p1",
    "date": "2026-01-01",
    "kind": "contract",
@@ -1605,7 +1565,7 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 3
+   "new": 0
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
@@ -1622,19 +1582,19 @@
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 11,
+   "fetched": 12,
    "new": 0
   },
   {
    "source": "Basque Government notices (news search)",
    "status": "ok",
    "fetched": 100,
-   "new": 2
+   "new": 0
   },
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 16,
+   "fetched": 17,
    "new": 0
   },
   {
@@ -1659,7 +1619,7 @@
    "source": "Geuria (Hego Uribe)",
    "status": "ok",
    "fetched": 10,
-   "new": 1
+   "new": 0
   },
   {
    "source": "BINKE",
@@ -1671,7 +1631,7 @@
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 1
+   "new": 0
   },
   {
    "source": "EITB",
@@ -1683,13 +1643,13 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 3
+   "new": 0
   },
   {
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 2
+   "new": 0
   },
   {
    "source": "Konfekoop (cooperatives)",
