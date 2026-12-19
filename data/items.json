@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:22:06Z",
+ "updated": "2026-12-19T17:19:28Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -29,6 +29,54 @@
    "domain": "CUL",
    "territory": "Gipuzkoa",
    "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "df4de0a24133",
+   "date": "2026-12-19",
+   "kind": "news",
+   "title": "Hasi da mobilizazioa: «Ofizialtasuna Nafarroa osoan»",
+   "summary": "Esanahiz betetako ekitaldi baten bidez, euskararentzat beste estatus juridiko bat eskatzeko gizarte dinamika abiatu du Euskalgintzaren Kontseiluak; sinadura bilketa bat da ardatza, eta lehen izenpeak gaur egin dituzte, pertsona aski ezagunek, Tafallan.",
+   "source": "Berria",
+   "url": "https://www.berria.eus/euskal-herria/hasi-da-mobilizazioa-ofizialtasuna-nafarroa-osoan_2168325_102.html",
+   "domain": "CUL",
+   "territory": "Navarre",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "3c6db4d76cae",
+   "date": "2026-12-19",
+   "kind": "news",
+   "title": "Eguenera bitartean zabaldu ditu ateak Arrasaten Gabonetako Artisautza Azokak",
+   "summary": "Askotariko artisauen lanak izango dira datorren eguena bitartean protagonista Arrasateko Seber Altube plazako karpan; salbuespena hilaren 22a, Santamas eguna izango da. Gaur, zapatua, zabaldu ditu ateak Eskuartean artisau elkarteak antolatutako azokak eta herriko zein kanpoko artistek egindako bitxiak, ehungintzako lanak, larruarekin egindako produktuak... eta beste asko topatuko dituzte herritarr",
+   "source": "Goiena",
+   "url": "https://goiena.eus/arrasate/1797696026069-eguenera-bitartean-zabaldu-ditu-ateak-arrasaten-gabonetako-artisautza-azokak",
+   "domain": "TS",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "e3a22312413d",
+   "date": "2026-12-19",
+   "kind": "news",
+   "title": "Gabonetako azokak herrian erosteko hamaika aukera eskaini ditu",
+   "summary": "Merkatariek, artisauek, ekoizleek eta elkarteek denetariko produktuak jarri dituzte salgai gaur goizean. Bihar ere izango da azoka bisitatzeko aukera, 10:30etik 14:30era.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/aretxabaleta/1797685489718-gabonetako-azokak-herrian-erosteko-hamaika-aukera-eskaini-ditu",
+   "domain": "TS",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV4"
+   ],
    "deadline": null,
    "orgs": []
   },
@@ -1829,7 +1877,7 @@
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 12,
+   "fetched": 10,
    "new": 0
   },
   {
@@ -1841,7 +1889,7 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 18,
+   "fetched": 17,
    "new": 0
   },
   {
@@ -1853,7 +1901,7 @@
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 11,
+   "fetched": 10,
    "new": 0
   },
   {
@@ -1878,7 +1926,7 @@
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 0
+   "new": 1
   },
   {
    "source": "EITB",
@@ -1890,7 +1938,7 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 1
+   "new": 2
   },
   {
    "source": "Anboto",
