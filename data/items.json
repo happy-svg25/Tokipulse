@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:25:31Z",
+ "updated": "2026-12-19T11:22:06Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -15,6 +15,20 @@
    "services": [
     "SV5"
    ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "591b57232fc9",
+   "date": "2026-12-19",
+   "kind": "news",
+   "title": "Euskarazko umoreak bete du berriro Seminarixoa",
+   "summary": "Sei bakarrizketari igo ziren oholtzara egubakoitzean Algaraka Bakarrizketa Gauaren hirugarren aldian, eta barre artean igaro zuten arratsalde-gaua Bergarako Seminarixoa bete zuten ikusleek.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/bergara/1797677916962-euskarazko-umoreak-bete-du-berriro-seminarixoa",
+   "domain": "CUL",
+   "territory": "Gipuzkoa",
+   "services": [],
    "deadline": null,
    "orgs": []
   },
@@ -1803,13 +1817,13 @@
   {
    "source": "Open Data Euskadi · grants, last 90 days",
    "status": "ok",
-   "fetched": 117,
+   "fetched": 114,
    "new": 0
   },
   {
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
-   "fetched": 372,
+   "fetched": 377,
    "new": 0
   },
   {
@@ -1827,7 +1841,7 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 16,
+   "fetched": 18,
    "new": 0
   },
   {
@@ -1839,7 +1853,7 @@
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 9,
+   "fetched": 11,
    "new": 0
   },
   {
@@ -1852,7 +1866,7 @@
    "source": "Geuria (Hego Uribe)",
    "status": "ok",
    "fetched": 10,
-   "new": 1
+   "new": 0
   },
   {
    "source": "BINKE",
@@ -1876,7 +1890,7 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Anboto",
