@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T17:26:37Z",
+ "updated": "2026-12-19T05:25:31Z",
  "mode": "Collected automatically",
  "items": [
+  {
+   "id": "e8bcf4533fac",
+   "date": "2026-12-19",
+   "kind": "news",
+   "title": "Bideoa | Zer eduki behar du film batek arrakastatsua izateko?",
+   "summary": "Zer behar du film batek arrakastatsua izateko? Umorea Labur jaialdiaren azken egunetan mikrofonoa hartu eta herritarrei galdetu diegu Lonbo aretoko inguruetan. Umorea Labur jaialdiak 25 urte bete ditu. Horren inguruko informazio guztia hementxe topa dezakezu. Post hau Bideoa | Zer eduki behar du film batek arrakastatsua izateko? lehenegoz hemen argitaratu da: Geuria .",
+   "source": "Geuria (Hego Uribe)",
+   "url": "https://geuria.eus/herriak/arrigorriaga/bideoa-zer-eduki-behar-du-film-batek-arrakastatsua-izateko/",
+   "domain": "CUL",
+   "territory": "Bizkaia",
+   "services": [
+    "SV5"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
   {
    "id": "f632b58af65c",
    "date": "2026-12-18",
@@ -1708,27 +1724,6 @@
    ]
   },
   {
-   "id": "t1",
-   "date": "2026-11-18",
-   "kind": "tender",
-   "title": "Campaign to promote Basque retail",
-   "summary": "Open tender from Gobierno Vasco. Offers close 18/12/2026 at 08:30.",
-   "source": "Contratación Euskadi (Open Data)",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/realizacion-campana-puesta-valor-del-comercio-vasco/webkpe00-kpesimpc/es/",
-   "domain": "ECO",
-   "territory": "Euskadi",
-   "deadline": "2026-12-18",
-   "orgs": [
-    "gv"
-   ],
-   "services": [
-    "SV3",
-    "SV2"
-   ],
-   "why": "An advertising campaign for local retail: the closest match to your services and your commerce signals.",
-   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
-  },
-  {
    "id": "p1",
    "date": "2026-01-01",
    "kind": "contract",
@@ -1820,7 +1815,7 @@
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 11,
+   "fetched": 12,
    "new": 0
   },
   {
@@ -1832,13 +1827,13 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 17,
-   "new": 1
+   "fetched": 16,
+   "new": 0
   },
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 11,
+   "fetched": 10,
    "new": 0
   },
   {
@@ -1869,7 +1864,7 @@
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 2
+   "new": 0
   },
   {
    "source": "EITB",
@@ -1881,7 +1876,7 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 3
+   "new": 0
   },
   {
    "source": "Anboto",
