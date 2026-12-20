@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:19:28Z",
+ "updated": "2026-12-20T05:27:54Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -77,6 +77,36 @@
    "services": [
     "SV4"
    ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "baa25497a715",
+   "date": "2026-12-19",
+   "kind": "news",
+   "title": "Ohiko osagaiekin eta betiko arrakastarekin egin dute XXVIII. Napar Feria Bergaran",
+   "summary": "XXVIII. Napar feria egin dute gaur goizean Bergarako San Antonio auzoan. Eguraldi aldakorraren aurrean, jendetza bertaratu da, besteak beste, auzo ingurura Nafarroako Foru Erkidegoko bazter anitz askotatik etorri direnen postuetako produktuak erostera.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/bergara/1797688079676-elikagai-postuak-musika-patatak-hegaluzearekin-eta-askoz-gehiago-aurtengo-napar-ferian",
+   "domain": "DEV",
+   "territory": "Navarre",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "a102b6573411",
+   "date": "2026-12-19",
+   "kind": "news",
+   "title": "Ibai-Arteren zozketari esker, otar oparoa etxera",
+   "summary": "Abenduaren 1etik 15era bitartean Arrasateko Ibai-Arte elkarteko komertzioetan erosketak egin eta elkartearen urteroko zozketan 1.000 pertsona inguruk hartu dute parte aurten, eta irabazleak izan diren 60 lagunek beste horrenbeste otar, iaz baino hamar gehiago, jaso dituzte. Feli janari-dendak, Ereindajanek eta Sustraik emandako produktuekin osatu dituzte aurtengo otarrak eta oparoak eta pisutsuak ",
+   "source": "Goiena",
+   "url": "https://goiena.eus/arrasate/1797700826798-ibai-arteren-zozketari-esker-otar-oparoa-etxera",
+   "domain": "ECO",
+   "territory": "Gipuzkoa",
+   "services": [],
    "deadline": null,
    "orgs": []
   },
@@ -1858,20 +1888,23 @@
  "log": [
   {
    "source": "Irekia (Basque Government)",
-   "status": "ok",
-   "fetched": 15,
+   "status": "failed",
+   "detail": "<urlopen error timed out>",
+   "fetched": 0,
    "new": 0
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
-   "status": "ok",
-   "fetched": 114,
+   "status": "failed",
+   "detail": "<urlopen error timed out>",
+   "fetched": 0,
    "new": 0
   },
   {
    "source": "Open tenders · Basque public buyers",
-   "status": "ok",
-   "fetched": 377,
+   "status": "failed",
+   "detail": "<urlopen error timed out>",
+   "fetched": 0,
    "new": 0
   },
   {
@@ -1889,13 +1922,13 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 17,
+   "fetched": 18,
    "new": 0
   },
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 11,
    "new": 0
   },
   {
@@ -1912,8 +1945,9 @@
   },
   {
    "source": "Geuria (Hego Uribe)",
-   "status": "ok",
-   "fetched": 10,
+   "status": "failed",
+   "detail": "mismatched tag: line 93, column 2",
+   "fetched": 0,
    "new": 0
   },
   {
@@ -1926,7 +1960,7 @@
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 1
+   "new": 0
   },
   {
    "source": "EITB",
@@ -1954,8 +1988,9 @@
   },
   {
    "source": "REAS Euskadi (social economy)",
-   "status": "ok",
-   "fetched": 6,
+   "status": "failed",
+   "detail": "mismatched tag: line 93, column 2",
+   "fetched": 0,
    "new": 0
   }
  ],
