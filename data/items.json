@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-20T05:27:54Z",
+ "updated": "2026-12-20T11:20:48Z",
  "mode": "Collected automatically",
  "items": [
+  {
+   "id": "7fe6319b434c",
+   "date": "2026-12-20",
+   "kind": "news",
+   "title": "Herriko hamar taldek hartu dute Kartzela Zaharreko oholtza Di-bertsio gauean",
+   "summary": "Oztoporik Ez! kolektiboak antolatuta, Di-bertsio gaba egin zuten atzo gauean Bergarako Kartzela Zaharrean. Esperientzia izan ala ez, herriko taldeei agertoki bat emateko helburuarekin antolatu zuten ekimena, eta emaitzak antolatzaileen espektatibak gainditu zituen. Hamar taldek hartu zuten parte, eta Kartzela Zaharra jendez bete zen herriko taldeen kontzertuak entzuteko. Bideoan entzungai dago gau",
+   "source": "Goiena",
+   "url": "https://goiena.eus/bergara/1797761209691-hamar-taldek-hartu-dute-kartzela-zaharreko-oholtza-di-bertsio-gauean",
+   "domain": "PAR",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV5",
+    "SV6"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
   {
    "id": "e8bcf4533fac",
    "date": "2026-12-19",
@@ -1888,29 +1905,26 @@
  "log": [
   {
    "source": "Irekia (Basque Government)",
-   "status": "failed",
-   "detail": "<urlopen error timed out>",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 15,
    "new": 0
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
-   "status": "failed",
-   "detail": "<urlopen error timed out>",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 114,
    "new": 0
   },
   {
    "source": "Open tenders · Basque public buyers",
-   "status": "failed",
-   "detail": "<urlopen error timed out>",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 372,
    "new": 0
   },
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 11,
    "new": 0
   },
   {
@@ -1922,7 +1936,7 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 18,
+   "fetched": 19,
    "new": 0
   },
   {
@@ -1945,9 +1959,8 @@
   },
   {
    "source": "Geuria (Hego Uribe)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 10,
    "new": 0
   },
   {
@@ -1972,7 +1985,7 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 2
+   "new": 1
   },
   {
    "source": "Anboto",
@@ -1988,9 +2001,8 @@
   },
   {
    "source": "REAS Euskadi (social economy)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 6,
    "new": 0
   }
  ],
