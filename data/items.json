@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:20:48Z",
+ "updated": "2026-12-20T17:43:09Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -15,6 +15,22 @@
    "services": [
     "SV5",
     "SV6"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "63d6ec1fa62b",
+   "date": "2026-12-20",
+   "kind": "news",
+   "title": "Gabonetako jaialdiarekin itxi du urtea Camden Dance Studio akademiak",
+   "summary": "Bergarako Camden Dance Studio dantza akademiak Gabonetako jaialdia egin du gaur goizean. Seminarixoan izan da ekitaldia, eta urtea amaitzeko emanaldi berezia eskaini dute dantza akademiako ikasleek.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/bergara/1797780290310-camden-dance-studioren-gabonetako-jaialdiak",
+   "domain": "CUL",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV4"
    ],
    "deadline": null,
    "orgs": []
@@ -1924,7 +1940,7 @@
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 11,
+   "fetched": 10,
    "new": 0
   },
   {
@@ -1942,13 +1958,13 @@
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 11,
+   "fetched": 10,
    "new": 0
   },
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 11,
    "new": 0
   },
   {
@@ -1959,8 +1975,9 @@
   },
   {
    "source": "Geuria (Hego Uribe)",
-   "status": "ok",
-   "fetched": 10,
+   "status": "failed",
+   "detail": "mismatched tag: line 93, column 2",
+   "fetched": 0,
    "new": 0
   },
   {
@@ -2001,8 +2018,9 @@
   },
   {
    "source": "REAS Euskadi (social economy)",
-   "status": "ok",
-   "fetched": 6,
+   "status": "failed",
+   "detail": "mismatched tag: line 93, column 2",
+   "fetched": 0,
    "new": 0
   }
  ],
