@@ -1,7 +1,99 @@
 {
- "updated": "2026-12-21T11:37:20Z",
+ "updated": "2026-12-21T17:30:07Z",
  "mode": "Collected automatically",
  "items": [
+  {
+   "id": "f2540ec2189c",
+   "date": "2026-12-21",
+   "kind": "news",
+   "title": "Bideoa | Asuntze talde ekologista: “Lekuko natura-balioak babesteko jarri ditugu alegazioak azpiestazio elektrikoaren proiektuan”",
+   "summary": "Jon Artetxe eta Xabier Solorzano Asuntze Talde Ekologistako kideekin elkartu gara Red Electrica enpresak Arrigorriagan sortu nahi duen 400 kVko azpiestazio elektrikoaren inguruan berba egiteko Post hau Bideoa | Asuntze talde ekologista: “Lekuko natura-balioak babesteko jarri ditugu alegazioak azpiestazio elektrikoaren proiektuan” lehenegoz hemen argitaratu da: Geuria .",
+   "source": "Geuria (Hego Uribe)",
+   "url": "https://geuria.eus/herriak/arrigorriaga/arrigorriaga-asuntze-talde-ekologista-azpiestazio-elektrikoaren-proiektua-bideoa-abendua-2026/",
+   "domain": "ECO",
+   "territory": "Bizkaia",
+   "services": [
+    "SV5"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "c2f81537473c",
+   "date": "2026-12-21",
+   "kind": "news",
+   "title": "Traskilon maskoten ile-apaindegiarena da Gabonetako erakusleiho onena",
+   "summary": "Iturriotz kaleko Traskilonek irabazi du 2026ko Gabonetako erakusleiho lehiaketa (1.000 euro); kale bereko Toñi ile-apaindegiak irabazi du bigarren saria (700 euro), Maala kaleko Altuna Lurrindegiak hirugarren saria (600 euro) eta Ignacio Zuloaga kaleko Buart lorandendak laugarrena (500 euro). Guztira 23 saltokik hartu dute parte eta herritarren 1.720 boto jaso dira.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/arrasate/1797863872172-traskilon-maskoten-ile-apaindegiarena-da-gabonetako-erakusleiho-onena",
+   "domain": "ECO",
+   "territory": "Gipuzkoa",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "bc77692e6a64",
+   "date": "2026-12-21",
+   "kind": "news",
+   "title": "Haizeagatik iragarritako alarma horiak eraginda, aldaketa esanguratsuak abenduaren 22ko egitarauan",
+   "summary": "Santamas eguneko egitarauan aldaketak izango dira haizeagatik iragarritako abisu horia dela eta. BBaserritarren azoka, esaterako, Kulturateko klaustroan egingo da. \"Eguraldiaren bilakaeraren arabera, baliteke biharko egitarauan aldaketa gehiago egin behar izatea\", adierazi dute Udaletik, ohar bidez.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/arrasate/1797868834534-haizeagatik-iragarritako-alarma-horiak-eraginda-aldaketa-esanguratsuak-abenduaren-22ko-egitarauan",
+   "domain": "CUL",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "e140f3deee77",
+   "date": "2026-12-21",
+   "kind": "news",
+   "title": "Gabonetako kantu-erronda berreskuratuko dute aurten Arantzazun",
+   "summary": "Bitoriano Gandiagak eta Pello Zabalak 70eko hamarkadaren amaieran hasi zuten Gabonetako kantu-erronda berreskuratuko dute aurten Arantzazun urte batzuetako etenaren ostean. Hilaren 24an izango da, 15:00ean. Herritar denak daude parte hartzera gonbidatuta.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/oinati/1797864900676-gabonetako-kantu-erronda-berreskuratuko-dute-aurten-arantzazun",
+   "domain": "PAR",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV6"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "a908ed0834fe",
+   "date": "2026-12-21",
+   "kind": "news",
+   "title": "Martxan da Gabonetako erakusleiho lehiaketa, zazpi partaiderekin",
+   "summary": "Bigarrenez antolatu dute herriko dendariek eta Udalak Gabonetako erakusleiho lehiaketa, eta aurtengoan Amaia Garitano farmazia, Itzar liburu-denda, Cot ileapaindegia, Amaia janari-denda, Gabilondo Arregi harategia, Martin okindegia eta Harizki altzariak dendek eman dute izena.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/antzuola/1797857343765-martxan-da-gabonetako-erakusleiho-lehiaketa-zazpi-partaiderekin",
+   "domain": "ECO",
+   "territory": "Gipuzkoa",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "fabe05401155",
+   "date": "2026-12-21",
+   "kind": "news",
+   "title": "Durangaldeko lehen sektoreko kideek erakundeen praktikak egokitzeko proposamenak egingo dituzte",
+   "summary": "Datozen urteetan eskualdean nekazaritza ustiategi \"asko\" desagertu daitezkeela-eta, joan zen barikuan eszenatoki horri aurrea hartzeko jardunaldia egin zuten Elkartegian.",
+   "source": "Anboto",
+   "url": "https://anboto.org/durango/1797866015253-durangaldeko-lehen-sektoreko-kideek-erakundeen-praktikak-egokitzeko-proposamenak-egingo-dituzte",
+   "domain": "TS",
+   "territory": "Bizkaia",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
   {
    "id": "7fe6319b434c",
    "date": "2026-12-20",
@@ -1639,6 +1731,22 @@
    "orgs": []
   },
   {
+   "id": "3be4975cd955",
+   "date": "2026-12-09",
+   "kind": "news",
+   "title": "Sopela impulsa su tejido empresarial y comercial con el programa 'Uhin' y la campaña navideña - Radio Popular de Bilbao",
+   "summary": "Sopela impulsa su tejido empresarial y comercial con el programa 'Uhin' y la campaña navideña Radio Popular de Bilbao",
+   "source": "Local commerce campaigns",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX21NcE5YUEloV2JrV2tMRXVXR1BjX3VSQjB1SzN3U0UxbEppLWpXZk1uMERWbDA3dG5UX2xTamloNElpakpTZDh3TkJUZi1RYWZGcW53TzgxbGtIalh1Z2NzMEZsYjQxV0JVUjBYR19lSmVyUG8yWlY0WENQRHdEbTNjdEN5OVpROEN5NmloUGF3TTZzSmhRczBPVzMzWDU3Z1NpQmlfVzJrS3FSS2ZmU203Z0tVM290Rk9rZDktX0Y?oc=5",
+   "domain": "ECO",
+   "territory": "Bizkaia",
+   "services": [
+    "SV3"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
    "id": "0bc12a373095",
    "date": "2026-12-08",
    "kind": "news",
@@ -1999,7 +2107,7 @@
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
    "fetched": 374,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Municipal council meetings (news search)",
@@ -2016,25 +2124,24 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 16,
-   "new": 0
+   "fetched": 17,
+   "new": 1
   },
   {
    "source": "Citizen participation",
-   "status": "ok",
-   "fetched": 9,
-   "new": 0
-  },
-  {
-   "source": "Third sector",
    "status": "ok",
    "fetched": 10,
    "new": 0
   },
   {
+   "source": "Third sector",
+   "status": "ok",
+   "fetched": 9,
+   "new": 0
+  },
+  {
    "source": "Basque language campaigns",
-   "status": "failed",
-   "detail": "HTTP Error 429: Too Many Requests",
+   "status": "ok",
    "fetched": 0,
    "new": 0
   },
@@ -2042,7 +2149,7 @@
    "source": "Geuria (Hego Uribe)",
    "status": "ok",
    "fetched": 10,
-   "new": 0
+   "new": 1
   },
   {
    "source": "BINKE",
@@ -2066,13 +2173,13 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 0
+   "new": 4
   },
   {
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Konfekoop (cooperatives)",
