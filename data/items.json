@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:50:57Z",
+ "updated": "2026-12-21T11:37:20Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -50,6 +50,24 @@
    ],
    "deadline": null,
    "orgs": []
+  },
+  {
+   "id": "135f1c3f537b",
+   "date": "2026-12-20",
+   "kind": "tender",
+   "title": "Servicios técnicos para la producción de eventos",
+   "summary": "Open tender from Grupo Euskal Irrati Telebista. Offers close 22/01/2027 13:00.",
+   "source": "Open tenders · Basque public buyers",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicios-tecnicos-produccion-eventos/webkpe00-kpesimpc/es/",
+   "domain": "DEV",
+   "territory": "Euskadi",
+   "services": [
+    "SV4"
+   ],
+   "deadline": "2027-01-22",
+   "orgs": [
+    "eitb"
+   ]
   },
   {
    "id": "e8bcf4533fac",
@@ -1974,37 +1992,37 @@
   {
    "source": "Open Data Euskadi · grants, last 90 days",
    "status": "ok",
-   "fetched": 114,
+   "fetched": 115,
    "new": 0
   },
   {
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
-   "fetched": 372,
-   "new": 0
+   "fetched": 374,
+   "new": 1
   },
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 8,
+   "fetched": 9,
    "new": 0
   },
   {
    "source": "Basque Government notices (news search)",
    "status": "ok",
    "fetched": 100,
-   "new": 2
+   "new": 0
   },
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 17,
+   "fetched": 16,
    "new": 0
   },
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "new": 0
   },
   {
@@ -2015,7 +2033,8 @@
   },
   {
    "source": "Basque language campaigns",
-   "status": "ok",
+   "status": "failed",
+   "detail": "HTTP Error 429: Too Many Requests",
    "fetched": 0,
    "new": 0
   },
@@ -2047,7 +2066,7 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Anboto",
