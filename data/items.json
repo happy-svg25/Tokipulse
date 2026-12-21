@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:43:09Z",
+ "updated": "2026-12-21T05:50:57Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -31,6 +31,22 @@
    "territory": "Gipuzkoa",
    "services": [
     "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "1c3674cfd482",
+   "date": "2026-12-20",
+   "kind": "news",
+   "title": "Aloña Mendik eta euskarak irabazi dute Azkoagaingo derbian",
+   "summary": "Etxekoek 4-1 lortu dute Mondra garaitzea, partiduari buelta emanda. Gipuzkoako Futbol Federazioak sustatutako Partidak Euskaraz ekimenarekin bat egin dute norgehiagokan, eta protagonisten arteko komunikazio guztiak izan dira euskaraz, hemendik aurrerako futbol partiduak ere horrela izan daitezen.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/debagoiena/1797794911558-alona-mendik-eta-euskarak-irabazi-dute-azkoagaingo-derbia",
+   "domain": "CUL",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV2"
    ],
    "deadline": null,
    "orgs": []
@@ -140,6 +156,22 @@
    "domain": "ECO",
    "territory": "Gipuzkoa",
    "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "f9cfbae5acfe",
+   "date": "2026-12-19",
+   "kind": "news",
+   "title": "Sesiones coaching formativas comunicación para emprendedores Zitek - Euskadi.eus",
+   "summary": "Sesiones coaching formativas comunicación para emprendedores Zitek Euskadi.eus",
+   "source": "Basque Government notices (news search)",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaEthY0ZEbFo5VkxBZ2RjbzV6MTJxTjVjMWwxZWRsOXJoZi1iOEJVRGVYc3FqQmRKcHRLNkI3UjM2OFRZc2RlV0ZfTXF4Vy10dFBrTWdVQU1Kd1FGak5vZ0h1X3Y2YXJIamdkRi12LXRHOFFiZU4xOEVVMW40VFNWcTU1UU5kcUFickh3VEFZb1c2YkpJMnVmQzZfdUlNbHBvdTAtX21nV0laWmltTHA1dmFicFgwbVladnR4YndnLXViQQ?oc=5",
+   "domain": "ECO",
+   "territory": "Euskadi",
+   "services": [
+    "SV2"
+   ],
    "deadline": null,
    "orgs": []
   },
@@ -360,6 +392,20 @@
     "SV3",
     "SV4"
    ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "0ce8827b05f0",
+   "date": "2026-12-18",
+   "kind": "news",
+   "title": "servicios publicitarios, de diseño e impresión para los programas de la Subdirección de Euskara - Euskadi.eus",
+   "summary": "servicios publicitarios, de diseño e impresión para los programas de la Subdirección de Euskara Euskadi.eus",
+   "source": "Basque Government notices (news search)",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYmp5X3ZzQ3NibDZiM0RXeXlmb1RmcTRGcnVEVXpzeHBQZmNiMDlJTFBKaktBVmtYN0dHeDRsclIwT2NVZWM3M1c5bk9RMkVmMVJsdlNlQlB1SG9FNWFObEZpLVpkaTBLNmVJQ0c4THVRYjJZNHhUQTJwUVI5MktPVDNxejlXUW03UUZZMWpaUjFWSlBCRlpwcnZjWXJFcjBVVXgwaU04UG9kQTJIUURiNnFmTEk5d192Ukp3amFWYlc4V0xwMVFMSnotcUdIT0FlR1E?oc=5",
+   "domain": "CUL",
+   "territory": "Euskadi",
+   "services": [],
    "deadline": null,
    "orgs": []
   },
@@ -1940,19 +1986,19 @@
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 8,
    "new": 0
   },
   {
    "source": "Basque Government notices (news search)",
    "status": "ok",
    "fetched": 100,
-   "new": 0
+   "new": 2
   },
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 19,
+   "fetched": 17,
    "new": 0
   },
   {
@@ -1964,7 +2010,7 @@
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 11,
+   "fetched": 10,
    "new": 0
   },
   {
@@ -1975,9 +2021,8 @@
   },
   {
    "source": "Geuria (Hego Uribe)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 10,
    "new": 0
   },
   {
@@ -2018,9 +2063,8 @@
   },
   {
    "source": "REAS Euskadi (social economy)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 6,
    "new": 0
   }
  ],
