@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:30:07Z",
+ "updated": "2026-12-22T05:39:23Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -1818,27 +1818,6 @@
    ]
   },
   {
-   "id": "t5",
-   "date": "2026-12-03",
-   "kind": "tender",
-   "title": "Erandio: social media for the youth area",
-   "summary": "Open tender from Ayuntamiento de Erandio. Offers close 21/12/2026 at 14:00.",
-   "source": "Contratación Euskadi (Open Data)",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-integral-soporte-gestion-dinamizacion-y-nutricion-redes-sociales-del-area-juventud-del-ayuntamiento-erandio-09cont-2026-000014/webkpe00-kpesimpc/es/",
-   "domain": "PAR",
-   "territory": "Bizkaia",
-   "deadline": "2026-12-21",
-   "orgs": [
-    "erandio"
-   ],
-   "services": [
-    "SV5",
-    "SV2"
-   ],
-   "why": "A social media contract at a Bizkaia council.",
-   "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
-  },
-  {
    "id": "s7",
    "date": "2026-12-02",
    "kind": "news",
@@ -2112,7 +2091,7 @@
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 9,
+   "fetched": 8,
    "new": 0
   },
   {
@@ -2124,19 +2103,19 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 17,
-   "new": 1
+   "fetched": 18,
+   "new": 0
   },
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "new": 0
   },
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 9,
+   "fetched": 8,
    "new": 0
   },
   {
@@ -2149,7 +2128,7 @@
    "source": "Geuria (Hego Uribe)",
    "status": "ok",
    "fetched": 10,
-   "new": 1
+   "new": 0
   },
   {
    "source": "BINKE",
@@ -2173,13 +2152,13 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 4
+   "new": 0
   },
   {
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Konfekoop (cooperatives)",
