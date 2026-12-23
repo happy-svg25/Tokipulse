@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:33:31Z",
+ "updated": "2026-12-23T05:40:38Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -2369,7 +2369,7 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
@@ -2381,7 +2381,7 @@
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
    "fetched": 379,
-   "new": 2
+   "new": 0
   },
   {
    "source": "Municipal council meetings (news search)",
@@ -2398,8 +2398,8 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 18,
-   "new": 1
+   "fetched": 19,
+   "new": 0
   },
   {
    "source": "Citizen participation",
@@ -2421,9 +2421,10 @@
   },
   {
    "source": "Geuria (Hego Uribe)",
-   "status": "ok",
-   "fetched": 10,
-   "new": 2
+   "status": "failed",
+   "detail": "mismatched tag: line 93, column 2",
+   "fetched": 0,
+   "new": 0
   },
   {
    "source": "BINKE",
@@ -2435,7 +2436,7 @@
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 1
+   "new": 0
   },
   {
    "source": "EITB",
@@ -2447,13 +2448,13 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 4
+   "new": 0
   },
   {
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Konfekoop (cooperatives)",
@@ -2463,8 +2464,9 @@
   },
   {
    "source": "REAS Euskadi (social economy)",
-   "status": "ok",
-   "fetched": 6,
+   "status": "failed",
+   "detail": "mismatched tag: line 93, column 2",
+   "fetched": 0,
    "new": 0
   }
  ],
