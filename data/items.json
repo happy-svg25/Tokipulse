@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-23T05:40:38Z",
+ "updated": "2026-12-23T11:32:13Z",
  "mode": "Collected automatically",
  "items": [
+  {
+   "id": "df75a3f5e086",
+   "date": "2026-12-23",
+   "kind": "news",
+   "title": "Niaz ile-apaindegia eta Mimatu arropa denda erakusleiho lehiaketaren irabazleak",
+   "summary": "Erakusleiho lehiaketaren sari nagusia Niaz ile-apaindegiari eman dio epaimahaiak; 300 euroko bonua eskuratu du horrek eta irabazlea dela ziurtatzen duen plaka. Herritarrek, ostera, Mimatu arropa-denda saritu gura izan dute euren botoekin.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/aretxabaleta/1798005977056-niaz-ile-apaindegia-eta-mimatu-arropa-denda-erakusleiho-lehiaketaren-irabazleak",
+   "domain": "ECO",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV3"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "2d637182ae05",
+   "date": "2026-12-23",
+   "kind": "news",
+   "title": "Andereak elkarteak aurten indarkeria matxistaren ondorioz eraildako emakumeak gogoratuko ditu",
+   "summary": "Abenduaren 30ean aurten eraildako emakumeen izenak irakurri eta kandelak piztuko dituzte, \"ahanzturak berriro hil ez ditzan\". Ekitaldia Andra Marin izango da, 19:00etan.",
+   "source": "Anboto",
+   "url": "https://anboto.org/durango/1798020386169-andereak-elkarteak-aurten-indarkeria-matxistaren-ondorioz-eraildako-emakumeak-gogoratuko-ditu",
+   "domain": "TS",
+   "territory": "Bizkaia",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
   {
    "id": "0476fd9ca435",
    "date": "2026-12-22",
@@ -2374,13 +2406,13 @@
   {
    "source": "Open Data Euskadi · grants, last 90 days",
    "status": "ok",
-   "fetched": 116,
+   "fetched": 117,
    "new": 0
   },
   {
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
-   "fetched": 379,
+   "fetched": 392,
    "new": 0
   },
   {
@@ -2398,19 +2430,20 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 19,
+   "fetched": 15,
    "new": 0
   },
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "new": 0
   },
   {
    "source": "Third sector",
-   "status": "ok",
-   "fetched": 9,
+   "status": "failed",
+   "detail": "HTTP Error 429: Too Many Requests",
+   "fetched": 0,
    "new": 0
   },
   {
@@ -2428,8 +2461,9 @@
   },
   {
    "source": "BINKE",
-   "status": "ok",
-   "fetched": 12,
+   "status": "failed",
+   "detail": "<urlopen error [Errno 111] Connection refused>",
+   "fetched": 0,
    "new": 0
   },
   {
@@ -2448,13 +2482,13 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Konfekoop (cooperatives)",
