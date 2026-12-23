@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:32:13Z",
+ "updated": "2026-12-23T17:36:15Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -28,6 +28,72 @@
    "url": "https://anboto.org/durango/1798020386169-andereak-elkarteak-aurten-indarkeria-matxistaren-ondorioz-eraildako-emakumeak-gogoratuko-ditu",
    "domain": "TS",
    "territory": "Bizkaia",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "d65fdc4e8880",
+   "date": "2026-12-23",
+   "kind": "news",
+   "title": "Basque Team celebra ‘Elkarrekin BAT’ para hacer balance de 2026, uno de los años más exitosos de su historia",
+   "summary": "El acto ha servido también para homenajear a los y las atletas que han dicho adiós al alto nivel durante el último año y poner en valor los servicios de la Fundación El evento ha contado con la presencia de la vicelehendakari, consejera de Cultura y Política Lingüística del Gobierno Vasco y presidenta del Patronato de Basque Team Ibone Bengoetxea, la presidenta del Parlamento Vasco Bakartxo Tejeri",
+   "source": "Irekia (Basque Government)",
+   "url": "https://www.irekia.euskadi.eus/es/news/115248-basque-team-celebra-elkarrekin-bat-para-hacer-balance-2026-uno-los-anos-mas-exitosos-historia",
+   "domain": "CUL",
+   "territory": "Euskadi",
+   "services": [
+    "SV4"
+   ],
+   "deadline": null,
+   "orgs": [
+    "gv"
+   ]
+  },
+  {
+   "id": "cbfe3f2637bd",
+   "date": "2026-12-23",
+   "kind": "news",
+   "title": "Bideoa | Mari Domingik eta Olentzerok mezua bidali diete basauriarrei!",
+   "summary": "Mari Domingik eta Olentzerok jaso dituzte dagoeneko basauriarren gutunak. Oraindik mendian daude opari guztiak kudeatzen, baina tarte bat topatu dute Basauriko herritarrei mezua bidaltzeko, eta GEURIAren bidez zabaldu nahi izan dute! Abenduaren 24an, 17:30ean kalejira egingo dute ohi bezala Basauriko kaleetatik, Sustraiak Kultur Elkartearen laguntzarekin. Baina aurten ibilbidean aldaketa bat egin ",
+   "source": "Geuria (Hego Uribe)",
+   "url": "https://geuria.eus/herriak/basauri/basauri-mari-domingi-olentzero-2026-mezua-bideoa/",
+   "domain": "TS",
+   "territory": "Bizkaia",
+   "services": [
+    "SV5"
+   ],
+   "deadline": null,
+   "orgs": [
+    "basauri"
+   ]
+  },
+  {
+   "id": "806a0eee2ca6",
+   "date": "2026-12-23",
+   "kind": "news",
+   "title": "Hemeretzi euskal diputatu ariko dira PPren eta Voxen gehiengoari aurre egiten",
+   "summary": "Maribel Vaquerok argitu du talde barruan EAJk %60ko ordezkaritza izango duela eta Coalicion Canariak %40koa, eta halaxe banatuko dituztela denborak. PSE-EEko, EH Bilduko eta EAJko diputatuek euskara erabili dute zin egiterakoan.",
+   "source": "Berria",
+   "url": "https://www.berria.eus/euskal-herria/pp-voxen-gehiengoari-aurre-egiten-19-euskal-diputatu-izango-dira_2168474_102.html",
+   "domain": "CUL",
+   "territory": "Euskadi",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "18360bc73925",
+   "date": "2026-12-23",
+   "kind": "news",
+   "title": "Bertso-jaialdia, antzezlanak eta musika emanaldiak, hurrengo egunetan",
+   "summary": "Ohikoa denez hainbat kultur ekitaldi izango dira Gabon egunetan: bertsoak, antzezlanak eta musika. Arkupeko ekitaldietarako sarrerak salgai daude Aretxabaletaklik webgunean.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/aretxabaleta/1798019604371-bertso-jaialdia-antzezlanak-eta-musika-emanaldiak-hurrengo-egunetan",
+   "domain": "CUL",
+   "territory": "Gipuzkoa",
    "services": [
     "SV4"
    ],
@@ -2401,7 +2467,7 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
@@ -2418,7 +2484,7 @@
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 11,
+   "fetched": 16,
    "new": 0
   },
   {
@@ -2441,9 +2507,8 @@
   },
   {
    "source": "Third sector",
-   "status": "failed",
-   "detail": "HTTP Error 429: Too Many Requests",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 8,
    "new": 0
   },
   {
@@ -2454,23 +2519,21 @@
   },
   {
    "source": "Geuria (Hego Uribe)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
-   "new": 0
+   "status": "ok",
+   "fetched": 10,
+   "new": 1
   },
   {
    "source": "BINKE",
-   "status": "failed",
-   "detail": "<urlopen error [Errno 111] Connection refused>",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 12,
    "new": 0
   },
   {
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 0
+   "new": 1
   },
   {
    "source": "EITB",
@@ -2488,7 +2551,7 @@
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Konfekoop (cooperatives)",
@@ -2498,9 +2561,8 @@
   },
   {
    "source": "REAS Euskadi (social economy)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 6,
    "new": 0
   }
  ],
