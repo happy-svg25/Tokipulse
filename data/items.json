@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-24T05:40:59Z",
+ "updated": "2026-12-24T11:36:34Z",
  "mode": "Collected automatically",
  "items": [
+  {
+   "id": "c9bf7a83c37a",
+   "date": "2026-12-24",
+   "kind": "news",
+   "title": "San Esteban krosa zapatuan egingo dute, adin guztietako parte hartzearekin",
+   "summary": "San Esteban krosa egingo dute Antzuolan zapatu honetan, abenduak 26. Lasterketa 18:00etan hasiko da eta bost kilometro izango ditu.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/antzuola/1797519130230-san-esteban-krosa-domekan-egingo-dute-adin-guztietako-parte-hartzearekin",
+   "domain": "PAR",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV6"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
   {
    "id": "df75a3f5e086",
    "date": "2026-12-23",
@@ -2454,19 +2470,20 @@
   {
    "source": "Open Data Euskadi · grants, last 90 days",
    "status": "ok",
-   "fetched": 117,
+   "fetched": 118,
    "new": 0
   },
   {
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
-   "fetched": 392,
+   "fetched": 413,
    "new": 0
   },
   {
    "source": "Municipal council meetings (news search)",
-   "status": "ok",
-   "fetched": 15,
+   "status": "failed",
+   "detail": "HTTP Error 429: Too Many Requests",
+   "fetched": 0,
    "new": 0
   },
   {
@@ -2478,7 +2495,7 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 15,
+   "fetched": 11,
    "new": 0
   },
   {
@@ -2490,7 +2507,7 @@
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 8,
+   "fetched": 9,
    "new": 0
   },
   {
@@ -2501,8 +2518,9 @@
   },
   {
    "source": "Geuria (Hego Uribe)",
-   "status": "ok",
-   "fetched": 10,
+   "status": "failed",
+   "detail": "mismatched tag: line 93, column 2",
+   "fetched": 0,
    "new": 0
   },
   {
@@ -2527,13 +2545,13 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Konfekoop (cooperatives)",
@@ -2543,8 +2561,9 @@
   },
   {
    "source": "REAS Euskadi (social economy)",
-   "status": "ok",
-   "fetched": 6,
+   "status": "failed",
+   "detail": "mismatched tag: line 93, column 2",
+   "fetched": 0,
    "new": 0
   }
  ],
