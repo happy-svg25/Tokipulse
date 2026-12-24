@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:36:34Z",
+ "updated": "2026-12-24T17:30:35Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -2481,9 +2481,8 @@
   },
   {
    "source": "Municipal council meetings (news search)",
-   "status": "failed",
-   "detail": "HTTP Error 429: Too Many Requests",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 15,
    "new": 0
   },
   {
@@ -2495,13 +2494,13 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 11,
+   "fetched": 10,
    "new": 0
   },
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 9,
+   "fetched": 8,
    "new": 0
   },
   {
@@ -2518,9 +2517,8 @@
   },
   {
    "source": "Geuria (Hego Uribe)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 10,
    "new": 0
   },
   {
@@ -2545,7 +2543,7 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Anboto",
@@ -2561,9 +2559,8 @@
   },
   {
    "source": "REAS Euskadi (social economy)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 6,
    "new": 0
   }
  ],
