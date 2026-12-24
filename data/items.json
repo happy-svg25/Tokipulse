@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:36:15Z",
+ "updated": "2026-12-24T05:40:59Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -96,6 +96,22 @@
    "territory": "Gipuzkoa",
    "services": [
     "SV4"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "c70886bdbdcd",
+   "date": "2026-12-23",
+   "kind": "news",
+   "title": "Garaiko Herriko Taldeak ur-hornidura zuzentzeko plana egitea proposatu du",
+   "summary": "2027ko aurrekontuetan ur-hornidura zuzentzeko plana egitea eta zeregin horretarako diru-atal bat definitzea proposatu dute, baita jarduera soziokulturaletarako diru-atal bat gordetzea ere. Halaber, txintxaunen parkea parte hartze prozesu batekin izendatzea eskatu dute, eta halakorik ez bada egiten, eremua 'Pilar Zubiaurre' modura izendatzea.",
+   "source": "Anboto",
+   "url": "https://anboto.org/garai/1798027833303-garaiko-herriko-taldeak-ur-hornidura-zuzentzeko-plana-egitea-proposatu-du",
+   "domain": "PAR",
+   "territory": "Bizkaia",
+   "services": [
+    "SV6"
    ],
    "deadline": null,
    "orgs": []
@@ -2158,22 +2174,6 @@
    ]
   },
   {
-   "id": "106be192e9e3",
-   "date": "2026-12-07",
-   "kind": "tender",
-   "title": "Servicio municipal para el envejecimiento, acompañamiento y participación social de las personas senior de Bilbao (BIZIALDI)",
-   "summary": "Open tender from Ayuntamiento de Bilbao. Offers close 23/12/2026 13:00.",
-   "source": "Open tenders · Basque public buyers",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-municipal-envejecimiento-acompanamiento-y-participacion-social-personas-senior-bilbao-bizialdi/webkpe00-kpesimpc/es/",
-   "domain": "DEV",
-   "territory": "Bizkaia",
-   "services": [
-    "SV2"
-   ],
-   "deadline": "2026-12-23",
-   "orgs": []
-  },
-  {
    "id": "t7",
    "date": "2026-12-06",
    "kind": "tender",
@@ -2357,24 +2357,6 @@
    "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
   },
   {
-   "id": "b439ea4ae80c",
-   "date": "2026-11-20",
-   "kind": "tender",
-   "title": "Servicios de logística operativa en eventos",
-   "summary": "Open tender from Grupo Euskal Irrati Telebista. Offers close 23/12/2026 13:00.",
-   "source": "Open tenders · Basque public buyers",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicios-logistica-operativa-eventos/expjaso765248/webkpe00-kpesimpc/es/",
-   "domain": "DEV",
-   "territory": "Euskadi",
-   "services": [
-    "SV4"
-   ],
-   "deadline": "2026-12-23",
-   "orgs": [
-    "eitb"
-   ]
-  },
-  {
    "id": "33e3f2e0898b",
    "date": "2026-11-19",
    "kind": "tender",
@@ -2467,7 +2449,7 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
@@ -2484,7 +2466,7 @@
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 16,
+   "fetched": 15,
    "new": 0
   },
   {
@@ -2521,7 +2503,7 @@
    "source": "Geuria (Hego Uribe)",
    "status": "ok",
    "fetched": 10,
-   "new": 1
+   "new": 0
   },
   {
    "source": "BINKE",
@@ -2533,7 +2515,7 @@
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 1
+   "new": 0
   },
   {
    "source": "EITB",
@@ -2545,13 +2527,13 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Anboto",
    "status": "ok",
    "fetched": 20,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Konfekoop (cooperatives)",
