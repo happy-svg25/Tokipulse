@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:43:05Z",
+ "updated": "2026-12-25T17:28:51Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -17,6 +17,24 @@
    ],
    "deadline": null,
    "orgs": []
+  },
+  {
+   "id": "ff5ebf659e23",
+   "date": "2026-12-24",
+   "kind": "tender",
+   "title": "Asistencia técnica especializada para la dinamización del foro de la infancia y la adolescencia y el desarrollo de procesos participativos con niños, niñas y adolescentes en la Comunidad Autónoma de Euskadi",
+   "summary": "Open tender from Gobierno Vasco. Offers close 22/01/2027 12:00.",
+   "source": "Open tenders · Basque public buyers",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/asistencia-tecnica-especializada-dinamizacion-del-foro-infancia-y-adolescencia-y-desarrollo-procesos-participativos-ninos-ninas-y-adolescentes-comunidad-autonoma-euskadi/webkpe00-kpesimpc/es/",
+   "domain": "PAR",
+   "territory": "Euskadi",
+   "services": [
+    "SV6"
+   ],
+   "deadline": "2027-01-22",
+   "orgs": [
+    "gv"
+   ]
   },
   {
    "id": "df75a3f5e086",
@@ -2458,8 +2476,8 @@
   {
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
-   "fetched": 413,
-   "new": 0
+   "fetched": 415,
+   "new": 1
   },
   {
    "source": "Municipal council meetings (news search)",
@@ -2476,7 +2494,7 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "new": 0
   },
   {
@@ -2488,7 +2506,7 @@
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 9,
+   "fetched": 10,
    "new": 0
   },
   {
