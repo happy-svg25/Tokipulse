@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:30:35Z",
+ "updated": "2026-12-25T05:43:05Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -2373,24 +2373,6 @@
    "action": "Read the tender documents, check the solvency requirements and decide bid or no bid before the deadline."
   },
   {
-   "id": "33e3f2e0898b",
-   "date": "2026-11-19",
-   "kind": "tender",
-   "title": "Comercialización y planificación de espacios publicitarios, contenidos, eventos y merchandising.",
-   "summary": "Open tender from Grupo Euskal Irrati Telebista. Offers close 24/12/2026 13:00.",
-   "source": "Open tenders · Basque public buyers",
-   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/comercializacion-y-planificacion-espacios-publicitarios-contenidos-eventos-y-merchandising/webkpe00-kpesimpc/es/",
-   "domain": "DEV",
-   "territory": "Euskadi",
-   "services": [
-    "SV4"
-   ],
-   "deadline": "2026-12-24",
-   "orgs": [
-    "eitb"
-   ]
-  },
-  {
    "id": "p1",
    "date": "2026-01-01",
    "kind": "contract",
@@ -2482,7 +2464,7 @@
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 15,
+   "fetched": 12,
    "new": 0
   },
   {
@@ -2500,7 +2482,7 @@
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 8,
+   "fetched": 9,
    "new": 0
   },
   {
