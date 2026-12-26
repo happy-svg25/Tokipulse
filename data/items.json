@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:25:20Z",
+ "updated": "2026-12-26T20:37:35Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -31,6 +31,34 @@
    "services": [
     "SV5"
    ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "a0487ff19e8f",
+   "date": "2026-12-26",
+   "kind": "news",
+   "title": "26_0891 Dos detenidos en Vitoria-Gasteiz tras robar la caja registradora de un comercio - Ertzaintza",
+   "summary": "26_0891 Dos detenidos en Vitoria-Gasteiz tras robar la caja registradora de un comercio Ertzaintza",
+   "source": "Basque Government notices (news search)",
+   "url": "https://news.google.com/rss/articles/CBMioglBVV95cUxPRHREcm91ZzlPV0tZT1ppcThvVXUydlhBdUx0SGVMMWlBSXE1ZUczcnlvb01VczU3Yi1pYWpXSnBwT0I3M3RrZ1k3cUpNZmFRdXFUQlRWZU51aEhXYU96UTZacnBfNnE3WS04Q2dPbEFyY2tfQW1QRjlmR2pGVlFXQWkxbzY1YmZfLVFVcEZ4MUFSZUhvbnQ5NWRjc3ZmMmNjREZFcVBhbHJBRWF6ejd1VC1VcFRWcnVBT2ZLall0ektqbkY0Tm1Uc0xVYXJ5T1pFS1B5Z0RjdDhxZU11TjJOU2hyMTVSVEZYblRxcGNNZ2NnaWZtcUR1U1dtTmJLV0g0MGNQUzdaN0tENmN5UlliMG5zN1JUNldreVdrX2xxRGNrdFhDZHhjTnBUTU1vYWZ1elAzSXBEdnQyQWM2QmE3UUN1RUFvc0RCN2x3N2FMdDZxLXFrWnJtZUFzRENLLWd1SUoxQVBtbk5uTi1wQS00THoyUWN6NVRKdERENmI4U01qRWRnMmFLWmw0ajRaeUhkemEwRm5nOFUxQTFiTE5YSU5DTlgzX0tmMVZCMHpzYXZ5VGxURW9fTGtQOXY4NnN6cWtidlFHQjhwUl9MdC1RTm1aTTlQOGdWQnQwQXJZOFBBNlZINFBlVHFwU1o3ZVVNNllfY0l2X2F4b1E0MUJ6YWRDQ1F4X012R1hIZy03VF9KNGFhcUY3T1hIMnV3NWRPcGtmN0FVdEFxY2lzckZlUTAyVk95aUpDSmxhbVYzQWk1UTlKUGFUTmV2NUR1alZ2SndiYVRQZ1lXQkRVTGJqV1ZKNkEwUlZNUjVpaENoWnhwVVlFQXBMZk1iZUZGQndsQ3VBcEZDd0hRUGI2bFlKa20yNjdjOWpUMkN2UzNGZUFRbFhPOUNNd2FXRkR3WXFTOUFpcXlWdkhyMzdZX2dLS3BrQ2RRd3JvejN4b0dzSHNqQ1pjLXlRVjZPMzJKdmVkNEF0dTdqVGNFaHdmQ3liVzB3VUpRQ1NuVzJKa1dud3BRbzBVbEVPUHN3bFVhSnUxNFNBVkh0SUV2cjgtb2RfSjJOMnNqTEpPMDJOUEpNaVl0Vk9ydW9hY1JBdVBmZmVTTWZmTkhwMXJSa0FmNXduaDVGTWVmekNGOXBGQUM0emlmYnA0WmRNUzJLQnVhX0JGdzdMWm1XSUdMamlfVVpGLUxTN0hYZmdPQmZ0dl92TnI0Ym4yeDFDa0EybDlmYTZabjJEMDcwTDhSYzlSZEZ2SDhDemoxZGlrTG1hRlBPN0hCQ3p5bmN1azlTSEJScThBa0xrNE9pVDJXYlZTOHFkU3lsNUhxMVNleTdKRFRkc1VKdVFNTHJNd0RoRXVtTUJHclQ3VGpWREFZdjNJM1dkMXhZWGQxMW1hRlduMmNMMVJPWmRtV3RkTFU3YndUUlFrWmpaSHgxZG5FeGFxelF0aWhCOWtqUmJjRGtFM3NYUjNnTkdMWl9wNXc4ZV9BTUg2T0h5RFBBQ1pKQmtJWUo0Nk5FckRUaUh1dy1qYUFCbTBIQzFKRzFtdlczMlFEd2hlZ2JUT240ZGUxYlpseklpSVRn?oc=5",
+   "domain": "ECO",
+   "territory": "Araba",
+   "services": [],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "281373289f66",
+   "date": "2026-12-26",
+   "kind": "news",
+   "title": "Xabier Irigarai jesuita euskaltzalea hil da",
+   "summary": "Irigarai 95 urterekin zendu da. Apaiz lan asko egin zituen euskaraz, eta irakaslea izan zen Paz de Ziganda ikastolan.",
+   "source": "Berria",
+   "url": "https://www.berria.eus/euskal-herria/xabier-irigarai-jesuita-euskaltzalea-hil-da_2168535_102.html",
+   "domain": "CUL",
+   "territory": "Euskadi",
+   "services": [],
    "deadline": null,
    "orgs": []
   },
@@ -2514,14 +2542,14 @@
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 12,
-   "new": 1
+   "fetched": 11,
+   "new": 0
   },
   {
    "source": "Basque Government notices (news search)",
    "status": "ok",
    "fetched": 100,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Local commerce campaigns",
@@ -2532,13 +2560,13 @@
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "new": 0
   },
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 8,
+   "fetched": 10,
    "new": 0
   },
   {
@@ -2551,7 +2579,7 @@
    "source": "Geuria (Hego Uribe)",
    "status": "ok",
    "fetched": 10,
-   "new": 1
+   "new": 0
   },
   {
    "source": "BINKE",
@@ -2563,7 +2591,7 @@
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 0
+   "new": 1
   },
   {
    "source": "EITB",
@@ -2585,9 +2613,8 @@
   },
   {
    "source": "Konfekoop (cooperatives)",
-   "status": "failed",
-   "detail": "<urlopen error timed out>",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 10,
    "new": 0
   },
   {
