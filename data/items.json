@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:33:30Z",
+ "updated": "2026-12-27T21:14:24Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -2542,7 +2542,7 @@
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 13,
+   "fetched": 12,
    "new": 0
   },
   {
@@ -2554,19 +2554,19 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 11,
+   "fetched": 10,
    "new": 0
   },
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "new": 0
   },
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 8,
+   "fetched": 9,
    "new": 0
   },
   {
