@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:37:35Z",
+ "updated": "2026-12-27T11:33:30Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -2536,37 +2536,37 @@
   {
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
-   "fetched": 412,
+   "fetched": 414,
    "new": 0
   },
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 11,
+   "fetched": 13,
    "new": 0
   },
   {
    "source": "Basque Government notices (news search)",
    "status": "ok",
    "fetched": 100,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 12,
+   "fetched": 11,
    "new": 0
   },
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 9,
+   "fetched": 10,
    "new": 0
   },
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 8,
    "new": 0
   },
   {
@@ -2591,7 +2591,7 @@
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 1
+   "new": 0
   },
   {
    "source": "EITB",
