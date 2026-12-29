@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-29T00:51:11Z",
+ "updated": "2026-12-29T13:16:09Z",
  "mode": "Collected automatically",
  "items": [
+  {
+   "id": "65b6e3d8faee",
+   "date": "2026-12-29",
+   "kind": "news",
+   "title": "El Departamento de Turismo, Comercio y Consumo recupera sus orígenes con una exposición conmemorativa del 90 aniversario del Gobierno Vasco",
+   "summary": "La exposición podrá visitarse desde hoy, 29 de diciembre, hasta el próximo 12 de enero de 2027. A través de diferentes cubos informativos, la muestra acerca a la ciudadanía la historia del Departamento de Comercio y Abastecimientos del primer Gobierno Vasco y su continuidad institucional tras la recuperación del autogobierno. La iniciativa se enmarca en los actos conmemorativos del 90 aniversario ",
+   "source": "Irekia (Basque Government)",
+   "url": "https://www.irekia.euskadi.eus/es/news/115281-departamento-turismo-comercio-consumo-recupera-sus-origenes-con-una-exposicion-conmemorativa-del-aniversario-del-gobierno-vasco",
+   "domain": "ECO",
+   "territory": "Euskadi",
+   "services": [],
+   "deadline": null,
+   "orgs": [
+    "gv"
+   ]
+  },
   {
    "id": "308632aa0f61",
    "date": "2026-12-28",
@@ -2508,6 +2524,24 @@
    "orgs": []
   },
   {
+   "id": "5b3a5b4562d0",
+   "date": "2026-11-24",
+   "kind": "tender",
+   "title": "Contrato de servicios para gestión, creación de contenidos y dinamización digital de las webs y redes sociales de la Dirección de Cohesión Social.",
+   "summary": "Open tender from Diputación Foral de Bizkaia. Offers close 21/01/2027 12:00.",
+   "source": "Open tenders · Basque public buyers",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/contrato-servicios-gestion-creacion-contenidos-y-dinamizacion-digital-webs-y-redes-sociales-direccion-cohesion-social/webkpe00-kpesimpc/es/",
+   "domain": "DEV",
+   "territory": "Bizkaia",
+   "services": [
+    "SV2"
+   ],
+   "deadline": "2027-01-21",
+   "orgs": [
+    "dfb"
+   ]
+  },
+  {
    "id": "p1",
    "date": "2026-01-01",
    "kind": "contract",
@@ -2582,7 +2616,7 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
@@ -2594,12 +2628,12 @@
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
    "fetched": 415,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 13,
+   "fetched": 11,
    "new": 0
   },
   {
@@ -2617,13 +2651,13 @@
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "new": 0
   },
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 9,
+   "fetched": 10,
    "new": 0
   },
   {
