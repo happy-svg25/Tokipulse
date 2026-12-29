@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:16:09Z",
+ "updated": "2026-12-29T22:34:11Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -2616,7 +2616,7 @@
    "source": "Irekia (Basque Government)",
    "status": "ok",
    "fetched": 15,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Open Data Euskadi · grants, last 90 days",
@@ -2628,7 +2628,7 @@
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
    "fetched": 415,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Municipal council meetings (news search)",
@@ -2645,7 +2645,7 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "new": 0
   },
   {
@@ -2657,7 +2657,7 @@
   {
    "source": "Third sector",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "new": 0
   },
   {
@@ -2668,9 +2668,8 @@
   },
   {
    "source": "Geuria (Hego Uribe)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 10,
    "new": 0
   },
   {
@@ -2711,9 +2710,8 @@
   },
   {
    "source": "REAS Euskadi (social economy)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 6,
    "new": 0
   }
  ],
