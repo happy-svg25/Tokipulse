@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:30:29Z",
+ "updated": "2026-12-30T22:39:20Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -24,6 +24,22 @@
    "summary": "26 taldek eman dute izena kuadrillen arteko Gabonetako txapelketan parte hartzeko. Talde mistoak ere badaude. Gaur, eguaztena, egun osoan jokatuko dituzte partiduak. Azken fasea bihar, eguena, goizean izango da, kiroldegiko kantxa berdean.",
    "source": "Goiena",
    "url": "https://goiena.eus/oinati/1798633161403-saskibaloiaz-gozatzen-dihardute-onatiko-kuadrillek",
+   "domain": "PAR",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV6"
+   ],
+   "deadline": null,
+   "orgs": []
+  },
+  {
+   "id": "74303a31cf31",
+   "date": "2026-12-30",
+   "kind": "news",
+   "title": "Errege Magoen etorrera prestatzeko entseguen berri eman dute",
+   "summary": "Entseguak izango dira gaur, hilak 30 eta urtarrilaren 2an, 3an eta 4an, Abadetxeko lokalean. Arrasatearrak parte hartzea gonbidatu dituzte.",
+   "source": "Goiena",
+   "url": "https://goiena.eus/arrasate/1798637007079-errege-magoen-etorrera-prestatzeko-entseguen-berri-eman-dute",
    "domain": "PAR",
    "territory": "Gipuzkoa",
    "services": [
@@ -2658,12 +2674,12 @@
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
    "fetched": 423,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 12,
+   "fetched": 14,
    "new": 0
   },
   {
@@ -2675,7 +2691,7 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 9,
+   "fetched": 6,
    "new": 0
   },
   {
@@ -2698,8 +2714,9 @@
   },
   {
    "source": "Geuria (Hego Uribe)",
-   "status": "ok",
-   "fetched": 10,
+   "status": "failed",
+   "detail": "mismatched tag: line 93, column 2",
+   "fetched": 0,
    "new": 0
   },
   {
@@ -2712,7 +2729,7 @@
    "source": "Berria",
    "status": "ok",
    "fetched": 15,
-   "new": 1
+   "new": 0
   },
   {
    "source": "EITB",
@@ -2740,8 +2757,9 @@
   },
   {
    "source": "REAS Euskadi (social economy)",
-   "status": "ok",
-   "fetched": 6,
+   "status": "failed",
+   "detail": "mismatched tag: line 93, column 2",
+   "fetched": 0,
    "new": 0
   }
  ],
