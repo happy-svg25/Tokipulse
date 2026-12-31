@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:51:29Z",
+ "updated": "2026-12-31T22:27:50Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -2728,7 +2728,7 @@
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
    "fetched": 440,
-   "new": 3
+   "new": 0
   },
   {
    "source": "Municipal council meetings (news search)",
@@ -2745,7 +2745,7 @@
   {
    "source": "Local commerce campaigns",
    "status": "ok",
-   "fetched": 6,
+   "fetched": 5,
    "new": 0
   },
   {
@@ -2768,9 +2768,8 @@
   },
   {
    "source": "Geuria (Hego Uribe)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 10,
    "new": 0
   },
   {
@@ -2811,9 +2810,8 @@
   },
   {
    "source": "REAS Euskadi (social economy)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 6,
    "new": 0
   }
  ],
