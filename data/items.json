@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:39:20Z",
+ "updated": "2026-12-31T12:51:29Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -47,6 +47,60 @@
    ],
    "deadline": null,
    "orgs": []
+  },
+  {
+   "id": "8cc7786ff982",
+   "date": "2026-12-30",
+   "kind": "tender",
+   "title": "Contratación de servicio de creatividad,diseño y producción de piezas audiovisuales para el posicionamiento de Donostia / San sebastiaán como destino Mice",
+   "summary": "Open tender from San Sebastián Turismo-Donostia Turismoa S.A.. Offers close 21/01/2027 11:00.",
+   "source": "Open tenders · Basque public buyers",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/contratacion-servicio-creatividad-diseno-y-produccion-piezas-audiovisuales-posicionamiento-donostia-san-sebastiaan-como-destino-mice/webkpe00-kpesimpc/es/",
+   "domain": "ECO",
+   "territory": "Gipuzkoa",
+   "services": [
+    "SV5"
+   ],
+   "deadline": "2027-01-21",
+   "orgs": []
+  },
+  {
+   "id": "1a85a7a03d46",
+   "date": "2026-12-30",
+   "kind": "tender",
+   "title": "Servicio de estrategia, implantación y asistencia técnica en redes sociales y canales digitales de mensajería para EITB y su ecosistema de marca",
+   "summary": "Open tender from Grupo Euskal Irrati Telebista. Offers close 20/01/2027 13:00.",
+   "source": "Open tenders · Basque public buyers",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/servicio-estrategia-implantacion-y-asistencia-tecnica-redes-sociales-y-canales-digitales-mensajeria-eitb-y-su-ecosistema-marca/webkpe00-kpesimpc/es/",
+   "domain": "DEV",
+   "territory": "Euskadi",
+   "services": [
+    "SV1",
+    "SV2"
+   ],
+   "deadline": "2027-01-20",
+   "orgs": [
+    "eitb"
+   ]
+  },
+  {
+   "id": "b523f27d00c3",
+   "date": "2026-12-30",
+   "kind": "tender",
+   "title": "planificación y compra de espacios publicitarios en redes sociales y medios on-line, radio, prensa, y soportes de cartelería exterior para la campaña de sensibilización del 8 de marzo.",
+   "summary": "Open tender from Gobierno Vasco. Offers close 14/01/2027 12:00.",
+   "source": "Open tenders · Basque public buyers",
+   "url": "https://www.contratacion.euskadi.eus/anuncio_contratacion/planificacion-y-compra-espacios-publicitarios-redes-sociales-y-medios-on-line-radio-prensa-y-soportes-carteleria-exterior-campana-sensibilizacion-del-8-marzo/webkpe00-kpesimpc/es/",
+   "domain": "DEV",
+   "territory": "Euskadi",
+   "services": [
+    "SV2",
+    "SV3"
+   ],
+   "deadline": "2027-01-14",
+   "orgs": [
+    "gv"
+   ]
   },
   {
    "id": "65b6e3d8faee",
@@ -2667,14 +2721,14 @@
   {
    "source": "Open Data Euskadi · grants, last 90 days",
    "status": "ok",
-   "fetched": 118,
+   "fetched": 76,
    "new": 0
   },
   {
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
-   "fetched": 423,
-   "new": 0
+   "fetched": 440,
+   "new": 3
   },
   {
    "source": "Municipal council meetings (news search)",
@@ -2697,7 +2751,7 @@
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "new": 0
   },
   {
@@ -2741,7 +2795,7 @@
    "source": "Goiena",
    "status": "ok",
    "fetched": 20,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Anboto",
