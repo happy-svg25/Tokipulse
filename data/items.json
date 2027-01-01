@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-31T22:27:50Z",
+ "updated": "2027-01-01T13:22:23Z",
  "mode": "Collected automatically",
  "items": [
+  {
+   "id": "adb6e0d65f64",
+   "date": "2027-01-01",
+   "kind": "grant",
+   "title": "Ayudas para el Tercer Sector 2027 y 2028",
+   "summary": "Ayudas para el Tercer Sector 2027 y 2028",
+   "source": "Open Data Euskadi · grants, last 90 days",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2027/tercer-sector-2027/web01-a2bolunt/es/",
+   "domain": "TS",
+   "territory": "Euskadi",
+   "services": [],
+   "deadline": "2027-02-01",
+   "orgs": []
+  },
   {
    "id": "c1adec51ffa9",
    "date": "2026-12-30",
@@ -2721,19 +2735,19 @@
   {
    "source": "Open Data Euskadi · grants, last 90 days",
    "status": "ok",
-   "fetched": 76,
-   "new": 0
+   "fetched": 54,
+   "new": 1
   },
   {
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
-   "fetched": 440,
+   "fetched": 444,
    "new": 0
   },
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 14,
+   "fetched": 13,
    "new": 0
   },
   {
@@ -2751,7 +2765,7 @@
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 9,
+   "fetched": 10,
    "new": 0
   },
   {
