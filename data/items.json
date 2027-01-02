@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:31:26Z",
+ "updated": "2027-01-02T11:54:52Z",
  "mode": "Collected automatically",
  "items": [
   {
@@ -2735,19 +2735,19 @@
   {
    "source": "Open Data Euskadi · grants, last 90 days",
    "status": "ok",
-   "fetched": 54,
+   "fetched": 79,
    "new": 0
   },
   {
    "source": "Open tenders · Basque public buyers",
    "status": "ok",
-   "fetched": 444,
+   "fetched": 442,
    "new": 0
   },
   {
    "source": "Municipal council meetings (news search)",
    "status": "ok",
-   "fetched": 13,
+   "fetched": 14,
    "new": 0
   },
   {
@@ -2765,7 +2765,7 @@
   {
    "source": "Citizen participation",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "new": 0
   },
   {
@@ -2782,9 +2782,8 @@
   },
   {
    "source": "Geuria (Hego Uribe)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 10,
    "new": 0
   },
   {
@@ -2825,9 +2824,8 @@
   },
   {
    "source": "REAS Euskadi (social economy)",
-   "status": "failed",
-   "detail": "mismatched tag: line 93, column 2",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 6,
    "new": 0
   }
  ],
